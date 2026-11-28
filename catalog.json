@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-11-28T08:08:22.723Z",
+  "updatedAt": "2026-11-28T20:22:32.072Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -6953,9 +6953,9 @@
     {
       "sourceId": 10768,
       "name": "Dragon Gliders",
-      "sourceRevision": 487482,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Gliders&oldid=487482",
+      "sourceRevision": 560807,
+      "sourceUpdatedAt": "2026-11-28T10:45:33.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Gliders&oldid=560807",
       "license": "CC-BY-SA-4.0",
       "id": "cp-10768",
       "aliases": [],
@@ -6991,7 +6991,8 @@
         "Inverted",
         "Spinning",
         "Enclosed",
-        "Dark ride"
+        "Dark ride",
+        "Indoor"
       ],
       "trackCount": 1
     },
@@ -14880,9 +14881,9 @@
     {
       "sourceId": 11917,
       "name": "F.L.Y.",
-      "sourceRevision": 487639,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=F.L.Y.&oldid=487639",
+      "sourceRevision": 560849,
+      "sourceUpdatedAt": "2026-11-28T13:16:48.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=F.L.Y.&oldid=560849",
       "license": "CC-BY-SA-4.0",
       "id": "cp-11917",
       "aliases": [],
@@ -33154,9 +33155,9 @@
     {
       "sourceId": 16410,
       "name": "K2",
-      "sourceRevision": 488370,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=K2&oldid=488370",
+      "sourceRevision": 560840,
+      "sourceUpdatedAt": "2026-11-28T13:13:33.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=K2&oldid=560840",
       "license": "CC-BY-SA-4.0",
       "id": "cp-16410",
       "aliases": [],
@@ -33191,7 +33192,9 @@
       },
       "rcdb": "https://rcdb.com/15490.htm",
       "pov": "https://www.youtube.com/watch?v=-Ps4UzIPwmA",
-      "categories": [],
+      "categories": [
+        "Dark Ride"
+      ],
       "trackCount": 1
     },
     {
@@ -106693,9 +106696,9 @@
     {
       "sourceId": 50991,
       "name": "Hurricane",
-      "sourceRevision": 557536,
-      "sourceUpdatedAt": "2026-11-22T14:45:37.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Hurricane%20(Western%20Playland)&oldid=557536",
+      "sourceRevision": 560911,
+      "sourceUpdatedAt": "2026-11-28T14:56:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Hurricane%20(Western%20Playland)&oldid=560911",
       "license": "CC-BY-SA-4.0",
       "id": "cp-50991",
       "aliases": [],
@@ -112634,12 +112637,14 @@
     {
       "sourceId": 535,
       "name": "Twister III: Storm Chaser",
-      "sourceRevision": 490271,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Twister%20III%3A%20Storm%20Chaser&oldid=490271",
+      "sourceRevision": 560908,
+      "sourceUpdatedAt": "2026-11-28T14:54:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Twister%20III%3A%20Storm%20Chaser&oldid=560908",
       "license": "CC-BY-SA-4.0",
       "id": "cp-535",
-      "aliases": [],
+      "aliases": [
+        "Twister II"
+      ],
       "legacyIds": [],
       "park": "Elitch Gardens Theme Park",
       "parkId": "cp-park-525",
@@ -115670,9 +115675,9 @@
     {
       "sourceId": 555,
       "name": "Cyclone",
-      "sourceRevision": 487280,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Lakeside%20Amusement%20Park)&oldid=487280",
+      "sourceRevision": 560972,
+      "sourceUpdatedAt": "2026-11-28T15:48:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Lakeside%20Amusement%20Park)&oldid=560972",
       "license": "CC-BY-SA-4.0",
       "id": "cp-555",
       "aliases": [],
@@ -116506,9 +116511,9 @@
     {
       "sourceId": 55925,
       "name": "Fire in the Hole",
-      "sourceRevision": 560644,
-      "sourceUpdatedAt": "2026-11-27T23:28:29.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Fire%20in%20the%20Hole%20(2024)&oldid=560644",
+      "sourceRevision": 560808,
+      "sourceUpdatedAt": "2026-11-28T10:57:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Fire%20in%20the%20Hole%20(2024)&oldid=560808",
       "license": "CC-BY-SA-4.0",
       "id": "cp-55925",
       "aliases": [],
@@ -154265,9 +154270,9 @@
     {
       "sourceId": 78655,
       "name": "Missie Luminar",
-      "sourceRevision": 488870,
-      "sourceUpdatedAt": "2026-10-24T08:44:17.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Missie%20Luminar&oldid=488870",
+      "sourceRevision": 560835,
+      "sourceUpdatedAt": "2026-11-28T13:03:03.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Missie%20Luminar&oldid=560835",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78655",
       "aliases": [],
@@ -195097,6 +195102,54 @@
       "trackCount": 1
     },
     {
+      "sourceId": 95891,
+      "name": "Spinning Coaster",
+      "sourceRevision": 560937,
+      "sourceUpdatedAt": "2026-11-28T15:05:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20(Western%20Playland)&oldid=560937",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-95891",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Western Playland",
+      "parkId": "cp-park-54136",
+      "sourceParkId": 54136,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 31.80322493506,
+        "lon": -106.5595816757
+      },
+      "manufacturer": "SBF Visa Group",
+      "manufacturerRefs": [
+        {
+          "id": 10715,
+          "name": "SBF Visa Group"
+        }
+      ],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "2014",
+          "earliest": "2014-01-01",
+          "latest": "2014-12-31"
+        },
+        "closed": {
+          "edtf": "2020",
+          "earliest": "2020-01-01",
+          "latest": "2020-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9592,
       "name": "Katapult",
       "sourceRevision": 488360,
@@ -206786,9 +206839,9 @@
     {
       "sourceId": 227,
       "name": "Holiday World & Splashin' Safari",
-      "sourceRevision": 462620,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Holiday%20World%20%26%20Splashin'%20Safari&oldid=462620",
+      "sourceRevision": 560978,
+      "sourceUpdatedAt": "2026-11-28T16:04:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Holiday%20World%20%26%20Splashin'%20Safari&oldid=560978",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-227",
       "country": "United States",
@@ -206799,9 +206852,9 @@
       "status": "Operating",
       "dates": {
         "opened": {
-          "edtf": "1946",
-          "earliest": "1946-01-01",
-          "latest": "1946-12-31"
+          "edtf": "1946-08-03",
+          "earliest": "1946-08-03",
+          "latest": "1946-08-03"
         }
       },
       "aliases": []
