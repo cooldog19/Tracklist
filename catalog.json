@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-11-29T20:48:54.911Z",
+  "updatedAt": "2026-11-30T08:45:32.638Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -20063,7 +20063,7 @@
       "sourceId": 13505,
       "name": "The Steel Curtain",
       "sourceRevision": 559178,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=The%20Steel%20Curtain&oldid=559178",
       "license": "CC-BY-SA-4.0",
       "id": "cp-13505",
@@ -58541,7 +58541,7 @@
       "sourceId": 2919,
       "name": "Rutschebanen",
       "sourceRevision": 489429,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Rutschebanen%20(Tivoli%20Gardens%3B%20opened%201914)&oldid=489429",
       "license": "CC-BY-SA-4.0",
       "id": "cp-2919",
@@ -58561,7 +58561,7 @@
       "manufacturer": "L.A. Thompson Scenic Railway Company",
       "manufacturerRefs": [
         {
-          "id": null,
+          "id": 96204,
           "name": "L.A. Thompson Scenic Railway Company"
         }
       ],
@@ -68137,9 +68137,9 @@
     {
       "sourceId": 33909,
       "name": "Cyclone",
-      "sourceRevision": 484096,
-      "sourceUpdatedAt": "2026-10-24T08:44:17.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Crystal%20Beach)&oldid=484096",
+      "sourceRevision": 562274,
+      "sourceUpdatedAt": "2026-11-29T23:26:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Crystal%20Beach)&oldid=562274",
       "license": "CC-BY-SA-4.0",
       "id": "cp-33909",
       "aliases": [],
@@ -72526,7 +72526,7 @@
       "sourceId": 3652,
       "name": "Leap the Dips",
       "sourceRevision": 488508,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Leap%20the%20Dips%20(Cedar%20Point)&oldid=488508",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3652",
@@ -78244,9 +78244,9 @@
     {
       "sourceId": 39118,
       "name": "ArieForce One",
-      "sourceRevision": 561956,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=ArieForce%20One&oldid=561956",
+      "sourceRevision": 562086,
+      "sourceUpdatedAt": "2026-11-29T21:11:10.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=ArieForce%20One&oldid=562086",
       "license": "CC-BY-SA-4.0",
       "id": "cp-39118",
       "aliases": [],
@@ -88075,9 +88075,9 @@
     {
       "sourceId": 44384,
       "name": "Cyclone",
-      "sourceRevision": 487301,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Cedar%20Point)&oldid=487301",
+      "sourceRevision": 562277,
+      "sourceUpdatedAt": "2026-11-29T23:31:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Cedar%20Point)&oldid=562277",
       "license": "CC-BY-SA-4.0",
       "id": "cp-44384",
       "aliases": [],
@@ -89189,7 +89189,7 @@
       "sourceId": 447,
       "name": "Jack Rabbit",
       "sourceRevision": 559440,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Jack%20Rabbit%20(Kennywood)&oldid=559440",
       "license": "CC-BY-SA-4.0",
       "id": "cp-447",
@@ -90283,7 +90283,7 @@
       "sourceId": 45203,
       "name": "Scenic Railway",
       "sourceRevision": 489508,
-      "sourceUpdatedAt": "2026-10-24T08:44:17.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Scenic%20Railway%20(Euclid%20Beach%20Park)&oldid=489508",
       "license": "CC-BY-SA-4.0",
       "id": "cp-45203",
@@ -91447,9 +91447,9 @@
     {
       "sourceId": 457,
       "name": "Thunderbolt",
-      "sourceRevision": 560254,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Thunderbolt%20(Kennywood)&oldid=560254",
+      "sourceRevision": 562306,
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Thunderbolt%20(Kennywood)&oldid=562306",
       "license": "CC-BY-SA-4.0",
       "id": "cp-457",
       "aliases": [],
@@ -97596,9 +97596,9 @@
     {
       "sourceId": 47910,
       "name": "Racing Whippet",
-      "sourceRevision": 489166,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Racing%20Whippet&oldid=489166",
+      "sourceRevision": 562298,
+      "sourceUpdatedAt": "2026-11-30T00:05:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Racing%20Whippet&oldid=562298",
       "license": "CC-BY-SA-4.0",
       "id": "cp-47910",
       "aliases": [],
@@ -111019,7 +111019,7 @@
       "sourceId": 52791,
       "name": "Teddy Bear",
       "sourceRevision": 489957,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Teddy%20Bear%20(Kennywood)&oldid=489957",
       "license": "CC-BY-SA-4.0",
       "id": "cp-52791",
@@ -126418,7 +126418,7 @@
       "sourceId": 6281,
       "name": "L.A. Thompson Scenic Railway",
       "sourceRevision": 488456,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=L.A.%20Thompson%20Scenic%20Railway%20(Santa%20Cruz%20Beach%20Boardwalk)&oldid=488456",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6281",
@@ -126888,7 +126888,7 @@
       "sourceId": 6292,
       "name": "Dragon Gorge Scenic Railroad",
       "sourceRevision": 487478,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Gorge%20Scenic%20Railroad&oldid=487478",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6292",
@@ -127272,9 +127272,9 @@
     {
       "sourceId": 63175,
       "name": "Cyclone",
-      "sourceRevision": 484087,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Palisades%20Amusement%20Park%2C%201927)&oldid=484087",
+      "sourceRevision": 562275,
+      "sourceUpdatedAt": "2026-11-29T23:31:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Palisades%20Amusement%20Park%2C%201927)&oldid=562275",
       "license": "CC-BY-SA-4.0",
       "id": "cp-63175",
       "aliases": [],
@@ -131988,7 +131988,7 @@
       "sourceId": 66371,
       "name": "Pikes Peak Scenic Railway",
       "sourceRevision": 489069,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Pikes%20Peak%20Scenic%20Railway&oldid=489069",
       "license": "CC-BY-SA-4.0",
       "id": "cp-66371",
@@ -132808,7 +132808,7 @@
       "sourceId": 66775,
       "name": "Giant Coaster",
       "sourceRevision": 479454,
-      "sourceUpdatedAt": "2026-10-24T08:44:17.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Giant%20Coaster%20(Crystal%20Beach%20Park)&oldid=479454",
       "license": "CC-BY-SA-4.0",
       "id": "cp-66775",
@@ -134448,7 +134448,7 @@
       "sourceId": 67373,
       "name": "Alps",
       "sourceRevision": 486668,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Alps%20(Six%20Gun%20Territory)&oldid=486668",
       "license": "CC-BY-SA-4.0",
       "id": "cp-67373",
@@ -147486,9 +147486,9 @@
     {
       "sourceId": 759,
       "name": "The Beast",
-      "sourceRevision": 559199,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=The%20Beast%20(Kings%20Island)&oldid=559199",
+      "sourceRevision": 562190,
+      "sourceUpdatedAt": "2026-11-29T21:46:17.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Beast%20(Kings%20Island)&oldid=562190",
       "license": "CC-BY-SA-4.0",
       "id": "cp-759",
       "aliases": [],
@@ -154487,7 +154487,7 @@
       "sourceId": 78699,
       "name": "Luna-Bahn",
       "sourceRevision": 488686,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Luna-Bahn&oldid=488686",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78699",
@@ -154507,7 +154507,7 @@
       "manufacturer": "LaMarcus A. Thompson",
       "manufacturerRefs": [
         {
-          "id": null,
+          "id": 8777,
           "name": "LaMarcus A. Thompson"
         }
       ],
@@ -164013,7 +164013,7 @@
       "sourceId": 82562,
       "name": "Scenic Railway",
       "sourceRevision": 489524,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Scenic%20Railway%20(Rocky%20Point%20Park)&oldid=489524",
       "license": "CC-BY-SA-4.0",
       "id": "cp-82562",
@@ -164030,7 +164030,7 @@
       "manufacturer": "L.A. Thompson Scenic Railway Company",
       "manufacturerRefs": [
         {
-          "id": null,
+          "id": 96204,
           "name": "L.A. Thompson Scenic Railway Company"
         }
       ],
@@ -164484,9 +164484,9 @@
     {
       "sourceId": 82636,
       "name": "L.A. Thompson Scenic Railway",
-      "sourceRevision": 488489,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=L.A.%20Thompson%20Scenic%20Railway&oldid=488489",
+      "sourceRevision": 562225,
+      "sourceUpdatedAt": "2026-11-29T22:06:48.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=L.A.%20Thompson%20Scenic%20Railway%20(Bergen%20Beach)&oldid=562225",
       "license": "CC-BY-SA-4.0",
       "id": "cp-82636",
       "aliases": [],
@@ -186336,9 +186336,9 @@
     {
       "sourceId": 91485,
       "name": "Switchback Road",
-      "sourceRevision": 493535,
-      "sourceUpdatedAt": "2026-10-21T04:08:59.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Switchback%20Road&oldid=493535",
+      "sourceRevision": 562216,
+      "sourceUpdatedAt": "2026-11-29T21:54:17.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Switchback%20Road&oldid=562216",
       "license": "CC-BY-SA-4.0",
       "id": "cp-91485",
       "aliases": [],
@@ -186354,7 +186354,7 @@
       "manufacturer": "LaMarcus Adna Thompson",
       "manufacturerRefs": [
         {
-          "id": null,
+          "id": 8777,
           "name": "LaMarcus Adna Thompson"
         }
       ],
@@ -192820,9 +192820,9 @@
     {
       "sourceId": 95234,
       "name": "Flower Power",
-      "sourceRevision": 556856,
-      "sourceUpdatedAt": "2026-11-22T04:55:05.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Flower%20Power%20(Legend%20City)&oldid=556856",
+      "sourceRevision": 562184,
+      "sourceUpdatedAt": "2026-11-29T21:44:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Flower%20Power%20(Legend%20City)&oldid=562184",
       "license": "CC-BY-SA-4.0",
       "id": "cp-95234",
       "aliases": [],
@@ -195246,7 +195246,7 @@
       "sourceId": 95978,
       "name": "Coaster Flyer",
       "sourceRevision": 561529,
-      "sourceUpdatedAt": "2026-11-29T14:41:36.000Z",
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Coaster%20Flyer%20(Paxtang%20Park)&oldid=561529",
       "license": "CC-BY-SA-4.0",
       "id": "cp-95978",
@@ -195711,6 +195711,91 @@
       "status": "Unknown",
       "sourceStatus": "unknown",
       "dates": {},
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 96200,
+      "name": "Gravity Pleasure Switch Back Railway",
+      "sourceRevision": 562229,
+      "sourceUpdatedAt": "2026-11-29T22:08:18.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Gravity%20Pleasure%20Switch%20Back%20Railway&oldid=562229",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96200",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Coney Island",
+      "parkId": "cp-park-2432",
+      "sourceParkId": 2432,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1884-06-13",
+          "earliest": "1884-06-13",
+          "latest": "1884-06-13"
+        },
+        "closed": {
+          "edtf": "[1884..]",
+          "earliest": "1884-01-01",
+          "latest": null
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 96211,
+      "name": "Zip",
+      "sourceRevision": 562263,
+      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Zip%20(Oaks%20Amusement%20Park)&oldid=562263",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96211",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Oaks Amusement Park",
+      "parkId": "cp-park-16107",
+      "sourceParkId": 16107,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Traver Engineering Company",
+      "manufacturerRefs": [
+        {
+          "id": 85749,
+          "name": "Traver Engineering Company"
+        }
+      ],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1927",
+          "earliest": "1927-01-01",
+          "latest": "1927-12-31"
+        },
+        "closed": {
+          "edtf": "1934",
+          "earliest": "1934-01-01",
+          "latest": "1934-12-31"
+        }
+      },
       "rcdb": "",
       "pov": "",
       "categories": [],
@@ -232763,9 +232848,9 @@
     {
       "sourceId": 66246,
       "name": "Forest Park",
-      "sourceRevision": 472418,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Forest%20Park&oldid=472418",
+      "sourceRevision": 562289,
+      "sourceUpdatedAt": "2026-11-29T23:51:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Forest%20Park%20(USA-Illinois)&oldid=562289",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-66246",
       "country": "United States",
@@ -258116,6 +258201,89 @@
           "edtf": "1980",
           "earliest": "1980-01-01",
           "latest": "1980-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96186,
+      "name": "Maidstone Leisure Centre",
+      "sourceRevision": 562194,
+      "sourceUpdatedAt": "2026-11-29T21:48:17.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Maidstone%20Leisure%20Centre&oldid=562194",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96186",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Maidstone, Kent, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.265387426934,
+        "lon": 0.53777423727879
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1991-04-27",
+          "earliest": "1991-04-27",
+          "latest": "1991-04-27"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96194,
+      "name": "White Oak Leisure Centre",
+      "sourceRevision": 562219,
+      "sourceUpdatedAt": "2026-11-29T21:57:48.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=White%20Oak%20Leisure%20Centre&oldid=562219",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96194",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Swanley, Kent, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.401646,
+        "lon": 0.170444
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "196X",
+          "earliest": "1960-01-01",
+          "latest": "1969-12-31"
+        },
+        "closed": {
+          "edtf": "2022",
+          "earliest": "2022-01-01",
+          "latest": "2022-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96201,
+      "name": "360 Play Basildon",
+      "sourceRevision": 562233,
+      "sourceUpdatedAt": "2026-11-29T22:18:33.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=360%20Play%20Basildon&oldid=562233",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96201",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Basildon",
+      "state": "",
+      "coordinates": {
+        "lat": 51.584177227818,
+        "lon": 0.46202721068382
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2015-11-16",
+          "earliest": "2015-11-16",
+          "latest": "2015-11-16"
         }
       },
       "aliases": []
