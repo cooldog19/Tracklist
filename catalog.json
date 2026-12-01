@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-11-30T08:45:32.638Z",
+  "updatedAt": "2026-12-01T02:44:16.817Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -3670,12 +3670,14 @@
     {
       "sourceId": 10350,
       "name": "Dubai Drone",
-      "sourceRevision": 540012,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dubai%20Drone&oldid=540012",
+      "sourceRevision": 562528,
+      "sourceUpdatedAt": "2026-11-30T12:55:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dubai%20Drone&oldid=562528",
       "license": "CC-BY-SA-4.0",
       "id": "cp-10350",
-      "aliases": [],
+      "aliases": [
+        "Spin Gear"
+      ],
       "legacyIds": [],
       "park": "Play DXB Dubai Mall",
       "parkId": "cp-park-55219",
@@ -35336,9 +35338,9 @@
     {
       "sourceId": 169,
       "name": "Colossus",
-      "sourceRevision": 487130,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Colossus%20(Six%20Flags%20Magic%20Mountain)&oldid=487130",
+      "sourceRevision": 563096,
+      "sourceUpdatedAt": "2026-11-30T22:03:26.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Colossus%20(Six%20Flags%20Magic%20Mountain)&oldid=563096",
       "license": "CC-BY-SA-4.0",
       "id": "cp-169",
       "aliases": [],
@@ -42104,9 +42106,9 @@
     {
       "sourceId": 217,
       "name": "Alpenexpress \"Enzian\"",
-      "sourceRevision": 486595,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Alpenexpress%20%22Enzian%22%20(Europa-Park%3B%20opened%201984)&oldid=486595",
+      "sourceRevision": 562429,
+      "sourceUpdatedAt": "2026-11-30T09:25:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Alpenexpress%20%22Enzian%22%20(Europa-Park%3B%20opened%201984)&oldid=562429",
       "license": "CC-BY-SA-4.0",
       "id": "cp-217",
       "aliases": [],
@@ -78244,9 +78246,9 @@
     {
       "sourceId": 39118,
       "name": "ArieForce One",
-      "sourceRevision": 562086,
-      "sourceUpdatedAt": "2026-11-29T21:11:10.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=ArieForce%20One&oldid=562086",
+      "sourceRevision": 562554,
+      "sourceUpdatedAt": "2026-11-30T13:46:52.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=ArieForce%20One&oldid=562554",
       "license": "CC-BY-SA-4.0",
       "id": "cp-39118",
       "aliases": [],
@@ -96691,9 +96693,9 @@
     {
       "sourceId": 4748,
       "name": "Tornado",
-      "sourceRevision": 490176,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tornado%20(Adventureland)&oldid=490176",
+      "sourceRevision": 563093,
+      "sourceUpdatedAt": "2026-11-30T22:01:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tornado%20(Adventureland)&oldid=563093",
       "license": "CC-BY-SA-4.0",
       "id": "cp-4748",
       "aliases": [],
@@ -99780,9 +99782,9 @@
     {
       "sourceId": 4867,
       "name": "Arctic Blast",
-      "sourceRevision": 486646,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Arctic%20Blast%20(Ocean%20Park)&oldid=486646",
+      "sourceRevision": 562428,
+      "sourceUpdatedAt": "2026-11-30T09:24:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Arctic%20Blast%20(Ocean%20Park)&oldid=562428",
       "license": "CC-BY-SA-4.0",
       "id": "cp-4867",
       "aliases": [],
@@ -118693,9 +118695,9 @@
     {
       "sourceId": 58025,
       "name": "Rapterra",
-      "sourceRevision": 489214,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Rapterra&oldid=489214",
+      "sourceRevision": 562722,
+      "sourceUpdatedAt": "2026-11-30T17:55:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Rapterra&oldid=562722",
       "license": "CC-BY-SA-4.0",
       "id": "cp-58025",
       "aliases": [],
@@ -147806,9 +147808,9 @@
     {
       "sourceId": 76004,
       "name": "Alpenexpress \"Enzian\"",
-      "sourceRevision": 486628,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Alpenexpress%20%22Enzian%22%20(Europa-Park%3B%20opened%202024)&oldid=486628",
+      "sourceRevision": 562427,
+      "sourceUpdatedAt": "2026-11-30T09:24:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Alpenexpress%20%22Enzian%22%20(Europa-Park%3B%20opened%202024)&oldid=562427",
       "license": "CC-BY-SA-4.0",
       "id": "cp-76004",
       "aliases": [],
@@ -150900,9 +150902,9 @@
     {
       "sourceId": 77213,
       "name": "Tokaido Express",
-      "sourceRevision": 490161,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tokaido%20Express&oldid=490161",
+      "sourceRevision": 562425,
+      "sourceUpdatedAt": "2026-11-30T09:22:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tokaido%20Express&oldid=562425",
       "license": "CC-BY-SA-4.0",
       "id": "cp-77213",
       "aliases": [],
@@ -162804,9 +162806,9 @@
     {
       "sourceId": 82165,
       "name": "Gletscherblitz",
-      "sourceRevision": 479471,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Gletscherblitz&oldid=479471",
+      "sourceRevision": 562423,
+      "sourceUpdatedAt": "2026-11-30T09:18:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Gletscherblitz&oldid=562423",
       "license": "CC-BY-SA-4.0",
       "id": "cp-82165",
       "aliases": [],
@@ -195799,6 +195801,50 @@
       "rcdb": "",
       "pov": "",
       "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 96236,
+      "name": "Spinning Coaster",
+      "sourceRevision": 562527,
+      "sourceUpdatedAt": "2026-11-30T12:52:21.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20(Infunity)&oldid=562527",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96236",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Infunity",
+      "parkId": "",
+      "sourceParkId": null,
+      "parkAliases": [],
+      "country": "Kuwait",
+      "countryCode": "KW",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Gerstlauer",
+      "manufacturerRefs": [
+        {
+          "id": 2405,
+          "name": "Gerstlauer"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2010",
+          "earliest": "2010-01-01",
+          "latest": "2010-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning",
+        "Wild Mouse",
+        "Indoor"
+      ],
       "trackCount": 1
     },
     {
@@ -258289,6 +258335,127 @@
       "aliases": []
     },
     {
+      "sourceId": 96254,
+      "name": "Arun Leisure Centre",
+      "sourceRevision": 562729,
+      "sourceUpdatedAt": "2026-11-30T18:05:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Arun%20Leisure%20Centre&oldid=562729",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96254",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Felpham, West Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.79387799552,
+        "lon": -0.65795190069291
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 96256,
+      "name": "Bexhill Leisure Pool",
+      "sourceRevision": 562731,
+      "sourceUpdatedAt": "2026-11-30T18:08:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bexhill%20Leisure%20Pool&oldid=562731",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96256",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bexhill-on-Sea, East Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.844378087679,
+        "lon": 0.5039433178234
+      },
+      "status": "Under refurbishment",
+      "dates": {
+        "opened": {
+          "edtf": "1990-04",
+          "earliest": "1990-04-01",
+          "latest": "1990-04-30"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96264,
+      "name": "Birchington Vale Holiday Park",
+      "sourceRevision": 562739,
+      "sourceUpdatedAt": "2026-11-30T18:12:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Birchington%20Vale%20Holiday%20Park&oldid=562739",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96264",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Birchington-on-Sea, Kent, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.365380221607,
+        "lon": 1.3317106812626
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 96266,
+      "name": "Dover Leisure Centre",
+      "sourceRevision": 562744,
+      "sourceUpdatedAt": "2026-11-30T18:16:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dover%20Leisure%20Centre&oldid=562744",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96266",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Dover, Kent, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.125725,
+        "lon": 1.319035
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1976-01",
+          "earliest": "1976-01-01",
+          "latest": "1976-01-31"
+        },
+        "closed": {
+          "edtf": "2019-02-17",
+          "earliest": "2019-02-17",
+          "latest": "2019-02-17"
+        }
+      },
+      "aliases": [
+        "Dover Sports Complex",
+        "Dover Sports Centre",
+        "Dover Leisure Centre"
+      ]
+    },
+    {
+      "sourceId": 96278,
+      "name": "King Alfred Leisure Centre",
+      "sourceRevision": 562757,
+      "sourceUpdatedAt": "2026-11-30T18:20:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=King%20Alfred%20Leisure%20Centre&oldid=562757",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96278",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Hove, East Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.825124893262,
+        "lon": -0.1789499128975
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
       "sourceId": 963,
       "name": "Dorney Park & Wildwater Kingdom",
       "sourceRevision": 462202,
@@ -258313,6 +258480,144 @@
         }
       },
       "aliases": []
+    },
+    {
+      "sourceId": 96335,
+      "name": "Lewes Leisure Centre",
+      "sourceRevision": 562827,
+      "sourceUpdatedAt": "2026-11-30T19:27:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lewes%20Leisure%20Centre&oldid=562827",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96335",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Lewes, East Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.86918135229,
+        "lon": 0.018546684562326
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1991-11-02",
+          "earliest": "1991-11-02",
+          "latest": "1991-11-02"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96342,
+      "name": "Splashpoint Leisure Centre",
+      "sourceRevision": 562834,
+      "sourceUpdatedAt": "2026-11-30T19:29:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Splashpoint%20Leisure%20Centre&oldid=562834",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96342",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Worthing, West Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.811790031328,
+        "lon": -0.36148746023422
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2013-05-01",
+          "earliest": "2013-05-01",
+          "latest": "2013-05-01"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96348,
+      "name": "Aquarena",
+      "sourceRevision": 562841,
+      "sourceUpdatedAt": "2026-11-30T19:31:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Aquarena%20(UK)&oldid=562841",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96348",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Worthing, West Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.811929,
+        "lon": -0.360831
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1968-01-27",
+          "earliest": "1968-01-27",
+          "latest": "1968-01-27"
+        },
+        "closed": {
+          "edtf": "2013-04-13",
+          "earliest": "2013-04-13",
+          "latest": "2013-04-13"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96358,
+      "name": "Tenterden Leisure Centre",
+      "sourceRevision": 562852,
+      "sourceUpdatedAt": "2026-11-30T19:33:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tenterden%20Leisure%20Centre&oldid=562852",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96358",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Tenterden, Kent, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.066885934078,
+        "lon": 0.69224308887681
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1990",
+          "earliest": "1990-01-01",
+          "latest": "1990-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96377,
+      "name": "The Sovereign Centre",
+      "sourceRevision": 562873,
+      "sourceUpdatedAt": "2026-11-30T19:35:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Sovereign%20Centre&oldid=562873",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96377",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Eastbourne, East Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.782129357957,
+        "lon": 0.31377926088262
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1977",
+          "earliest": "1977-01-01",
+          "latest": "1977-12-31"
+        }
+      },
+      "aliases": [
+        "Eastbourne Leisure Pool",
+        "The Sovereign Centre"
+      ]
     },
     {
       "sourceId": 9664,
