@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-01T02:44:16.817Z",
+  "updatedAt": "2026-12-02T03:09:34.652Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -60210,9 +60210,9 @@
     {
       "sourceId": 3029,
       "name": "The Great Lego Race",
-      "sourceRevision": 538900,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Great%20Lego%20Race%20(Legoland%20Florida)&oldid=538900",
+      "sourceRevision": 563663,
+      "sourceUpdatedAt": "2026-12-01T21:16:08.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Great%20Lego%20Race%20(Legoland%20Florida)&oldid=563663",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3029",
       "aliases": [
@@ -67341,9 +67341,9 @@
     {
       "sourceId": 3372,
       "name": "Balder",
-      "sourceRevision": 534408,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Balder&oldid=534408",
+      "sourceRevision": 563429,
+      "sourceUpdatedAt": "2026-12-01T15:52:23.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Balder&oldid=563429",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3372",
       "aliases": [],
@@ -110283,9 +110283,9 @@
     {
       "sourceId": 5245,
       "name": "Lisebergbanan",
-      "sourceRevision": 554423,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Lisebergbanan&oldid=554423",
+      "sourceRevision": 563430,
+      "sourceUpdatedAt": "2026-12-01T15:53:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lisebergbanan&oldid=563430",
       "license": "CC-BY-SA-4.0",
       "id": "cp-5245",
       "aliases": [],
@@ -136302,9 +136302,9 @@
     {
       "sourceId": 68458,
       "name": "Unknown",
-      "sourceRevision": 561197,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20Vekoma%20Family%20Coaster%20(Cacau%20Park)&oldid=561197",
+      "sourceRevision": 563467,
+      "sourceUpdatedAt": "2026-12-01T17:21:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20Vekoma%20Family%20Coaster%20(Cacau%20Park)&oldid=563467",
       "license": "CC-BY-SA-4.0",
       "id": "cp-68458",
       "aliases": [],
@@ -136335,7 +136335,7 @@
         }
       },
       "rcdb": "https://rcdb.com/22332.htm",
-      "pov": "",
+      "pov": "https://www.youtube.com/watch?v=oEXHzLa2FGU",
       "categories": [],
       "trackCount": 1
     },
@@ -140094,9 +140094,9 @@
     {
       "sourceId": 7235,
       "name": "Goliath",
-      "sourceRevision": 488027,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Goliath%20(Six%20Flags%20Great%20America)&oldid=488027",
+      "sourceRevision": 563667,
+      "sourceUpdatedAt": "2026-12-01T21:16:08.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Goliath%20(Six%20Flags%20Great%20America)&oldid=563667",
       "license": "CC-BY-SA-4.0",
       "id": "cp-7235",
       "aliases": [],
@@ -151561,9 +151561,9 @@
     {
       "sourceId": 77401,
       "name": "Unknown",
-      "sourceRevision": 559328,
-      "sourceUpdatedAt": "2026-11-25T11:38:43.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20(Tivoli%20Gardens%20Intamin%20Half%20Pipe)&oldid=559328",
+      "sourceRevision": 563428,
+      "sourceUpdatedAt": "2026-12-01T15:48:23.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20(Tivoli%20Gardens%20Intamin%20Half%20Pipe)&oldid=563428",
       "license": "CC-BY-SA-4.0",
       "id": "cp-77401",
       "aliases": [],
@@ -181273,9 +181273,9 @@
     {
       "sourceId": 89110,
       "name": "J3 Grand Prix",
-      "sourceRevision": 552574,
-      "sourceUpdatedAt": "2026-11-19T09:47:37.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=J3%20Grand%20Prix&oldid=552574",
+      "sourceRevision": 563448,
+      "sourceUpdatedAt": "2026-12-01T16:29:23.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=J3%20Grand%20Prix&oldid=563448",
       "license": "CC-BY-SA-4.0",
       "id": "cp-89110",
       "aliases": [],
@@ -192275,9 +192275,9 @@
     {
       "sourceId": 947,
       "name": "Wilde Beast",
-      "sourceRevision": 561931,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Wilde%20Beast&oldid=561931",
+      "sourceRevision": 563716,
+      "sourceUpdatedAt": "2026-12-01T21:45:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wilde%20Beast&oldid=563716",
       "license": "CC-BY-SA-4.0",
       "id": "cp-947",
       "aliases": [
@@ -192301,8 +192301,8 @@
       "manufacturer": "",
       "manufacturerRefs": [],
       "type": "Wooden",
-      "status": "Operating",
-      "sourceStatus": "operating",
+      "status": "Under refurbishment",
+      "sourceStatus": "under_refurbishment",
       "dates": {
         "opened": {
           "edtf": "1981-05-23",
@@ -192410,13 +192410,15 @@
     },
     {
       "sourceId": 94724,
-      "name": "Aero Test Lab",
-      "sourceRevision": 558892,
-      "sourceUpdatedAt": "2026-11-23T23:34:56.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Aero%20Test%20Lab&oldid=558892",
+      "name": "Aero Flight Test Lab",
+      "sourceRevision": 563421,
+      "sourceUpdatedAt": "2026-12-01T15:35:37.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Aero%20Flight%20Test%20Lab&oldid=563421",
       "license": "CC-BY-SA-4.0",
       "id": "cp-94724",
-      "aliases": [],
+      "aliases": [
+        "Aero Test Lab"
+      ],
       "legacyIds": [],
       "park": "Kennedy Space Center",
       "parkId": "cp-park-94725",
@@ -192445,7 +192447,9 @@
       },
       "rcdb": "",
       "pov": "",
-      "categories": [],
+      "categories": [
+        "Indoor"
+      ],
       "trackCount": 1
     },
     {
@@ -196133,6 +196137,51 @@
       },
       "rcdb": "https://rcdb.com/17883.htm",
       "pov": "https://www.youtube.com/watch?v=AW334JXNJ50",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 96668,
+      "name": "Comet",
+      "sourceRevision": 563617,
+      "sourceUpdatedAt": "2026-12-01T18:54:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Comet%20(Cascade%20Park)&oldid=563617",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96668",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Cascade Park",
+      "parkId": "cp-park-73799",
+      "sourceParkId": 73799,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "National Amusement Device Company",
+      "manufacturerRefs": [
+        {
+          "id": 52093,
+          "name": "National Amusement Device Company"
+        }
+      ],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1954",
+          "earliest": "1954-01-01",
+          "latest": "1954-12-31"
+        },
+        "closed": {
+          "edtf": "1981",
+          "earliest": "1981-01-01",
+          "latest": "1981-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
       "categories": [],
       "trackCount": 1
     },
@@ -224589,9 +224638,9 @@
     {
       "sourceId": 59774,
       "name": "Northcroft Leisure Centre",
-      "sourceRevision": 481349,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Northcroft%20Leisure%20Centre&oldid=481349",
+      "sourceRevision": 563540,
+      "sourceUpdatedAt": "2026-12-01T18:09:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Northcroft%20Leisure%20Centre&oldid=563540",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-59774",
       "country": "United Kingdom",
@@ -236319,9 +236368,9 @@
     {
       "sourceId": 69940,
       "name": "Guildford Spectrum",
-      "sourceRevision": 464291,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Guildford%20Spectrum&oldid=464291",
+      "sourceRevision": 563525,
+      "sourceUpdatedAt": "2026-12-01T18:05:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Guildford%20Spectrum&oldid=563525",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-69940",
       "country": "United Kingdom",
@@ -258620,6 +258669,141 @@
       ]
     },
     {
+      "sourceId": 96598,
+      "name": "The Triangle",
+      "sourceRevision": 563474,
+      "sourceUpdatedAt": "2026-12-01T17:43:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Triangle&oldid=563474",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96598",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Burgess Hill, West Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.96495688879,
+        "lon": -0.15243970478505
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1999-03-29",
+          "earliest": "1999-03-29",
+          "latest": "1999-03-29"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96607,
+      "name": "Tides Leisure Centre",
+      "sourceRevision": 563485,
+      "sourceUpdatedAt": "2026-12-01T17:47:23.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tides%20Leisure%20Centre&oldid=563485",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96607",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Deal, Kent, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.218411,
+        "lon": 1.396978
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1988-08-12",
+          "earliest": "1988-08-12",
+          "latest": "1988-08-12"
+        },
+        "closed": {
+          "edtf": "2025-03-16",
+          "earliest": "2025-03-16",
+          "latest": "2025-03-16"
+        }
+      },
+      "aliases": [
+        "Tides Leisure Pool",
+        "Tides Leisure Centre"
+      ]
+    },
+    {
+      "sourceId": 96613,
+      "name": "Uckfield Leisure Centre",
+      "sourceRevision": 563493,
+      "sourceUpdatedAt": "2026-12-01T17:49:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Uckfield%20Leisure%20Centre&oldid=563493",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96613",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Uckfield, East Sussex, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.973829016059,
+        "lon": 0.10190792183051
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": [
+        "Utopia Leisure Centre",
+        "Uckfield Leisure Centre"
+      ]
+    },
+    {
+      "sourceId": 96616,
+      "name": "Four Seasons Hotel Hampshire",
+      "sourceRevision": 563498,
+      "sourceUpdatedAt": "2026-12-01T17:51:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Four%20Seasons%20Hotel%20Hampshire&oldid=563498",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96616",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Dogmersfield, Hampshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.257906168336,
+        "lon": -0.8960743807415
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2005-02",
+          "earliest": "2005-02-01",
+          "latest": "2005-02-28"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96619,
+      "name": "Kennet Leisure Centre",
+      "sourceRevision": 563502,
+      "sourceUpdatedAt": "2026-12-01T17:53:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kennet%20Leisure%20Centre&oldid=563502",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96619",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Thatcham, Berkshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.400645197429,
+        "lon": -1.2488989399302
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1996-10-01",
+          "earliest": "1996-10-01",
+          "latest": "1996-10-01"
+        }
+      },
+      "aliases": []
+    },
+    {
       "sourceId": 9664,
       "name": "Disney Adventure World",
       "sourceRevision": 462153,
@@ -258644,6 +258828,63 @@
         "Walt Disney Studios Park",
         "Disney Adventure World"
       ]
+    },
+    {
+      "sourceId": 96647,
+      "name": "Magnet Leisure Centre",
+      "sourceRevision": 563544,
+      "sourceUpdatedAt": "2026-12-01T18:11:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Magnet%20Leisure%20Centre&oldid=563544",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96647",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Maidenhead, Berkshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.525451862647,
+        "lon": -0.71791770588026
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1975",
+          "earliest": "1975-01-01",
+          "latest": "1975-12-31"
+        },
+        "closed": {
+          "edtf": "2020-09",
+          "earliest": "2020-09-01",
+          "latest": "2020-09-30"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96654,
+      "name": "Pool in the Park",
+      "sourceRevision": 563558,
+      "sourceUpdatedAt": "2026-12-01T18:15:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Pool%20in%20the%20Park&oldid=563558",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96654",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Woking, Surrey, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.311220040733,
+        "lon": -0.55652509136742
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1989-08-10",
+          "earliest": "1989-08-10",
+          "latest": "1989-08-10"
+        }
+      },
+      "aliases": []
     },
     {
       "sourceId": 9666,
@@ -258672,6 +258913,35 @@
       "aliases": [
         "Bonfante Gardens",
         "Gilroy Gardens"
+      ]
+    },
+    {
+      "sourceId": 96664,
+      "name": "Tandridge Leisure Centre",
+      "sourceRevision": 563578,
+      "sourceUpdatedAt": "2026-12-01T18:24:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tandridge%20Leisure%20Centre&oldid=563578",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96664",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Oxted, Surrey, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.256598156479,
+        "lon": -0.004675254876158
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1990-04-16",
+          "earliest": "1990-04-16",
+          "latest": "1990-04-16"
+        }
+      },
+      "aliases": [
+        "Tandridge Leisure Pool",
+        "Tandridge Leisure Centre"
       ]
     },
     {
