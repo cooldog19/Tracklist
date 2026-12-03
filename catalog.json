@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-02T03:09:34.652Z",
+  "updatedAt": "2026-12-03T07:54:16.261Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -4306,9 +4306,9 @@
     {
       "sourceId": 1039,
       "name": "Dolphin Coaster",
-      "sourceRevision": 487424,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dolphin%20Coaster%20(Wakayama%20Adventure%20World)&oldid=487424",
+      "sourceRevision": 563918,
+      "sourceUpdatedAt": "2026-12-02T09:49:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dolphin%20Coaster%20(Wakayama%20Adventure%20World)&oldid=563918",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1039",
       "aliases": [],
@@ -4321,11 +4321,11 @@
       "countryCode": "JP",
       "locationKind": "park",
       "coordinates": null,
-      "manufacturer": "Senyo Kogyo Co., Ltd.",
+      "manufacturer": "Senyo Kogyo",
       "manufacturerRefs": [
         {
           "id": 10095,
-          "name": "Senyo Kogyo Co., Ltd."
+          "name": "Senyo Kogyo"
         }
       ],
       "type": "Steel",
@@ -40275,12 +40275,15 @@
     {
       "sourceId": 196,
       "name": "Superman The Ride",
-      "sourceRevision": 489875,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Superman%20The%20Ride&oldid=489875",
+      "sourceRevision": 564394,
+      "sourceUpdatedAt": "2026-12-02T22:20:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Superman%20The%20Ride&oldid=564394",
       "license": "CC-BY-SA-4.0",
       "id": "cp-196",
-      "aliases": [],
+      "aliases": [
+        "Superman: Ride of Steel",
+        "Bizarro"
+      ],
       "legacyIds": [],
       "park": "Six Flags New England",
       "parkId": "cp-park-567",
@@ -123939,9 +123942,9 @@
     {
       "sourceId": 6150,
       "name": "Wild Mouse",
-      "sourceRevision": 490522,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Funtown%20Pier)&oldid=490522",
+      "sourceRevision": 563919,
+      "sourceUpdatedAt": "2026-12-02T09:50:59.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Funtown%20Pier)&oldid=563919",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6150",
       "aliases": [],
@@ -140876,9 +140879,9 @@
     {
       "sourceId": 72786,
       "name": "Dragen",
-      "sourceRevision": 491407,
-      "sourceUpdatedAt": "2026-10-14T17:34:01.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragen%20(Legoland%20Billund)&oldid=491407",
+      "sourceRevision": 563964,
+      "sourceUpdatedAt": "2026-12-02T13:33:45.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragen%20(Legoland%20Billund)&oldid=563964",
       "license": "CC-BY-SA-4.0",
       "id": "cp-72786",
       "aliases": [],
@@ -140912,7 +140915,7 @@
         }
       },
       "rcdb": "https://rcdb.com/1475.htm",
-      "pov": "",
+      "pov": "https://www.youtube.com/watch?v=pEWF-VOX7IQ",
       "categories": [],
       "trackCount": 1
     },
@@ -146656,9 +146659,9 @@
     {
       "sourceId": 75471,
       "name": "Kikker8baan",
-      "sourceRevision": 556424,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Kikker8baan&oldid=556424",
+      "sourceRevision": 563955,
+      "sourceUpdatedAt": "2026-12-02T13:18:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kikker8baan&oldid=563955",
       "license": "CC-BY-SA-4.0",
       "id": "cp-75471",
       "aliases": [],
@@ -151561,9 +151564,9 @@
     {
       "sourceId": 77401,
       "name": "Unknown",
-      "sourceRevision": 563428,
-      "sourceUpdatedAt": "2026-12-01T15:48:23.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20(Tivoli%20Gardens%20Intamin%20Half%20Pipe)&oldid=563428",
+      "sourceRevision": 564196,
+      "sourceUpdatedAt": "2026-12-02T21:01:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20(Tivoli%20Gardens%20Intamin%20Half%20Pipe)&oldid=564196",
       "license": "CC-BY-SA-4.0",
       "id": "cp-77401",
       "aliases": [],
@@ -151590,7 +151593,7 @@
       "status": "Under construction",
       "sourceStatus": "under_construction",
       "dates": {
-        "opened": {
+        "opening": {
           "edtf": "2027",
           "earliest": "2027-01-01",
           "latest": "2027-12-31"
@@ -153531,9 +153534,9 @@
     {
       "sourceId": 78182,
       "name": "Unknown",
-      "sourceRevision": 490311,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20(Belantis)&oldid=490311",
+      "sourceRevision": 563980,
+      "sourceUpdatedAt": "2026-12-02T14:03:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20(Belantis)&oldid=563980",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78182",
       "aliases": [],
@@ -153565,7 +153568,9 @@
       },
       "rcdb": "https://rcdb.com/23519.htm",
       "pov": "",
-      "categories": [],
+      "categories": [
+        "Launched"
+      ],
       "trackCount": 1
     },
     {
@@ -157581,12 +157586,14 @@
     {
       "sourceId": 7903,
       "name": "Ride of Steel",
-      "sourceRevision": 489247,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Ride%20of%20Steel&oldid=489247",
+      "sourceRevision": 564390,
+      "sourceUpdatedAt": "2026-12-02T22:17:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Ride%20of%20Steel&oldid=564390",
       "license": "CC-BY-SA-4.0",
       "id": "cp-7903",
-      "aliases": [],
+      "aliases": [
+        "Superman: Ride of Steel"
+      ],
       "legacyIds": [],
       "park": "Six Flags Darien Lake",
       "parkId": "cp-park-2961",
@@ -166164,9 +166171,9 @@
     {
       "sourceId": 83355,
       "name": "Panorama Rush",
-      "sourceRevision": 493487,
-      "sourceUpdatedAt": "2026-10-20T21:07:56.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Panorama%20Rush&oldid=493487",
+      "sourceRevision": 563956,
+      "sourceUpdatedAt": "2026-12-02T13:18:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Panorama%20Rush&oldid=563956",
       "license": "CC-BY-SA-4.0",
       "id": "cp-83355",
       "aliases": [
@@ -166203,7 +166210,9 @@
       },
       "rcdb": "https://rcdb.com/24262.htm",
       "pov": "",
-      "categories": [],
+      "categories": [
+        "Launched"
+      ],
       "trackCount": 1
     },
     {
@@ -186559,9 +186568,9 @@
     {
       "sourceId": 91522,
       "name": "Bug Run",
-      "sourceRevision": 493990,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Bug%20Run&oldid=493990",
+      "sourceRevision": 564681,
+      "sourceUpdatedAt": "2026-12-03T04:29:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bug%20Run&oldid=564681",
       "license": "CC-BY-SA-4.0",
       "id": "cp-91522",
       "aliases": [],
@@ -186573,7 +186582,10 @@
       "country": "Australia",
       "countryCode": "AU",
       "locationKind": "park",
-      "coordinates": null,
+      "coordinates": {
+        "lat": -26.748952,
+        "lon": 153.046166
+      },
       "manufacturer": "D.P.V. Rides",
       "manufacturerRefs": [
         {
@@ -190783,16 +190795,17 @@
     },
     {
       "sourceId": 927,
-      "name": "DareDeviler",
-      "sourceRevision": 493530,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=The%20Daredeviler&oldid=493530",
+      "name": "The DareDeviler",
+      "sourceRevision": 564266,
+      "sourceUpdatedAt": "2026-12-02T21:50:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Daredeviler&oldid=564266",
       "license": "CC-BY-SA-4.0",
       "id": "cp-927",
       "aliases": [
         "Top Gun",
         "Flight Deck",
-        "The Daredeviler"
+        "The Daredeviler",
+        "DareDeviler"
       ],
       "legacyIds": [],
       "park": "Canada's Wonderland",
@@ -227535,9 +227548,9 @@
     {
       "sourceId": 61951,
       "name": "Andersonstown Leisure Centre",
-      "sourceRevision": 464108,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Andersonstown%20Leisure%20Centre&oldid=464108",
+      "sourceRevision": 564105,
+      "sourceUpdatedAt": "2026-12-02T18:13:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Andersonstown%20Leisure%20Centre&oldid=564105",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-61951",
       "country": "United Kingdom",
@@ -230224,9 +230237,9 @@
     {
       "sourceId": 64164,
       "name": "Gustavsvik Lost City",
-      "sourceRevision": 462595,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Gustavsvik%20Lost%20City&oldid=462595",
+      "sourceRevision": 563896,
+      "sourceUpdatedAt": "2026-12-02T08:20:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Gustavsvik%20Lost%20City&oldid=563896",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-64164",
       "country": "Sweden",
@@ -254852,9 +254865,9 @@
     {
       "sourceId": 93617,
       "name": "Pentwyn Leisure Centre",
-      "sourceRevision": 540414,
-      "sourceUpdatedAt": "2026-11-09T17:32:13.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Pentwyn%20Leisure%20Centre&oldid=540414",
+      "sourceRevision": 564101,
+      "sourceUpdatedAt": "2026-12-02T18:13:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Pentwyn%20Leisure%20Centre&oldid=564101",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-93617",
       "country": "United Kingdom",
@@ -255147,9 +255160,9 @@
     {
       "sourceId": 93773,
       "name": "East End Pool",
-      "sourceRevision": 541948,
-      "sourceUpdatedAt": "2026-11-10T21:47:47.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=East%20End%20Pool&oldid=541948",
+      "sourceRevision": 564099,
+      "sourceUpdatedAt": "2026-12-02T18:11:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=East%20End%20Pool&oldid=564099",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-93773",
       "country": "United Kingdom",
@@ -256373,9 +256386,9 @@
     {
       "sourceId": 94528,
       "name": "One NK",
-      "sourceRevision": 547727,
-      "sourceUpdatedAt": "2026-11-15T11:58:01.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=One%20NK&oldid=547727",
+      "sourceRevision": 564106,
+      "sourceUpdatedAt": "2026-12-02T18:15:02.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=One%20NK&oldid=564106",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-94528",
       "country": "United Kingdom",
@@ -257488,9 +257501,9 @@
     {
       "sourceId": 95396,
       "name": "Archway Leisure Centre",
-      "sourceRevision": 558726,
-      "sourceUpdatedAt": "2026-11-23T20:47:55.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Archway%20Leisure%20Centre&oldid=558726",
+      "sourceRevision": 564098,
+      "sourceUpdatedAt": "2026-12-02T18:11:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Archway%20Leisure%20Centre&oldid=564098",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-95396",
       "country": "United Kingdom",
@@ -257534,9 +257547,9 @@
     {
       "sourceId": 95413,
       "name": "Britannia Leisure Centre",
-      "sourceRevision": 558767,
-      "sourceUpdatedAt": "2026-11-23T21:17:10.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Britannia%20Leisure%20Centre&oldid=558767",
+      "sourceRevision": 564096,
+      "sourceUpdatedAt": "2026-12-02T18:11:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Britannia%20Leisure%20Centre&oldid=564096",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-95413",
       "country": "United Kingdom",
@@ -257646,9 +257659,9 @@
     {
       "sourceId": 95538,
       "name": "Leyton Leisure Centre",
-      "sourceRevision": 559110,
-      "sourceUpdatedAt": "2026-11-24T18:18:53.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Leyton%20Leisure%20Centre&oldid=559110",
+      "sourceRevision": 564097,
+      "sourceUpdatedAt": "2026-12-02T18:11:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Leyton%20Leisure%20Centre&oldid=564097",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-95538",
       "country": "United Kingdom",
@@ -257832,9 +257845,9 @@
     {
       "sourceId": 95679,
       "name": "Woolwich Waves",
-      "sourceRevision": 560051,
-      "sourceUpdatedAt": "2026-11-26T20:44:01.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Woolwich%20Waves&oldid=560051",
+      "sourceRevision": 564100,
+      "sourceUpdatedAt": "2026-12-02T18:13:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Woolwich%20Waves&oldid=564100",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-95679",
       "country": "United Kingdom",
@@ -258642,9 +258655,9 @@
     {
       "sourceId": 96377,
       "name": "The Sovereign Centre",
-      "sourceRevision": 562873,
-      "sourceUpdatedAt": "2026-11-30T19:35:09.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=The%20Sovereign%20Centre&oldid=562873",
+      "sourceRevision": 564103,
+      "sourceUpdatedAt": "2026-12-02T18:13:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Sovereign%20Centre&oldid=564103",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-96377",
       "country": "United Kingdom",
@@ -259017,6 +259030,58 @@
       ]
     },
     {
+      "sourceId": 96744,
+      "name": "Swan Pool and Leisure Centre",
+      "sourceRevision": 564001,
+      "sourceUpdatedAt": "2026-12-02T16:12:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Swan%20Pool%20and%20Leisure%20Centre&oldid=564001",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96744",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Buckingham, Buckinghamshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.993766660296,
+        "lon": -0.98327621130296
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1996-03-23",
+          "earliest": "1996-03-23",
+          "latest": "1996-03-23"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96746,
+      "name": "Romsey Rapids",
+      "sourceRevision": 564008,
+      "sourceUpdatedAt": "2026-12-02T16:16:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Romsey%20Rapids&oldid=564008",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96746",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Romsey, Hampshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.986424787784,
+        "lon": -1.4892569133119
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1990-03",
+          "earliest": "1990-03-01",
+          "latest": "1990-03-31"
+        }
+      },
+      "aliases": []
+    },
+    {
       "sourceId": 9676,
       "name": "Hopi Hari",
       "sourceRevision": 462628,
@@ -259038,6 +259103,167 @@
         }
       },
       "aliases": []
+    },
+    {
+      "sourceId": 96776,
+      "name": "Windsor Leisure Centre",
+      "sourceRevision": 564081,
+      "sourceUpdatedAt": "2026-12-02T18:04:02.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Windsor%20Leisure%20Centre&oldid=564081",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96776",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Windsor, Berkshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.485729553034,
+        "lon": -0.62147361817672
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1987-04",
+          "earliest": "1987-04-01",
+          "latest": "1987-04-30"
+        }
+      },
+      "aliases": [
+        "Windsor Leisure Pool",
+        "Windsor Leisure Centre"
+      ]
+    },
+    {
+      "sourceId": 96789,
+      "name": "Didcot Wave Leisure Centre",
+      "sourceRevision": 564102,
+      "sourceUpdatedAt": "2026-12-02T18:13:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Didcot%20Wave%20Leisure%20Centre&oldid=564102",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96789",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Didcot, Oxfordshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.600909010352,
+        "lon": -1.2494714526295
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1993",
+          "earliest": "1993-01-01",
+          "latest": "1993-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96818,
+      "name": "The Chiltern Pools",
+      "sourceRevision": 564152,
+      "sourceUpdatedAt": "2026-12-02T19:11:03.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Chiltern%20Pools&oldid=564152",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96818",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Amersham, Buckinghamshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.676205,
+        "lon": -0.601398
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[1968..1969]",
+          "earliest": "1968-01-01",
+          "latest": "1969-12-31"
+        },
+        "closed": {
+          "edtf": "[..2021]",
+          "earliest": null,
+          "latest": "2021-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96823,
+      "name": "The Quays",
+      "sourceRevision": 564156,
+      "sourceUpdatedAt": "2026-12-02T19:16:48.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Quays&oldid=564156",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96823",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Southampton, Hampshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.900469549947,
+        "lon": -1.4074898613041
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1999",
+          "earliest": "1999-01-01",
+          "latest": "1999-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96833,
+      "name": "Woodgreen Leisure Centre",
+      "sourceRevision": 564180,
+      "sourceUpdatedAt": "2026-12-02T20:41:18.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Woodgreen%20Leisure%20Centre&oldid=564180",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96833",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Banbury, Oxfordshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.061978745541,
+        "lon": -1.3509238130311
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 96839,
+      "name": "Bodmin Leisure Centre",
+      "sourceRevision": 564204,
+      "sourceUpdatedAt": "2026-12-02T21:20:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bodmin%20Leisure%20Centre&oldid=564204",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96839",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bodmin, Cornwall, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.45562200217,
+        "lon": -4.7100716063806
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1986",
+          "earliest": "1986-01-01",
+          "latest": "1986-12-31"
+        }
+      },
+      "aliases": [
+        "Dragon Leisure Centre",
+        "Bodmin Leisure Centre"
+      ]
     },
     {
       "sourceId": 9684,
@@ -259063,6 +259289,121 @@
       "aliases": []
     },
     {
+      "sourceId": 96850,
+      "name": "Bude Leisure Centre",
+      "sourceRevision": 564219,
+      "sourceUpdatedAt": "2026-12-02T21:24:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bude%20Leisure%20Centre&oldid=564219",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96850",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bude, Cornwall, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.827476158893,
+        "lon": -4.5296050743754
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1990",
+          "earliest": "1990-01-01",
+          "latest": "1990-12-31"
+        }
+      },
+      "aliases": [
+        "Splash Leisure Pool",
+        "Bude Leisure Centre"
+      ]
+    },
+    {
+      "sourceId": 96861,
+      "name": "Finlake Falls",
+      "sourceRevision": 564250,
+      "sourceUpdatedAt": "2026-12-02T21:35:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Finlake%20Falls&oldid=564250",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96861",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Chudleigh, Devon, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.598972716449,
+        "lon": -3.6278210400465
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2018-02-15",
+          "earliest": "2018-02-15",
+          "latest": "2018-02-15"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96864,
+      "name": "Hendra Holiday Park",
+      "sourceRevision": 564257,
+      "sourceUpdatedAt": "2026-12-02T21:41:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Hendra%20Holiday%20Park&oldid=564257",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96864",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Newquay, Cornwall, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.401011348937,
+        "lon": -5.0482962654964
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 96868,
+      "name": "Ladram Bay Holiday Park",
+      "sourceRevision": 564263,
+      "sourceUpdatedAt": "2026-12-02T21:49:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Ladram%20Bay%20Holiday%20Park&oldid=564263",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96868",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Otterton, Budleigh Salterton, Devon, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.660013100723,
+        "lon": -3.2797426923089
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 96871,
+      "name": "Lady's Mile Holiday Park",
+      "sourceRevision": 564269,
+      "sourceUpdatedAt": "2026-12-02T21:52:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lady's%20Mile%20Holiday%20Park&oldid=564269",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96871",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Dawlish, Devon, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.595537053598,
+        "lon": -3.4589697016041
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
       "sourceId": 9689,
       "name": "Movieland Park",
       "sourceRevision": 463143,
@@ -259081,6 +259422,61 @@
           "edtf": "2002",
           "earliest": "2002-01-01",
           "latest": "2002-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96904,
+      "name": "Newquay Leisure World",
+      "sourceRevision": 564329,
+      "sourceUpdatedAt": "2026-12-02T22:00:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Newquay%20Leisure%20World&oldid=564329",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96904",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Newquay, Cornwall, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.410586052996,
+        "lon": -5.068516797287
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..1990]",
+          "earliest": null,
+          "latest": "1990-12-31"
+        }
+      },
+      "aliases": [
+        "Newquay Waterworld",
+        "Newquay Leisure World"
+      ]
+    },
+    {
+      "sourceId": 96909,
+      "name": "Ships and Castles Leisure Centre",
+      "sourceRevision": 564393,
+      "sourceUpdatedAt": "2026-12-02T22:18:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Ships%20and%20Castles%20Leisure%20Centre&oldid=564393",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96909",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Falmouth, Cornwall, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.150022149003,
+        "lon": -5.0525141148795
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1992-12-27",
+          "earliest": "1992-12-27",
+          "latest": "1992-12-27"
         }
       },
       "aliases": []
