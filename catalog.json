@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-04T08:04:21.665Z",
+  "updatedAt": "2026-12-04T21:01:39.907Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -100481,9 +100481,9 @@
     {
       "sourceId": 49068,
       "name": "Wild Mouse",
-      "sourceRevision": 490541,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Antibes%20Land)&oldid=490541",
+      "sourceRevision": 565144,
+      "sourceUpdatedAt": "2026-12-04T14:20:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Antibes%20Land)&oldid=565144",
       "license": "CC-BY-SA-4.0",
       "id": "cp-49068",
       "aliases": [],
@@ -125664,9 +125664,9 @@
     {
       "sourceId": 6224,
       "name": "Descente en Schlitt'",
-      "sourceRevision": 487334,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Descente%20en%20Schlitt'&oldid=487334",
+      "sourceRevision": 565154,
+      "sourceUpdatedAt": "2026-12-04T14:32:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Descente%20en%20Schlitt'&oldid=565154",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6224",
       "aliases": [],
@@ -130394,9 +130394,9 @@
     {
       "sourceId": 6491,
       "name": "New Wilder Wild Mouse",
-      "sourceRevision": 488942,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=New%20Wilder%20Wild%20Mouse&oldid=488942",
+      "sourceRevision": 565146,
+      "sourceUpdatedAt": "2026-12-04T14:26:44.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=New%20Wilder%20Wild%20Mouse&oldid=565146",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6491",
       "aliases": [
@@ -130414,8 +130414,13 @@
         "lat": 40.983886676,
         "lon": -111.8945044656
       },
-      "manufacturer": "",
-      "manufacturerRefs": [],
+      "manufacturer": "Mack Rides",
+      "manufacturerRefs": [
+        {
+          "id": 2393,
+          "name": "Mack Rides"
+        }
+      ],
       "type": "Wooden",
       "status": "Defunct",
       "sourceStatus": "defunct",
@@ -135791,9 +135796,9 @@
     {
       "sourceId": 67954,
       "name": "Tecuani Beast",
-      "sourceRevision": 489959,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tecuani%20Beast&oldid=489959",
+      "sourceRevision": 565316,
+      "sourceUpdatedAt": "2026-12-04T18:09:01.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tecuani%20Beast&oldid=565316",
       "license": "CC-BY-SA-4.0",
       "id": "cp-67954",
       "aliases": [],
@@ -139916,9 +139921,9 @@
     {
       "sourceId": 72114,
       "name": "Kålmasken",
-      "sourceRevision": 531141,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=K%C3%A5lmasken&oldid=531141",
+      "sourceRevision": 565132,
+      "sourceUpdatedAt": "2026-12-04T09:15:27.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=K%C3%A5lmasken%20(Tosselilla)&oldid=565132",
       "license": "CC-BY-SA-4.0",
       "id": "cp-72114",
       "aliases": [],
@@ -142489,9 +142494,9 @@
     {
       "sourceId": 73435,
       "name": "Big LEGO Coaster",
-      "sourceRevision": 486877,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Big%20LEGO%20Coaster%20(Legoland%20Shenzhen)&oldid=486877",
+      "sourceRevision": 565365,
+      "sourceUpdatedAt": "2026-12-04T20:47:26.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Big%20LEGO%20Coaster%20(Legoland%20Shenzhen)&oldid=565365",
       "license": "CC-BY-SA-4.0",
       "id": "cp-73435",
       "aliases": [],
@@ -142516,9 +142521,9 @@
       "sourceStatus": "under_construction",
       "dates": {
         "opening": {
-          "edtf": "2026",
-          "earliest": "2026-01-01",
-          "latest": "2026-12-31"
+          "edtf": "2027",
+          "earliest": "2027-01-01",
+          "latest": "2027-12-31"
         }
       },
       "rcdb": "https://rcdb.com/22725.htm",
@@ -172899,9 +172904,9 @@
     {
       "sourceId": 84767,
       "name": "Mountain Coaster",
-      "sourceRevision": 488928,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mountain%20Coaster%20(SkiStar%20Hammarbybacken)&oldid=488928",
+      "sourceRevision": 565130,
+      "sourceUpdatedAt": "2026-12-04T09:09:12.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mountain%20Coaster%20(SkiStar%20Hammarbybacken)&oldid=565130",
       "license": "CC-BY-SA-4.0",
       "id": "cp-84767",
       "aliases": [],
@@ -179325,9 +179330,9 @@
     {
       "sourceId": 8755,
       "name": "Speedy Bob",
-      "sourceRevision": 489679,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Speedy%20Bob&oldid=489679",
+      "sourceRevision": 565141,
+      "sourceUpdatedAt": "2026-12-04T14:17:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Speedy%20Bob&oldid=565141",
       "license": "CC-BY-SA-4.0",
       "id": "cp-8755",
       "aliases": [],
@@ -179370,9 +179375,9 @@
     {
       "sourceId": 8758,
       "name": "Vértigo",
-      "sourceRevision": 490434,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=V%C3%A9rtigo&oldid=490434",
+      "sourceRevision": 565142,
+      "sourceUpdatedAt": "2026-12-04T14:18:59.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=V%C3%A9rtigo&oldid=565142",
       "license": "CC-BY-SA-4.0",
       "id": "cp-8758",
       "aliases": [
@@ -191322,9 +191327,9 @@
     {
       "sourceId": 93348,
       "name": "Simbi Rush",
-      "sourceRevision": 564973,
-      "sourceUpdatedAt": "2026-12-03T18:58:27.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Simbi%20Rush&oldid=564973",
+      "sourceRevision": 565357,
+      "sourceUpdatedAt": "2026-12-04T20:24:26.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Simbi%20Rush&oldid=565357",
       "license": "CC-BY-SA-4.0",
       "id": "cp-93348",
       "aliases": [
@@ -196623,6 +196628,88 @@
       "trackCount": 1
     },
     {
+      "sourceId": 96978,
+      "name": "Mountain Coaster",
+      "sourceRevision": 565131,
+      "sourceUpdatedAt": "2026-12-04T09:11:42.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mountain%20Coaster%20(Lindvallen)&oldid=565131",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96978",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Lindvallen",
+      "parkId": "",
+      "sourceParkId": null,
+      "parkAliases": [],
+      "country": "Sweden",
+      "countryCode": "SE",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Wiegand",
+      "manufacturerRefs": [
+        {
+          "id": 8270,
+          "name": "Wiegand"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2023-07-01",
+          "earliest": "2023-07-01",
+          "latest": "2023-07-01"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 96980,
+      "name": "Rodelbana",
+      "sourceRevision": 565129,
+      "sourceUpdatedAt": "2026-12-04T09:07:57.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Rodelbana%20(Isaberg%20Mountain%20Resort)&oldid=565129",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96980",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Isaberg Mountain Resort",
+      "parkId": "",
+      "sourceParkId": null,
+      "parkAliases": [],
+      "country": "Sweden",
+      "countryCode": "SE",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Wiegand",
+      "manufacturerRefs": [
+        {
+          "id": 8270,
+          "name": "Wiegand"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2019-05-21",
+          "earliest": "2019-05-21",
+          "latest": "2019-05-21"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Alpine coaster"
+      ],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9702,
       "name": "Han-Katten",
       "sourceRevision": 493370,
@@ -196713,6 +196800,49 @@
         "Spinning",
         "Enclosed",
         "Dark ride"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97060,
+      "name": "Magic Mountain Falls",
+      "sourceRevision": 565343,
+      "sourceUpdatedAt": "2026-12-04T19:02:10.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Magic%20Mountain%20Falls&oldid=565343",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97060",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "",
+      "parkId": "",
+      "sourceParkId": null,
+      "parkAliases": [],
+      "country": "Brazil",
+      "countryCode": "BR",
+      "locationKind": "standalone",
+      "coordinates": null,
+      "manufacturer": "Nova Atrações",
+      "manufacturerRefs": [
+        {
+          "id": null,
+          "name": "Nova Atrações"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "[2011..]",
+          "earliest": "2011-01-01",
+          "latest": null
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie",
+        "Indoor"
       ],
       "trackCount": 1
     },
@@ -239255,14 +239385,14 @@
     {
       "sourceId": 72494,
       "name": "Sedgemoor Splash",
-      "sourceRevision": 464460,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Sedgemoor%20Splash&oldid=464460",
+      "sourceRevision": 565341,
+      "sourceUpdatedAt": "2026-12-04T18:49:40.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Sedgemoor%20Splash&oldid=565341",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-72494",
       "country": "United Kingdom",
       "countryCode": "GB",
-      "place": "Bridgewater, Somerset, England",
+      "place": "Bridgwater, Somerset, England",
       "state": "",
       "coordinates": {
         "lat": 51.129915,
@@ -239271,9 +239401,9 @@
       "status": "Defunct",
       "dates": {
         "opened": {
-          "edtf": "1991-04",
-          "earliest": "1991-04-01",
-          "latest": "1991-04-30"
+          "edtf": "1991-03-29",
+          "earliest": "1991-03-29",
+          "latest": "1991-03-29"
         },
         "closed": {
           "edtf": "2009-08-30",
@@ -259635,6 +259765,227 @@
           "edtf": "1991-09",
           "earliest": "1991-09-01",
           "latest": "1991-09-30"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96989,
+      "name": "Центральний Парк Культури та Відпочинку",
+      "sourceRevision": 565164,
+      "sourceUpdatedAt": "2026-12-04T15:58:00.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tsentral%CA%B9nyy%20Park%20Kul%CA%B9tury%20ta%20Vidpochynku&oldid=565164",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96989",
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "place": "Chernihiv",
+      "state": "",
+      "coordinates": {
+        "lat": 51.49767,
+        "lon": 31.322547
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1964",
+          "earliest": "1964-01-01",
+          "latest": "1964-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97005,
+      "name": "Riviera International Centre",
+      "sourceRevision": 565204,
+      "sourceUpdatedAt": "2026-12-04T16:43:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Riviera%20International%20Centre&oldid=565204",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97005",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Torquay, Devon, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.464687599294,
+        "lon": -3.5386988704453
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1987-05-01",
+          "earliest": "1987-05-01",
+          "latest": "1987-05-01"
+        }
+      },
+      "aliases": [
+        "English Riviera Centre",
+        "Riviera International Centre"
+      ]
+    },
+    {
+      "sourceId": 97011,
+      "name": "Bath Sports and Leisure Centre",
+      "sourceRevision": 565220,
+      "sourceUpdatedAt": "2026-12-04T16:52:46.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bath%20Sports%20and%20Leisure%20Centre&oldid=565220",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97011",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bath, Somerset, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.381600126044,
+        "lon": -2.35401916021
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1975",
+          "earliest": "1975-01-01",
+          "latest": "1975-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97016,
+      "name": "Easton Leisure Centre",
+      "sourceRevision": 565235,
+      "sourceUpdatedAt": "2026-12-04T17:00:31.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Easton%20Leisure%20Centre&oldid=565235",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97016",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Easton, Bristol, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.459599435485,
+        "lon": -2.5736685700752
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1989-01-28",
+          "earliest": "1989-01-28",
+          "latest": "1989-01-28"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97022,
+      "name": "Five Rivers Health and Wellbeing Centre",
+      "sourceRevision": 565241,
+      "sourceUpdatedAt": "2026-12-04T17:10:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Five%20Rivers%20Health%20and%20Wellbeing%20Centre&oldid=565241",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97022",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Salisbury, Wiltshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.078308918597,
+        "lon": -1.8033862906356
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2002-07",
+          "earliest": "2002-07-01",
+          "latest": "2002-07-31"
+        }
+      },
+      "aliases": [
+        "Five Rivers Leisure Centre",
+        "Five Rivers Health and Wellbeing Centre"
+      ]
+    },
+    {
+      "sourceId": 97028,
+      "name": "Gloucester Leisure Centre",
+      "sourceRevision": 565262,
+      "sourceUpdatedAt": "2026-12-04T17:36:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Gloucester%20Leisure%20Centre&oldid=565262",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97028",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Gloucester, Gloucestershire, England",
+      "state": "",
+      "coordinates": null,
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[..1973]",
+          "earliest": null,
+          "latest": "1973-12-31"
+        },
+        "closed": {
+          "edtf": "1998-07-19",
+          "earliest": "1998-07-19",
+          "latest": "1998-07-19"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97031,
+      "name": "Oasis Leisure Centre",
+      "sourceRevision": 565270,
+      "sourceUpdatedAt": "2026-12-04T17:43:46.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Oasis%20Leisure%20Centre&oldid=565270",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97031",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Swindon, Wiltshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.567512084091,
+        "lon": -1.7913709567586
+      },
+      "status": "Standing but not operating",
+      "dates": {
+        "opened": {
+          "edtf": "1976-01-01",
+          "earliest": "1976-01-01",
+          "latest": "1976-01-01"
+        },
+        "closed": {
+          "edtf": "2020",
+          "earliest": "2020-01-01",
+          "latest": "2020-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97047,
+      "name": "Olympiad Leisure Centre",
+      "sourceRevision": 565305,
+      "sourceUpdatedAt": "2026-12-04T18:04:31.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Olympiad%20Leisure%20Centre&oldid=565305",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97047",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Chippenham, Wiltshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.461117720225,
+        "lon": -2.1136862686319
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1989-05",
+          "earliest": "1989-05-01",
+          "latest": "1989-05-31"
         }
       },
       "aliases": []
