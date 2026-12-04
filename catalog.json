@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-03T07:54:16.261Z",
+  "updatedAt": "2026-12-04T08:04:21.665Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -20064,9 +20064,9 @@
     {
       "sourceId": 13505,
       "name": "The Steel Curtain",
-      "sourceRevision": 559178,
-      "sourceUpdatedAt": "2026-11-30T03:17:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=The%20Steel%20Curtain&oldid=559178",
+      "sourceRevision": 564923,
+      "sourceUpdatedAt": "2026-12-03T15:59:56.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Steel%20Curtain&oldid=564923",
       "license": "CC-BY-SA-4.0",
       "id": "cp-13505",
       "aliases": [],
@@ -39533,9 +39533,9 @@
     {
       "sourceId": 1875,
       "name": "Cheetah Hunt",
-      "sourceRevision": 487031,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cheetah%20Hunt&oldid=487031",
+      "sourceRevision": 565044,
+      "sourceUpdatedAt": "2026-12-04T00:59:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cheetah%20Hunt&oldid=565044",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1875",
       "aliases": [],
@@ -39565,8 +39565,8 @@
         }
       ],
       "type": "Steel",
-      "status": "Operating",
-      "sourceStatus": "operating",
+      "status": "Under refurbishment",
+      "sourceStatus": "under_refurbishment",
       "dates": {
         "opened": {
           "edtf": "2011-05-27",
@@ -86410,9 +86410,9 @@
     {
       "sourceId": 43890,
       "name": "Luna",
-      "sourceRevision": 491907,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Luna%20(Liseberg)&oldid=491907",
+      "sourceRevision": 564932,
+      "sourceUpdatedAt": "2026-12-03T17:55:12.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Luna%20(Liseberg)&oldid=564932",
       "license": "CC-BY-SA-4.0",
       "id": "cp-43890",
       "aliases": [],
@@ -118698,9 +118698,9 @@
     {
       "sourceId": 58025,
       "name": "Rapterra",
-      "sourceRevision": 562722,
-      "sourceUpdatedAt": "2026-11-30T17:55:09.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Rapterra&oldid=562722",
+      "sourceRevision": 564920,
+      "sourceUpdatedAt": "2026-12-03T15:53:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Rapterra&oldid=564920",
       "license": "CC-BY-SA-4.0",
       "id": "cp-58025",
       "aliases": [],
@@ -153157,9 +153157,9 @@
     {
       "sourceId": 78047,
       "name": "Fast and Furry-ous",
-      "sourceRevision": 487708,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Fast%20and%20Furry-ous&oldid=487708",
+      "sourceRevision": 565032,
+      "sourceUpdatedAt": "2026-12-03T21:57:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Fast%20and%20Furry-ous&oldid=565032",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78047",
       "aliases": [],
@@ -153191,7 +153191,9 @@
       },
       "rcdb": "https://rcdb.com/15670.htm",
       "pov": "",
-      "categories": [],
+      "categories": [
+        "Inverted"
+      ],
       "trackCount": 1
     },
     {
@@ -161103,9 +161105,9 @@
     {
       "sourceId": 81763,
       "name": "Tom and Jerry Swiss Cheese Spin",
-      "sourceRevision": 490165,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tom%20and%20Jerry%20Swiss%20Cheese%20Spin&oldid=490165",
+      "sourceRevision": 565033,
+      "sourceUpdatedAt": "2026-12-03T21:57:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tom%20and%20Jerry%20Swiss%20Cheese%20Spin&oldid=565033",
       "license": "CC-BY-SA-4.0",
       "id": "cp-81763",
       "aliases": [],
@@ -161137,7 +161139,9 @@
       },
       "rcdb": "https://rcdb.com/15017.htm",
       "pov": "",
-      "categories": [],
+      "categories": [
+        "Spinning"
+      ],
       "trackCount": 1
     },
     {
@@ -189035,9 +189039,9 @@
     {
       "sourceId": 91976,
       "name": "Bobsled",
-      "sourceRevision": 495792,
-      "sourceUpdatedAt": "2026-10-25T18:41:41.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Bobsled%20(Samford%20Grass%20Ski%20Park)&oldid=495792",
+      "sourceRevision": 565076,
+      "sourceUpdatedAt": "2026-12-04T04:36:10.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bobsled%20(Samford%20Grass%20Ski%20Park)&oldid=565076",
       "license": "CC-BY-SA-4.0",
       "id": "cp-91976",
       "aliases": [],
@@ -191318,9 +191322,9 @@
     {
       "sourceId": 93348,
       "name": "Simbi Rush",
-      "sourceRevision": 556470,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Simbi%20Rush&oldid=556470",
+      "sourceRevision": 564973,
+      "sourceUpdatedAt": "2026-12-03T18:58:27.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Simbi%20Rush&oldid=564973",
       "license": "CC-BY-SA-4.0",
       "id": "cp-93348",
       "aliases": [
@@ -195823,14 +195827,14 @@
     {
       "sourceId": 96236,
       "name": "Spinning Coaster",
-      "sourceRevision": 562527,
-      "sourceUpdatedAt": "2026-11-30T12:52:21.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20(Infunity)&oldid=562527",
+      "sourceRevision": 564887,
+      "sourceUpdatedAt": "2026-12-03T12:18:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20(Infunity)&oldid=564887",
       "license": "CC-BY-SA-4.0",
       "id": "cp-96236",
       "aliases": [],
       "legacyIds": [],
-      "park": "Infunity",
+      "park": "Fun Tiki",
       "parkId": "",
       "sourceParkId": null,
       "parkAliases": [],
@@ -196576,6 +196580,46 @@
         "Launched",
         "Shuttle"
       ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 96940,
+      "name": "Go-Gator",
+      "sourceRevision": 564931,
+      "sourceUpdatedAt": "2026-12-03T17:50:57.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Go-Gator%20(Kiwanis%20Kiddieland)&oldid=564931",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-96940",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Kiwanis Kiddieland",
+      "parkId": "cp-park-96937",
+      "sourceParkId": 96937,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Wisdom Rides",
+      "manufacturerRefs": [
+        {
+          "id": 11854,
+          "name": "Wisdom Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..2008]",
+          "earliest": null,
+          "latest": "2008-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
       "trackCount": 1
     },
     {
@@ -224817,10 +224861,10 @@
     },
     {
       "sourceId": 59928,
-      "name": "Great Escape Lodge & Indoor Waterpark",
-      "sourceRevision": 462538,
-      "sourceUpdatedAt": "2026-10-16T16:35:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Great%20Escape%20Lodge%20%26%20Indoor%20Waterpark&oldid=462538",
+      "name": "Great Escape Lodge",
+      "sourceRevision": 565052,
+      "sourceUpdatedAt": "2026-12-04T01:08:46.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Great%20Escape%20Lodge&oldid=565052",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-59928",
       "country": "United States",
@@ -224841,7 +224885,8 @@
       },
       "aliases": [
         "Six Flags Great Escape Lodge & Indoor Waterpark",
-        "Great Escape Lodge & Indoor Waterpark"
+        "Great Escape Lodge & Indoor Waterpark",
+        "Great Escape Lodge"
       ]
     },
     {
@@ -259541,6 +259586,58 @@
         "Bellewaerde Park",
         "Bellewaerde"
       ]
+    },
+    {
+      "sourceId": 96937,
+      "name": "Kiwanis Kiddieland",
+      "sourceRevision": 564915,
+      "sourceUpdatedAt": "2026-12-03T14:59:55.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kiwanis%20Kiddieland&oldid=564915",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96937",
+      "country": "United States",
+      "countryCode": "US",
+      "place": "Merced",
+      "state": "California",
+      "coordinates": {
+        "lat": 37.312927242,
+        "lon": -120.4855070257
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1957",
+          "earliest": "1957-01-01",
+          "latest": "1957-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 96945,
+      "name": "Plymouth Pavilions",
+      "sourceRevision": 564994,
+      "sourceUpdatedAt": "2026-12-03T19:56:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Plymouth%20Pavilions&oldid=564994",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-96945",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Plymouth, Devon, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.368921501155,
+        "lon": -4.1499278944728
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1991-09",
+          "earliest": "1991-09-01",
+          "latest": "1991-09-30"
+        }
+      },
+      "aliases": []
     },
     {
       "sourceId": 974,
