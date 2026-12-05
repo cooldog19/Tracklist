@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-04T21:01:39.907Z",
+  "updatedAt": "2026-12-05T08:06:39.787Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -11864,16 +11864,16 @@
     {
       "sourceId": 11515,
       "name": "Hoverla",
-      "sourceRevision": 488180,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Hoverla%20(Tsentral%CA%B9nyy%20Park%20Kul%CA%B9tury)&oldid=488180",
+      "sourceRevision": 565161,
+      "sourceUpdatedAt": "2026-12-05T03:17:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Hoverla%20(Tsentral%CA%B9nyy%20Park%20Kul%CA%B9tury)&oldid=565161",
       "license": "CC-BY-SA-4.0",
       "id": "cp-11515",
       "aliases": [],
       "legacyIds": [],
-      "park": "Tsentralʹnyy Park Kulʹtury",
-      "parkId": "",
-      "sourceParkId": null,
+      "park": "Центральний Парк Культури та Відпочинку",
+      "parkId": "cp-park-96989",
+      "sourceParkId": 96989,
       "parkAliases": [],
       "country": "Ukraine",
       "countryCode": "UA",
@@ -57045,9 +57045,9 @@
     {
       "sourceId": 2843,
       "name": "Vilda Musen",
-      "sourceRevision": 559942,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Vilda%20Musen&oldid=559942",
+      "sourceRevision": 565476,
+      "sourceUpdatedAt": "2026-12-04T22:04:12.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Vilda%20Musen&oldid=565476",
       "license": "CC-BY-SA-4.0",
       "id": "cp-2843",
       "aliases": [],
@@ -57078,11 +57078,6 @@
           "edtf": "2003-04-18",
           "earliest": "2003-04-18",
           "latest": "2003-04-18"
-        },
-        "closed": {
-          "edtf": "2025",
-          "earliest": "2025-01-01",
-          "latest": "2025-12-31"
         }
       },
       "rcdb": "https://rcdb.com/1651.htm",
@@ -136525,9 +136520,9 @@
     {
       "sourceId": 6852,
       "name": "Twistosaurus",
-      "sourceRevision": 546772,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Twistosaurus&oldid=546772",
+      "sourceRevision": 565523,
+      "sourceUpdatedAt": "2026-12-04T23:04:57.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Twistosaurus&oldid=565523",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6852",
       "aliases": [],
@@ -136564,7 +136559,7 @@
       "pov": "https://www.youtube.com/watch?v=vVj0yqd8Epg",
       "categories": [
         "Spinning",
-        "Kiddie"
+        "Family"
       ],
       "trackCount": 1
     },
@@ -169527,9 +169522,9 @@
     {
       "sourceId": 84036,
       "name": "Unknown",
-      "sourceRevision": 489127,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Project%20Dojo&oldid=489127",
+      "sourceRevision": 565618,
+      "sourceUpdatedAt": "2026-12-05T04:00:45.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Project%20Dojo&oldid=565618",
       "license": "CC-BY-SA-4.0",
       "id": "cp-84036",
       "aliases": [],
@@ -247548,22 +247543,25 @@
     {
       "sourceId": 80747,
       "name": "Thrillz Indoor Adventure Amusement Park",
-      "sourceRevision": 463798,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Thrillz%20Indoor%20Adventure%20Amusement%20Park&oldid=463798",
+      "sourceRevision": 565630,
+      "sourceUpdatedAt": "2026-12-05T04:36:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Thrillz%20Indoor%20Adventure%20Amusement%20Park&oldid=565630",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-80747",
       "country": "United States",
       "countryCode": "US",
       "place": "Doraville",
       "state": "Georgia",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 33.897997,
+        "lon": -84.252019
+      },
       "status": "Operating",
       "dates": {
         "opened": {
-          "edtf": "2026-07-22",
-          "earliest": "2026-07-22",
-          "latest": "2026-07-22"
+          "edtf": "2026-07-23",
+          "earliest": "2026-07-23",
+          "latest": "2026-07-23"
         }
       },
       "aliases": []
