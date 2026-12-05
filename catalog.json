@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-05T08:06:39.787Z",
+  "updatedAt": "2026-12-05T20:43:28.672Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -40330,9 +40330,9 @@
     {
       "sourceId": 1960,
       "name": "Psyclone",
-      "sourceRevision": 561936,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Psyclone%20(Six%20Flags%20Magic%20Mountain)&oldid=561936",
+      "sourceRevision": 565684,
+      "sourceUpdatedAt": "2026-12-05T16:24:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Psyclone%20(Six%20Flags%20Magic%20Mountain)&oldid=565684",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1960",
       "aliases": [],
@@ -96643,9 +96643,9 @@
     {
       "sourceId": 4746,
       "name": "Dragon",
-      "sourceRevision": 487429,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20(Adventureland)&oldid=487429",
+      "sourceRevision": 565665,
+      "sourceUpdatedAt": "2026-12-05T12:14:28.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20(Adventureland)&oldid=565665",
       "license": "CC-BY-SA-4.0",
       "id": "cp-4746",
       "aliases": [],
@@ -196885,6 +196885,49 @@
       "trackCount": 1
     },
     {
+      "sourceId": 97108,
+      "name": "Màgic Gliss",
+      "sourceRevision": 565663,
+      "sourceUpdatedAt": "2026-12-05T12:10:59.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=M%C3%A0gic%20Gliss&oldid=565663",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97108",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Mon(t) Magic Family Park",
+      "parkId": "",
+      "sourceParkId": null,
+      "parkAliases": [],
+      "country": "Andorra",
+      "countryCode": "AD",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 42.556282,
+        "lon": 1.614854
+      },
+      "manufacturer": "Wiegand",
+      "manufacturerRefs": [
+        {
+          "id": 8270,
+          "name": "Wiegand"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2019-02-16",
+          "earliest": "2019-02-16",
+          "latest": "2019-02-16"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=Db2wqqGzWm4",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9739,
       "name": "Wilde Maus",
       "sourceRevision": 490617,
@@ -259987,6 +260030,35 @@
         }
       },
       "aliases": []
+    },
+    {
+      "sourceId": 97122,
+      "name": "Freshwater Beach Holiday Park",
+      "sourceRevision": 565756,
+      "sourceUpdatedAt": "2026-12-05T18:24:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Freshwater%20Beach%20Holiday%20Park&oldid=565756",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97122",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Burton Bradstock, Dorset, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.705553571362,
+        "lon": -2.739224380454
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..1984]",
+          "earliest": null,
+          "latest": "1984-12-31"
+        }
+      },
+      "aliases": [
+        "Freshwater Caravan Park",
+        "Freshwater Beach Holiday Park"
+      ]
     },
     {
       "sourceId": 974,
