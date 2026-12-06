@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "catalogURL": "catalog.json",
-  "sha256": "1a9960f55300de017865547ccc82caa375917199269f3f999e5d5f524377bc7e",
-  "datasetVersion": "1a9960f55300de01",
-  "datasetChangedAt": "2026-12-05T20:43:28.672Z",
-  "lastCheckedAt": "2026-12-05T20:43:28.672Z",
+  "sha256": "3d147db682c2a0cdb8dcb1fa192d7cc38a3126a39805c42f5712265a21028300",
+  "datasetVersion": "3d147db682c2a0cd",
+  "datasetChangedAt": "2026-12-06T07:52:22.255Z",
+  "lastCheckedAt": "2026-12-06T07:52:22.255Z",
   "initialized": true,
   "mode": "incremental",
   "counts": {
     "rides": 4474,
-    "parks": 2408
+    "parks": 2409
   },
   "sources": [
     {
