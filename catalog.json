@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-06T20:44:57.040Z",
+  "updatedAt": "2026-12-07T08:38:55.960Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -170283,9 +170283,9 @@
     {
       "sourceId": 84117,
       "name": "Bob-Luge",
-      "sourceRevision": 486923,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Bob-Luge&oldid=486923",
+      "sourceRevision": 566542,
+      "sourceUpdatedAt": "2026-12-06T20:48:10.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bob-Luge%20(Mol%C3%A9son)&oldid=566542",
       "license": "CC-BY-SA-4.0",
       "id": "cp-84117",
       "aliases": [],
