@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-08T02:21:53.708Z",
+  "updatedAt": "2026-12-08T18:51:28.542Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -1109,9 +1109,9 @@
     {
       "sourceId": 10120,
       "name": "X-treme Racers",
-      "sourceRevision": 490657,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=X-treme%20Racers&oldid=490657",
+      "sourceRevision": 567174,
+      "sourceUpdatedAt": "2026-12-08T15:21:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=X-treme%20Racers&oldid=567174",
       "license": "CC-BY-SA-4.0",
       "id": "cp-10120",
       "aliases": [],
@@ -6417,9 +6417,9 @@
     {
       "sourceId": 10690,
       "name": "Bisværmen",
-      "sourceRevision": 486850,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Bisv%C3%A6rmen&oldid=486850",
+      "sourceRevision": 567169,
+      "sourceUpdatedAt": "2026-12-08T15:05:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bisv%C3%A6rmen&oldid=567169",
       "license": "CC-BY-SA-4.0",
       "id": "cp-10690",
       "aliases": [],
@@ -31944,9 +31944,9 @@
     {
       "sourceId": 16041,
       "name": "Polar X-plorer",
-      "sourceRevision": 489104,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Polar%20X-plorer&oldid=489104",
+      "sourceRevision": 567172,
+      "sourceUpdatedAt": "2026-12-08T15:17:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Polar%20X-plorer&oldid=567172",
       "license": "CC-BY-SA-4.0",
       "id": "cp-16041",
       "aliases": [],
@@ -39533,9 +39533,9 @@
     {
       "sourceId": 1875,
       "name": "Cheetah Hunt",
-      "sourceRevision": 565044,
-      "sourceUpdatedAt": "2026-12-04T00:59:16.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cheetah%20Hunt&oldid=565044",
+      "sourceRevision": 567166,
+      "sourceUpdatedAt": "2026-12-08T14:21:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cheetah%20Hunt&oldid=567166",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1875",
       "aliases": [],
@@ -39565,8 +39565,8 @@
         }
       ],
       "type": "Steel",
-      "status": "Under refurbishment",
-      "sourceStatus": "under_refurbishment",
+      "status": "Operating",
+      "sourceStatus": "operating",
       "dates": {
         "opened": {
           "edtf": "2011-05-27",
@@ -42348,9 +42348,9 @@
     {
       "sourceId": 21839,
       "name": "Flying Eagle",
-      "sourceRevision": 487796,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Flying%20Eagle&oldid=487796",
+      "sourceRevision": 567173,
+      "sourceUpdatedAt": "2026-12-08T15:18:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Flying%20Eagle&oldid=567173",
       "license": "CC-BY-SA-4.0",
       "id": "cp-21839",
       "aliases": [],
@@ -79008,12 +79008,14 @@
     {
       "sourceId": 39386,
       "name": "Little Dipper",
-      "sourceRevision": 488566,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Little%20Dipper%20(Mack's%20Amusements)&oldid=488566",
+      "sourceRevision": 567121,
+      "sourceUpdatedAt": "2026-12-08T11:55:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Little%20Dipper%20(Mack's%20Amusements%3B%20opened%202004)&oldid=567121",
       "license": "CC-BY-SA-4.0",
       "id": "cp-39386",
-      "aliases": [],
+      "aliases": [
+        "Dragon Ride"
+      ],
       "legacyIds": [],
       "park": "Mack's Amusements",
       "parkId": "cp-park-31184",
@@ -79038,9 +79040,9 @@
       "sourceStatus": "operating",
       "dates": {
         "opened": {
-          "edtf": "[..1975]",
-          "earliest": null,
-          "latest": "1975-12-31"
+          "edtf": "2004",
+          "earliest": "2004-01-01",
+          "latest": "2004-12-31"
         }
       },
       "rcdb": "",
@@ -104631,9 +104633,9 @@
     {
       "sourceId": 50566,
       "name": "Vindfald",
-      "sourceRevision": 490893,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Vindfald&oldid=490893",
+      "sourceRevision": 567167,
+      "sourceUpdatedAt": "2026-12-08T15:01:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Vindfald&oldid=567167",
       "license": "CC-BY-SA-4.0",
       "id": "cp-50566",
       "aliases": [],
@@ -134842,9 +134844,9 @@
     {
       "sourceId": 67677,
       "name": "Minifigure Speedway",
-      "sourceRevision": 488817,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Minifigure%20Speedway%20(Legoland%20Billund)&oldid=488817",
+      "sourceRevision": 567175,
+      "sourceUpdatedAt": "2026-12-08T15:22:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Minifigure%20Speedway%20(Legoland%20Billund)&oldid=567175",
       "license": "CC-BY-SA-4.0",
       "id": "cp-67677",
       "aliases": [],
@@ -141404,9 +141406,9 @@
     {
       "sourceId": 7291,
       "name": "Corkscrew",
-      "sourceRevision": 487196,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Corkscrew%20(Playland)&oldid=487196",
+      "sourceRevision": 567196,
+      "sourceUpdatedAt": "2026-12-08T17:46:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Corkscrew%20(Playland)&oldid=567196",
       "license": "CC-BY-SA-4.0",
       "id": "cp-7291",
       "aliases": [
@@ -141447,7 +141449,7 @@
         }
       },
       "rcdb": "https://rcdb.com/319.htm",
-      "pov": "https://www.youtube.com/watch?v=0Zjwm2LnjSU",
+      "pov": "https://www.youtube.com/watch?v=z8D_M6huBMI",
       "categories": [],
       "trackCount": 1
     },
@@ -171285,9 +171287,9 @@
     {
       "sourceId": 8420,
       "name": "Tyfonen",
-      "sourceRevision": 490282,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tyfonen&oldid=490282",
+      "sourceRevision": 567170,
+      "sourceUpdatedAt": "2026-12-08T15:08:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tyfonen&oldid=567170",
       "license": "CC-BY-SA-4.0",
       "id": "cp-8420",
       "aliases": [],
@@ -179985,9 +179987,9 @@
     {
       "sourceId": 8844,
       "name": "Space Fantasy – The Ride",
-      "sourceRevision": 489680,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Space%20Fantasy%20The%20Ride&oldid=489680",
+      "sourceRevision": 567045,
+      "sourceUpdatedAt": "2026-12-08T02:34:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Space%20Fantasy%20%E2%80%93%20The%20Ride&oldid=567045",
       "license": "CC-BY-SA-4.0",
       "id": "cp-8844",
       "aliases": [],
@@ -197411,6 +197413,247 @@
       },
       "rcdb": "",
       "pov": "https://www.youtube.com/watch?v=3p9LnLvMpts",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97469,
+      "name": "Old Mine",
+      "sourceRevision": 567077,
+      "sourceUpdatedAt": "2026-12-08T08:09:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Old%20Mine&oldid=567077",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97469",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Central Park",
+      "parkId": "cp-park-45342",
+      "sourceParkId": 45342,
+      "parkAliases": [],
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 50.0176485,
+        "lon": 36.2403967
+      },
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2012",
+          "earliest": "2012-01-01",
+          "latest": "2012-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97486,
+      "name": "Python Pit",
+      "sourceRevision": 567181,
+      "sourceUpdatedAt": "2026-12-08T15:38:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Python%20Pit%20(Planet%20Fun)&oldid=567181",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97486",
+      "aliases": [
+        "Haunted Roller Coaster"
+      ],
+      "legacyIds": [],
+      "park": "Story Book Park",
+      "parkId": "cp-park-81084",
+      "sourceParkId": 81084,
+      "parkAliases": [],
+      "country": "Canada",
+      "countryCode": "CA",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "E&F Miler Industries",
+      "manufacturerRefs": [
+        {
+          "id": 2413,
+          "name": "E&F Miler Industries"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2014",
+          "earliest": "2014-01-01",
+          "latest": "2014-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=Y_temBB0K-A",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97487,
+      "name": "Brownie Coaster",
+      "sourceRevision": 567201,
+      "sourceUpdatedAt": "2026-12-08T18:03:21.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Brownie%20Coaster%20(Boblo%20Island)&oldid=567201",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97487",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Boblo Island",
+      "parkId": "cp-park-46121",
+      "sourceParkId": 46121,
+      "parkAliases": [],
+      "country": "Canada",
+      "countryCode": "CA",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "W.F. Mangels Company",
+      "manufacturerRefs": [
+        {
+          "id": 62176,
+          "name": "W.F. Mangels Company"
+        }
+      ],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[..1944]",
+          "earliest": null,
+          "latest": "1944-12-31"
+        },
+        "closed": {
+          "edtf": "[1969..]",
+          "earliest": "1969-01-01",
+          "latest": null
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97489,
+      "name": "Galaxie",
+      "sourceRevision": 567185,
+      "sourceUpdatedAt": "2026-12-08T15:55:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Galaxie%20(Boblo%20Island)&oldid=567185",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97489",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Boblo Island",
+      "parkId": "cp-park-46121",
+      "sourceParkId": 46121,
+      "parkAliases": [],
+      "country": "Canada",
+      "countryCode": "CA",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1976",
+          "earliest": "1976-01-01",
+          "latest": "1976-12-31"
+        },
+        "closed": {
+          "edtf": "1986",
+          "earliest": "1986-01-01",
+          "latest": "1986-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97491,
+      "name": "Swiss Toboggan",
+      "sourceRevision": 567189,
+      "sourceUpdatedAt": "2026-12-08T16:07:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Swiss%20Toboggan%20(Boblo%20Island)&oldid=567189",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97491",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Boblo Island",
+      "parkId": "cp-park-46121",
+      "sourceParkId": 46121,
+      "parkAliases": [],
+      "country": "Canada",
+      "countryCode": "CA",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Chance Rides",
+      "manufacturerRefs": [
+        {
+          "id": 9672,
+          "name": "Chance Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {},
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97493,
+      "name": "Dips",
+      "sourceRevision": 567191,
+      "sourceUpdatedAt": "2026-12-08T16:09:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dips%20(Dominion%20Park)&oldid=567191",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97493",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Dominion Park",
+      "parkId": "cp-park-53272",
+      "sourceParkId": 53272,
+      "parkAliases": [],
+      "country": "Canada",
+      "countryCode": "CA",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1920",
+          "earliest": "1920-01-01",
+          "latest": "1920-12-31"
+        },
+        "closed": {
+          "edtf": "1929",
+          "earliest": "1929-01-01",
+          "latest": "1929-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
       "categories": [],
       "trackCount": 1
     },
