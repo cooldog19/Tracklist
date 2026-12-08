@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-07T08:38:55.960Z",
+  "updatedAt": "2026-12-08T02:21:53.708Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -9277,9 +9277,9 @@
     {
       "sourceId": 11189,
       "name": "Mega Blitz",
-      "sourceRevision": 493891,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mega%20Blitz&oldid=493891",
+      "sourceRevision": 566913,
+      "sourceUpdatedAt": "2026-12-07T18:50:12.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mega%20Blitz&oldid=566913",
       "license": "CC-BY-SA-4.0",
       "id": "cp-11189",
       "aliases": [],
@@ -68359,9 +68359,9 @@
     {
       "sourceId": 3402,
       "name": "Mystery Mine",
-      "sourceRevision": 488889,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mystery%20Mine%20(Dollywood)&oldid=488889",
+      "sourceRevision": 566896,
+      "sourceUpdatedAt": "2026-12-07T18:24:42.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mystery%20Mine%20(Dollywood)&oldid=566896",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3402",
       "aliases": [],
@@ -93589,9 +93589,9 @@
     {
       "sourceId": 465,
       "name": "Judge Roy Scream",
-      "sourceRevision": 560544,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Judge%20Roy%20Scream&oldid=560544",
+      "sourceRevision": 566942,
+      "sourceUpdatedAt": "2026-12-07T20:37:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Judge%20Roy%20Scream&oldid=566942",
       "license": "CC-BY-SA-4.0",
       "id": "cp-465",
       "aliases": [],
@@ -94871,9 +94871,9 @@
     {
       "sourceId": 4683,
       "name": "Cosmic Coaster",
-      "sourceRevision": 559646,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cosmic%20Coaster%20(Worlds%20of%20Fun)&oldid=559646",
+      "sourceRevision": 566880,
+      "sourceUpdatedAt": "2026-12-07T17:11:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cosmic%20Coaster%20(Worlds%20of%20Fun)&oldid=566880",
       "license": "CC-BY-SA-4.0",
       "id": "cp-4683",
       "aliases": [],
@@ -94906,8 +94906,8 @@
           "latest": "1993-04-03"
         },
         "closed": {
-          "edtf": "[..2026]",
-          "earliest": null,
+          "edtf": "2026",
+          "earliest": "2026-01-01",
           "latest": "2026-12-31"
         }
       },
@@ -96509,9 +96509,9 @@
     {
       "sourceId": 4741,
       "name": "Underground",
-      "sourceRevision": 490275,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Underground&oldid=490275",
+      "sourceRevision": 566943,
+      "sourceUpdatedAt": "2026-12-07T20:37:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Underground&oldid=566943",
       "license": "CC-BY-SA-4.0",
       "id": "cp-4741",
       "aliases": [],
@@ -132494,9 +132494,9 @@
     {
       "sourceId": 66566,
       "name": "Bakunawa",
-      "sourceRevision": 558247,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Bakunawa&oldid=558247",
+      "sourceRevision": 566862,
+      "sourceUpdatedAt": "2026-12-07T15:30:10.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bakunawa&oldid=566862",
       "license": "CC-BY-SA-4.0",
       "id": "cp-66566",
       "aliases": [
@@ -148208,9 +148208,9 @@
     {
       "sourceId": 76166,
       "name": "Fenix",
-      "sourceRevision": 490950,
-      "sourceUpdatedAt": "2026-10-13T18:11:42.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Fenix%20(Gr%C3%B6na%20Lund)&oldid=490950",
+      "sourceRevision": 566856,
+      "sourceUpdatedAt": "2026-12-07T13:21:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Fenix%20(Gr%C3%B6na%20Lund)&oldid=566856",
       "license": "CC-BY-SA-4.0",
       "id": "cp-76166",
       "aliases": [],
@@ -153800,12 +153800,14 @@
     {
       "sourceId": 78540,
       "name": "Red Apple Run",
-      "sourceRevision": 489219,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Red%20Apple%20Run&oldid=489219",
+      "sourceRevision": 566887,
+      "sourceUpdatedAt": "2026-12-07T18:06:57.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Red%20Apple%20Run&oldid=566887",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78540",
-      "aliases": [],
+      "aliases": [
+        "Caterpillar"
+      ],
       "legacyIds": [],
       "park": "Pleasurewood Hills",
       "parkId": "cp-park-9136",
@@ -153822,9 +153824,9 @@
       "sourceStatus": "operating",
       "dates": {
         "opened": {
-          "edtf": "2026",
-          "earliest": "2026-01-01",
-          "latest": "2026-12-31"
+          "edtf": "2026-03-28",
+          "earliest": "2026-03-28",
+          "latest": "2026-03-28"
         }
       },
       "rcdb": "",
@@ -158219,13 +158221,15 @@
     },
     {
       "sourceId": 79652,
-      "name": "Unknown",
-      "sourceRevision": 490363,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Unknown%20Mack%20Rides%20Spinning%20Coaster%20(Legoland%20Japan)&oldid=490363",
+      "name": "Masters of Spinjitzu",
+      "sourceRevision": 566979,
+      "sourceUpdatedAt": "2026-12-07T21:10:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Masters%20of%20Spinjitzu%20(Legoland%20Japan)&oldid=566979",
       "license": "CC-BY-SA-4.0",
       "id": "cp-79652",
-      "aliases": [],
+      "aliases": [
+        "Unknown"
+      ],
       "legacyIds": [],
       "park": "Legoland Japan",
       "parkId": "cp-park-10711",
@@ -158247,9 +158251,9 @@
       "sourceStatus": "under_construction",
       "dates": {
         "opening": {
-          "edtf": "2027",
-          "earliest": "2027-01-01",
-          "latest": "2027-12-31"
+          "edtf": "2027-02-19",
+          "earliest": "2027-02-19",
+          "latest": "2027-02-19"
         }
       },
       "rcdb": "https://rcdb.com/22684.htm",
@@ -192158,12 +192162,14 @@
     {
       "sourceId": 9446,
       "name": "Egg-Spress",
-      "sourceRevision": 554324,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Egg-Spress&oldid=554324",
+      "sourceRevision": 566903,
+      "sourceUpdatedAt": "2026-12-07T18:33:12.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Egg-Spress&oldid=566903",
       "license": "CC-BY-SA-4.0",
       "id": "cp-9446",
-      "aliases": [],
+      "aliases": [
+        "Marienkäferbahn"
+      ],
       "legacyIds": [],
       "park": "Pleasurewood Hills",
       "parkId": "cp-park-9136",
@@ -197124,6 +197130,291 @@
       "trackCount": 1
     },
     {
+      "sourceId": 97435,
+      "name": "Sommerrodelbahn",
+      "sourceRevision": 566869,
+      "sourceUpdatedAt": "2026-12-07T16:06:11.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Sommerrodelbahn%20(Alpincenter%20Bottrop)&oldid=566869",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97435",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Alpincenter Bottrop",
+      "parkId": "cp-park-93984",
+      "sourceParkId": 93984,
+      "parkAliases": [],
+      "country": "Germany",
+      "countryCode": "DE",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Wiegand",
+      "manufacturerRefs": [
+        {
+          "id": 8270,
+          "name": "Wiegand"
+        }
+      ],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "2008",
+          "earliest": "2008-01-01",
+          "latest": "2008-12-31"
+        },
+        "closed": {
+          "edtf": "2020",
+          "earliest": "2020-01-01",
+          "latest": "2020-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=lzGSZ8fEzQ8",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97436,
+      "name": "Caterpillar Train",
+      "sourceRevision": 566870,
+      "sourceUpdatedAt": "2026-12-07T16:16:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Caterpillar%20Train%20(Askari%20Islands%20of%20Fun)&oldid=566870",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97436",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Askari Islands of Fun",
+      "parkId": "cp-park-51974",
+      "sourceParkId": 51974,
+      "parkAliases": [],
+      "country": "Pakistan",
+      "countryCode": "PK",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2018",
+          "earliest": "2018-01-01",
+          "latest": "2018-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=SuSfuDrAMPg",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97437,
+      "name": "Rupsje Mae",
+      "sourceRevision": 566871,
+      "sourceUpdatedAt": "2026-12-07T16:21:26.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Rupsje%20Mae&oldid=566871",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97437",
+      "aliases": [
+        "Crocodile",
+        "Krummel"
+      ],
+      "legacyIds": [],
+      "park": "De Waarbeek",
+      "parkId": "cp-park-71087",
+      "sourceParkId": 71087,
+      "parkAliases": [],
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Güven Amusement Rides Factory",
+      "manufacturerRefs": [
+        {
+          "id": 83444,
+          "name": "Güven Amusement Rides Factory"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2022-04-02",
+          "earliest": "2022-04-02",
+          "latest": "2022-04-02"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=yBurC_nMpTU",
+      "categories": [
+        "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97438,
+      "name": "Marometas",
+      "sourceRevision": 566872,
+      "sourceUpdatedAt": "2026-12-07T16:26:11.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Marometas&oldid=566872",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97438",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Aztlán Parque Urbano",
+      "parkId": "cp-park-54371",
+      "sourceParkId": 54371,
+      "parkAliases": [],
+      "country": "Mexico",
+      "countryCode": "MX",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "SBF Visa Group",
+      "manufacturerRefs": [
+        {
+          "id": 10715,
+          "name": "SBF Visa Group"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024",
+          "earliest": "2024-01-01",
+          "latest": "2024-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97439,
+      "name": "Mocha",
+      "sourceRevision": 566874,
+      "sourceUpdatedAt": "2026-12-07T16:33:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mocha&oldid=566874",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97439",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Aztlán Parque Urbano",
+      "parkId": "cp-park-54371",
+      "sourceParkId": 54371,
+      "parkAliases": [],
+      "country": "Mexico",
+      "countryCode": "MX",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "SBF Visa Group",
+      "manufacturerRefs": [
+        {
+          "id": 10715,
+          "name": "SBF Visa Group"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024-03-21",
+          "earliest": "2024-03-21",
+          "latest": "2024-03-21"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=YPh5NR4vkK4",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97440,
+      "name": "Ark Venture",
+      "sourceRevision": 566875,
+      "sourceUpdatedAt": "2026-12-07T16:44:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Ark%20Venture&oldid=566875",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97440",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Fantasy Valley",
+      "parkId": "cp-park-16514",
+      "sourceParkId": 16514,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Jinma Rides",
+      "manufacturerRefs": [
+        {
+          "id": 10008,
+          "name": "Jinma Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2022-04-29",
+          "earliest": "2022-04-29",
+          "latest": "2022-04-29"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97441,
+      "name": "Ice Peak Ride",
+      "sourceRevision": 566877,
+      "sourceUpdatedAt": "2026-12-07T16:49:41.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Ice%20Peak%20Ride&oldid=566877",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97441",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Fantasy Valley",
+      "parkId": "cp-park-16514",
+      "sourceParkId": 16514,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Jinma Rides",
+      "manufacturerRefs": [
+        {
+          "id": 10008,
+          "name": "Jinma Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2022-04-29",
+          "earliest": "2022-04-29",
+          "latest": "2022-04-29"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=3p9LnLvMpts",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9756,
       "name": "Big Boom",
       "sourceRevision": 486785,
@@ -200947,9 +201238,9 @@
     {
       "sourceId": 10775,
       "name": "Skyline Park",
-      "sourceRevision": 463599,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Skyline%20Park&oldid=463599",
+      "sourceRevision": 566840,
+      "sourceUpdatedAt": "2026-12-07T12:52:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Skyline%20Park%20(Germany)&oldid=566840",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-10775",
       "country": "Germany",
@@ -201904,9 +202195,9 @@
     {
       "sourceId": 12964,
       "name": "Attactiepark Slagharen",
-      "sourceRevision": 469922,
-      "sourceUpdatedAt": "2026-10-16T16:35:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Attractiepark%20Slagharen&oldid=469922",
+      "sourceRevision": 566902,
+      "sourceUpdatedAt": "2026-12-07T18:29:42.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Attractiepark%20Slagharen&oldid=566902",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-12964",
       "country": "Netherlands",
@@ -260641,6 +260932,52 @@
           "latest": "1981-12-31"
         }
       },
+      "aliases": []
+    },
+    {
+      "sourceId": 97428,
+      "name": "Albany Creek Leisure Centre",
+      "sourceRevision": 566820,
+      "sourceUpdatedAt": "2026-12-07T08:54:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Albany%20Creek%20Leisure%20Centre&oldid=566820",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97428",
+      "country": "Australia",
+      "countryCode": "AU",
+      "place": "Moreton Bay, Queensland",
+      "state": "",
+      "coordinates": {
+        "lat": -27.35267,
+        "lon": 152.96578
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1996",
+          "earliest": "1996-01-01",
+          "latest": "1996-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97430,
+      "name": "Skyline Park",
+      "sourceRevision": 566847,
+      "sourceUpdatedAt": "2026-12-07T12:56:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Skyline%20Park%20(USA)&oldid=566847",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97430",
+      "country": "United States",
+      "countryCode": "US",
+      "place": "Atlanta",
+      "state": "Georgia",
+      "coordinates": {
+        "lat": 33.7729963315,
+        "lon": -84.3659557988
+      },
+      "status": "Operating",
+      "dates": {},
       "aliases": []
     },
     {
