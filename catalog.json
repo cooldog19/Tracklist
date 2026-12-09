@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-08T18:51:28.542Z",
+  "updatedAt": "2026-12-09T11:44:28.681Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -18229,7 +18229,7 @@
       "sourceId": 1276,
       "name": "Giant Dipper",
       "sourceRevision": 553169,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
+      "sourceUpdatedAt": "2026-12-09T03:17:11.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Giant%20Dipper%20(Belmont%20Park)&oldid=553169",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1276",
@@ -23691,9 +23691,9 @@
     {
       "sourceId": 14647,
       "name": "Der Kleine Zar",
-      "sourceRevision": 488416,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Kleine%20Zar&oldid=488416",
+      "sourceRevision": 567210,
+      "sourceUpdatedAt": "2026-12-08T19:19:22.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kleine%20Zar&oldid=567210",
       "license": "CC-BY-SA-4.0",
       "id": "cp-14647",
       "aliases": [],
@@ -25735,7 +25735,7 @@
       "sourceId": 15133,
       "name": "Giant Dipper",
       "sourceRevision": 561564,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
+      "sourceUpdatedAt": "2026-12-09T03:17:11.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Giant%20Dipper%20(Santa%20Cruz%20Beach%20Boardwalk)&oldid=561564",
       "license": "CC-BY-SA-4.0",
       "id": "cp-15133",
@@ -35692,9 +35692,9 @@
     {
       "sourceId": 17044,
       "name": "Dragon Coaster",
-      "sourceRevision": 558585,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Coaster%20(Playland%20Park)&oldid=558585",
+      "sourceRevision": 566806,
+      "sourceUpdatedAt": "2026-12-09T03:17:11.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Coaster%20(Playland%20Park)&oldid=566806",
       "license": "CC-BY-SA-4.0",
       "id": "cp-17044",
       "aliases": [],
@@ -35713,7 +35713,7 @@
       "manufacturer": "Prior and Church Company",
       "manufacturerRefs": [
         {
-          "id": null,
+          "id": 97492,
           "name": "Prior and Church Company"
         }
       ],
@@ -65190,9 +65190,9 @@
     {
       "sourceId": 3227,
       "name": "Katapul",
-      "sourceRevision": 554310,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Katapul&oldid=554310",
+      "sourceRevision": 567265,
+      "sourceUpdatedAt": "2026-12-08T22:15:23.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Katapul&oldid=567265",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3227",
       "aliases": [
@@ -91577,9 +91577,9 @@
     {
       "sourceId": 45849,
       "name": "Cosmic Coaster",
-      "sourceRevision": 566086,
-      "sourceUpdatedAt": "2026-12-06T10:52:41.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cosmic%20Coaster%20(Agorix%20Temapark)&oldid=566086",
+      "sourceRevision": 567211,
+      "sourceUpdatedAt": "2026-12-08T19:22:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cosmic%20Coaster%20(Agorix%20Temapark)&oldid=567211",
       "license": "CC-BY-SA-4.0",
       "id": "cp-45849",
       "aliases": [],
@@ -142580,9 +142580,9 @@
     {
       "sourceId": 73498,
       "name": "Skutan",
-      "sourceRevision": 555601,
-      "sourceUpdatedAt": "2026-11-22T03:17:11.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Skutan&oldid=555601",
+      "sourceRevision": 567212,
+      "sourceUpdatedAt": "2026-12-08T19:26:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Skutan&oldid=567212",
       "license": "CC-BY-SA-4.0",
       "id": "cp-73498",
       "aliases": [],
@@ -158224,9 +158224,9 @@
     {
       "sourceId": 79652,
       "name": "Masters of Spinjitzu",
-      "sourceRevision": 566979,
-      "sourceUpdatedAt": "2026-12-07T21:10:58.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Masters%20of%20Spinjitzu%20(Legoland%20Japan)&oldid=566979",
+      "sourceRevision": 567262,
+      "sourceUpdatedAt": "2026-12-08T22:05:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Masters%20of%20Spinjitzu%20(Legoland%20Japan)&oldid=567262",
       "license": "CC-BY-SA-4.0",
       "id": "cp-79652",
       "aliases": [
@@ -197299,9 +197299,9 @@
     {
       "sourceId": 97439,
       "name": "Mocha",
-      "sourceRevision": 566874,
-      "sourceUpdatedAt": "2026-12-07T16:33:41.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mocha&oldid=566874",
+      "sourceRevision": 567260,
+      "sourceUpdatedAt": "2026-12-08T22:02:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mocha&oldid=567260",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97439",
       "aliases": [],
@@ -197586,9 +197586,9 @@
     {
       "sourceId": 97491,
       "name": "Swiss Toboggan",
-      "sourceRevision": 567189,
-      "sourceUpdatedAt": "2026-12-08T16:07:05.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Swiss%20Toboggan%20(Boblo%20Island)&oldid=567189",
+      "sourceRevision": 567241,
+      "sourceUpdatedAt": "2026-12-08T21:54:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Swiss%20Toboggan%20(Boblo%20Island)&oldid=567241",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97491",
       "aliases": [],
@@ -197611,7 +197611,13 @@
       "type": "Steel",
       "status": "Defunct",
       "sourceStatus": "defunct",
-      "dates": {},
+      "dates": {
+        "opened": {
+          "edtf": "1970",
+          "earliest": "1970-01-01",
+          "latest": "1970-12-31"
+        }
+      },
       "rcdb": "",
       "pov": "",
       "categories": [],
@@ -224503,9 +224509,9 @@
     {
       "sourceId": 58636,
       "name": "Liseberg Oceana",
-      "sourceRevision": 530549,
-      "sourceUpdatedAt": "2026-11-02T10:39:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Liseberg%20Oceana&oldid=530549",
+      "sourceRevision": 567301,
+      "sourceUpdatedAt": "2026-12-09T08:17:28.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Liseberg%20Oceana&oldid=567301",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-58636",
       "country": "Sweden",
@@ -224519,9 +224525,9 @@
       "status": "Under construction",
       "dates": {
         "opening": {
-          "edtf": "2027",
-          "earliest": "2027-01-01",
-          "latest": "2027-12-31"
+          "edtf": "2027-01-23",
+          "earliest": "2027-01-23",
+          "latest": "2027-01-23"
         }
       },
       "aliases": []
@@ -246677,14 +246683,14 @@
     {
       "sourceId": 78110,
       "name": "Kiln Park Holiday Centre",
-      "sourceRevision": 462915,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Kiln%20Park%20Holiday%20Centre&oldid=462915",
+      "sourceRevision": 567263,
+      "sourceUpdatedAt": "2026-12-08T22:05:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kiln%20Park%20Holiday%20Centre&oldid=567263",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-78110",
       "country": "United Kingdom",
       "countryCode": "GB",
-      "place": "Tenby, South Wales",
+      "place": "Tenby, Pembrokeshire, Wales",
       "state": "",
       "coordinates": {
         "lat": 51.668237692786,
@@ -261221,6 +261227,58 @@
       },
       "status": "Operating",
       "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 97505,
+      "name": "Dolphin Centre",
+      "sourceRevision": 567240,
+      "sourceUpdatedAt": "2026-12-08T21:54:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dolphin%20Centre&oldid=567240",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97505",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Darlington, County Durham, England",
+      "state": "",
+      "coordinates": {
+        "lat": 54.523863320937,
+        "lon": -1.5541626589495
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1982-11-02",
+          "earliest": "1982-11-02",
+          "latest": "1982-11-02"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97510,
+      "name": "Eccleshill Pool",
+      "sourceRevision": 567248,
+      "sourceUpdatedAt": "2026-12-08T22:00:08.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Eccleshill%20Pool&oldid=567248",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97510",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bradford, West Yorkshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.827156820523,
+        "lon": -1.7138431467125
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1968",
+          "earliest": "1968-01-01",
+          "latest": "1968-12-31"
+        }
+      },
       "aliases": []
     },
     {
