@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-09T11:44:28.681Z",
+  "updatedAt": "2026-12-10T03:23:15.727Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -96377,9 +96377,9 @@
     {
       "sourceId": 474,
       "name": "Runaway Mine Train",
-      "sourceRevision": 484262,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Runaway%20Mine%20Train%20(Six%20Flags%20Over%20Texas)&oldid=484262",
+      "sourceRevision": 567545,
+      "sourceUpdatedAt": "2026-12-09T21:51:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Runaway%20Mine%20Train%20(Six%20Flags%20Over%20Texas)&oldid=567545",
       "license": "CC-BY-SA-4.0",
       "id": "cp-474",
       "aliases": [
@@ -147623,9 +147623,9 @@
     {
       "sourceId": 75955,
       "name": "Dragon Run",
-      "sourceRevision": 558381,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Run&oldid=558381",
+      "sourceRevision": 567363,
+      "sourceUpdatedAt": "2026-12-09T14:17:15.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Run&oldid=567363",
       "license": "CC-BY-SA-4.0",
       "id": "cp-75955",
       "aliases": [],
@@ -148792,9 +148792,9 @@
     {
       "sourceId": 76548,
       "name": "Werewolf Gorge",
-      "sourceRevision": 490509,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Werewolf%20Gorge&oldid=490509",
+      "sourceRevision": 567384,
+      "sourceUpdatedAt": "2026-12-09T16:44:25.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Werewolf%20Gorge&oldid=567384",
       "license": "CC-BY-SA-4.0",
       "id": "cp-76548",
       "aliases": [],
@@ -148822,9 +148822,9 @@
       "sourceStatus": "under_construction",
       "dates": {
         "opening": {
-          "edtf": "2027",
-          "earliest": "2027-01-01",
-          "latest": "2027-12-31"
+          "edtf": "2028",
+          "earliest": "2028-01-01",
+          "latest": "2028-12-31"
         }
       },
       "rcdb": "https://rcdb.com/24180.htm",
@@ -176190,6 +176190,48 @@
       "trackCount": 1
     },
     {
+      "sourceId": 86133,
+      "name": "Pedal Coaster",
+      "sourceRevision": 567502,
+      "sourceUpdatedAt": "2026-12-09T19:49:27.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Pedal%20Coaster%20(Caterpillar%20Family%20Amusement%20Park)&oldid=567502",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-86133",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Caterpillar Family Amusement Park",
+      "parkId": "cp-park-84876",
+      "sourceParkId": 84876,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "LMQ Rides",
+      "manufacturerRefs": [
+        {
+          "id": 70111,
+          "name": "LMQ Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2022",
+          "earliest": "2022-01-01",
+          "latest": "2022-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
       "sourceId": 86150,
       "name": "Chenille",
       "sourceRevision": 487071,
@@ -196117,9 +196159,9 @@
     {
       "sourceId": 9665,
       "name": "Galaxy 500 Coaster",
-      "sourceRevision": 487879,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Galaxy%20500%20Coaster&oldid=487879",
+      "sourceRevision": 567544,
+      "sourceUpdatedAt": "2026-12-09T21:47:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Galaxy%20500%20Coaster&oldid=567544",
       "license": "CC-BY-SA-4.0",
       "id": "cp-9665",
       "aliases": [
@@ -196163,7 +196205,7 @@
         }
       },
       "rcdb": "https://rcdb.com/17883.htm",
-      "pov": "https://www.youtube.com/watch?v=AW334JXNJ50",
+      "pov": "https://www.youtube.com/watch?v=koOOrRoT3B4",
       "categories": [],
       "trackCount": 1
     },
@@ -261277,6 +261319,37 @@
           "edtf": "1968",
           "earliest": "1968-01-01",
           "latest": "1968-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97523,
+      "name": "Felifonte",
+      "sourceRevision": 567344,
+      "sourceUpdatedAt": "2026-12-09T12:13:44.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Felifonte&oldid=567344",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97523",
+      "country": "Italy",
+      "countryCode": "IT",
+      "place": "Castellaneta Marina, Apulia",
+      "state": "",
+      "coordinates": {
+        "lat": 40.496097,
+        "lon": 16.8803
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "2003-08-13",
+          "earliest": "2003-08-13",
+          "latest": "2003-08-13"
+        },
+        "closed": {
+          "edtf": "2007",
+          "earliest": "2007-01-01",
+          "latest": "2007-12-31"
         }
       },
       "aliases": []
