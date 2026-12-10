@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-10T03:23:15.727Z",
+  "updatedAt": "2026-12-10T23:11:51.679Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -27887,9 +27887,9 @@
     {
       "sourceId": 15447,
       "name": "Lookout Mountain Safari",
-      "sourceRevision": 559363,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Lookout%20Mountain%20Safari&oldid=559363",
+      "sourceRevision": 567659,
+      "sourceUpdatedAt": "2026-12-10T18:45:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lookout%20Mountain%20Safari&oldid=567659",
       "license": "CC-BY-SA-4.0",
       "id": "cp-15447",
       "aliases": [
@@ -27903,7 +27903,10 @@
       "country": "United States",
       "countryCode": "US",
       "locationKind": "park",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.9754771163,
+        "lon": -85.2470484308
+      },
       "manufacturer": "Zierer",
       "manufacturerRefs": [
         {
@@ -53582,9 +53585,9 @@
     {
       "sourceId": 261,
       "name": "WildCat",
-      "sourceRevision": 491822,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=WildCat%20(Cedar%20Point)&oldid=491822",
+      "sourceRevision": 567694,
+      "sourceUpdatedAt": "2026-12-10T22:04:13.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=WildCat%20(Cedar%20Point)&oldid=567694",
       "license": "CC-BY-SA-4.0",
       "id": "cp-261",
       "aliases": [],
@@ -78335,9 +78338,9 @@
     {
       "sourceId": 3921,
       "name": "Flyer Comet",
-      "sourceRevision": 487778,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Flyer%20Comet&oldid=487778",
+      "sourceRevision": 567663,
+      "sourceUpdatedAt": "2026-12-10T19:50:03.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Flyer%20Comet&oldid=567663",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3921",
       "aliases": [],
@@ -96777,9 +96780,9 @@
     {
       "sourceId": 475,
       "name": "Runaway Mountain",
-      "sourceRevision": 489383,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Runaway%20Mountain&oldid=489383",
+      "sourceRevision": 567664,
+      "sourceUpdatedAt": "2026-12-10T19:52:03.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Runaway%20Mountain&oldid=567664",
       "license": "CC-BY-SA-4.0",
       "id": "cp-475",
       "aliases": [],
@@ -158266,9 +158269,9 @@
     {
       "sourceId": 79655,
       "name": "Sky Hawk",
-      "sourceRevision": 559650,
-      "sourceUpdatedAt": "2026-11-26T00:09:34.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Sky%20Hawk%20(Six%20Flags%20Great%20America)&oldid=559650",
+      "sourceRevision": 567688,
+      "sourceUpdatedAt": "2026-12-10T21:03:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Sky%20Hawk%20(Six%20Flags%20Great%20America)&oldid=567688",
       "license": "CC-BY-SA-4.0",
       "id": "cp-79655",
       "aliases": [],
@@ -245865,9 +245868,9 @@
     {
       "sourceId": 77488,
       "name": "Haunted Hoochie",
-      "sourceRevision": 462676,
-      "sourceUpdatedAt": "2026-10-16T16:35:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Haunted%20Hoochie&oldid=462676",
+      "sourceRevision": 567668,
+      "sourceUpdatedAt": "2026-12-10T20:06:18.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Haunted%20Hoochie&oldid=567668",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-77488",
       "country": "United States",
