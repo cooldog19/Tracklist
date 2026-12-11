@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-10T23:11:51.679Z",
+  "updatedAt": "2026-12-11T15:27:10.473Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -251293,9 +251293,9 @@
     {
       "sourceId": 84255,
       "name": "Moskaubad",
-      "sourceRevision": 463185,
-      "sourceUpdatedAt": "2026-10-16T16:35:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Moskaubad&oldid=463185",
+      "sourceRevision": 567719,
+      "sourceUpdatedAt": "2026-12-11T05:34:02.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Moskaubad&oldid=567719",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-84255",
       "country": "Germany",
