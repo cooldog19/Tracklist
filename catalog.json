@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-13T04:43:02.904Z",
+  "updatedAt": "2026-12-13T21:58:53.333Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -17289,9 +17289,9 @@
     {
       "sourceId": 12428,
       "name": "Wild Mouse",
-      "sourceRevision": 492876,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Primetime%20Carnival)&oldid=492876",
+      "sourceRevision": 568031,
+      "sourceUpdatedAt": "2026-12-13T13:25:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Primetime%20Carnival)&oldid=568031",
       "license": "CC-BY-SA-4.0",
       "id": "cp-12428",
       "aliases": [
@@ -17299,14 +17299,17 @@
         "Mind Bender"
       ],
       "legacyIds": [],
-      "park": "",
+      "park": "Primetime Carnival",
       "parkId": "",
       "sourceParkId": null,
       "parkAliases": [],
       "country": "United States",
       "countryCode": "US",
-      "locationKind": "travelling",
-      "coordinates": null,
+      "locationKind": "storage",
+      "coordinates": {
+        "lat": 27.912128,
+        "lon": -81.979844
+      },
       "manufacturer": "L&T Systems",
       "manufacturerRefs": [
         {
@@ -88163,9 +88166,9 @@
     {
       "sourceId": 44421,
       "name": "Mad Mouse",
-      "sourceRevision": 488673,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mad%20Mouse%20(Clarence%20Pier)&oldid=488673",
+      "sourceRevision": 568266,
+      "sourceUpdatedAt": "2026-12-13T21:20:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mad%20Mouse%20(Clarence%20Pier)&oldid=568266",
       "license": "CC-BY-SA-4.0",
       "id": "cp-44421",
       "aliases": [],
@@ -88194,13 +88197,18 @@
         }
       ],
       "type": "Steel",
-      "status": "Operating",
-      "sourceStatus": "operating",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
       "dates": {
         "opened": {
           "edtf": "2019-03-02",
           "earliest": "2019-03-02",
           "latest": "2019-03-02"
+        },
+        "closed": {
+          "edtf": "2026-09-27",
+          "earliest": "2026-09-27",
+          "latest": "2026-09-27"
         }
       },
       "rcdb": "",
@@ -88211,9 +88219,9 @@
     {
       "sourceId": 44422,
       "name": "Tidal Wave",
-      "sourceRevision": 493660,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tidal%20Wave%20(Clarence%20Pier)&oldid=493660",
+      "sourceRevision": 567992,
+      "sourceUpdatedAt": "2026-12-13T05:01:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tidal%20Wave%20(Clarence%20Pier)&oldid=567992",
       "license": "CC-BY-SA-4.0",
       "id": "cp-44422",
       "aliases": [],
@@ -88242,13 +88250,18 @@
         }
       ],
       "type": "Steel",
-      "status": "Operating",
-      "sourceStatus": "operating",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
       "dates": {
         "opened": {
           "edtf": "2019-04-10",
           "earliest": "2019-04-10",
           "latest": "2019-04-10"
+        },
+        "closed": {
+          "edtf": "2026-09-27",
+          "earliest": "2026-09-27",
+          "latest": "2026-09-27"
         }
       },
       "rcdb": "",
@@ -188554,9 +188567,9 @@
     {
       "sourceId": 9183,
       "name": "Dragon",
-      "sourceRevision": 487480,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20(Legoland%20Malaysia)&oldid=487480",
+      "sourceRevision": 568003,
+      "sourceUpdatedAt": "2026-12-13T07:04:22.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20(Legoland%20Malaysia)&oldid=568003",
       "license": "CC-BY-SA-4.0",
       "id": "cp-9183",
       "aliases": [],
@@ -197878,6 +197891,46 @@
       "trackCount": 1
     },
     {
+      "sourceId": 97659,
+      "name": "Dragon Roller Coaster",
+      "sourceRevision": 568154,
+      "sourceUpdatedAt": "2026-12-13T17:35:43.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Roller%20Coaster&oldid=568154",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97659",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Tangxia Guanguang Park",
+      "parkId": "cp-park-69791",
+      "sourceParkId": 69791,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[..2003]",
+          "earliest": null,
+          "latest": "2003-12-31"
+        },
+        "closed": {
+          "edtf": "[2015..2016]",
+          "earliest": "2015-01-01",
+          "latest": "2016-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9768,
       "name": "Avatar Airbender",
       "sourceRevision": 493337,
@@ -204485,9 +204538,9 @@
     {
       "sourceId": 16087,
       "name": "Clarence Pier",
-      "sourceRevision": 462059,
-      "sourceUpdatedAt": "2026-10-16T16:35:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Clarence%20Pier&oldid=462059",
+      "sourceRevision": 567991,
+      "sourceUpdatedAt": "2026-12-13T04:58:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Clarence%20Pier&oldid=567991",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-16087",
       "country": "United Kingdom",
