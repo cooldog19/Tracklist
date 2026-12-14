@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-13T21:58:53.333Z",
+  "updatedAt": "2026-12-14T14:34:52.285Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -9237,9 +9237,9 @@
     {
       "sourceId": 11182,
       "name": "Roller Coaster",
-      "sourceRevision": 489338,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Roller%20Coaster%20(Suomen%20Tivoli)&oldid=489338",
+      "sourceRevision": 568292,
+      "sourceUpdatedAt": "2026-12-14T01:00:01.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Roller%20Coaster%20(Suomen%20Tivoli)&oldid=568292",
       "license": "CC-BY-SA-4.0",
       "id": "cp-11182",
       "aliases": [],
@@ -9260,13 +9260,18 @@
         }
       ],
       "type": "Steel",
-      "status": "Operating",
-      "sourceStatus": "operating",
+      "status": "In storage",
+      "sourceStatus": "in_storage",
       "dates": {
         "opened": {
           "edtf": "2004",
           "earliest": "2004-01-01",
           "latest": "2004-12-31"
+        },
+        "closed": {
+          "edtf": "2026",
+          "earliest": "2026-01-01",
+          "latest": "2026-12-31"
         }
       },
       "rcdb": "",
@@ -198119,6 +198124,51 @@
       "trackCount": 1
     },
     {
+      "sourceId": 97709,
+      "name": "Family Roller Coaster",
+      "sourceRevision": 568312,
+      "sourceUpdatedAt": "2026-12-14T10:15:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Family%20Roller%20Coaster%20(Baghdad%20Island)&oldid=568312",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97709",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Baghdad Island",
+      "parkId": "cp-park-71356",
+      "sourceParkId": 71356,
+      "parkAliases": [],
+      "country": "Iraq",
+      "countryCode": "IQ",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 33.4469482,
+        "lon": 44.3428063
+      },
+      "manufacturer": "SBF Visa Group",
+      "manufacturerRefs": [
+        {
+          "id": 10715,
+          "name": "SBF Visa Group"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2017",
+          "earliest": "2017-01-01",
+          "latest": "2017-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9771,
       "name": "Eurofigther",
       "sourceRevision": 553532,
@@ -198159,6 +198209,413 @@
       "rcdb": "https://rcdb.com/10059.htm",
       "pov": "https://www.youtube.com/watch?v=dWud9lNwxlQ",
       "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97710,
+      "name": "Rail Blazer",
+      "sourceRevision": 568314,
+      "sourceUpdatedAt": "2026-12-14T10:18:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Rail%20Blazer%20(Bahria%20Adventure%20Land)&oldid=568314",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97710",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Bahria Adventure Land",
+      "parkId": "cp-park-30071",
+      "sourceParkId": 30071,
+      "parkAliases": [],
+      "country": "Pakistan",
+      "countryCode": "PK",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 25.0224794,
+        "lon": 67.3115005
+      },
+      "manufacturer": "Preston & Barbieri",
+      "manufacturerRefs": [
+        {
+          "id": 16571,
+          "name": "Preston & Barbieri"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2019-11-01",
+          "earliest": "2019-11-01",
+          "latest": "2019-11-01"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=nyeF7vYQk7Q",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97711,
+      "name": "Worm Coaster",
+      "sourceRevision": 568316,
+      "sourceUpdatedAt": "2026-12-14T10:21:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Worm%20Coaster%20(Bahria%20Adventure%20Land)&oldid=568316",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97711",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Bahria Adventure Land",
+      "parkId": "cp-park-30071",
+      "sourceParkId": 30071,
+      "parkAliases": [],
+      "country": "Pakistan",
+      "countryCode": "PK",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Jinma Rides",
+      "manufacturerRefs": [
+        {
+          "id": 10008,
+          "name": "Jinma Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2019-11-01",
+          "earliest": "2019-11-01",
+          "latest": "2019-11-01"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97712,
+      "name": "Aero 5",
+      "sourceRevision": 568317,
+      "sourceUpdatedAt": "2026-12-14T10:24:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Aero%205&oldid=568317",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97712",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Benyland",
+      "parkId": "cp-park-95976",
+      "sourceParkId": 95976,
+      "parkAliases": [],
+      "country": "Japan",
+      "countryCode": "JP",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Zamperla",
+      "manufacturerRefs": [
+        {
+          "id": 2399,
+          "name": "Zamperla"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2015",
+          "earliest": "2015-01-01",
+          "latest": "2015-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=0mQgjBDUrmQ",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97713,
+      "name": "Jet Coaster",
+      "sourceRevision": 568319,
+      "sourceUpdatedAt": "2026-12-14T10:26:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Coaster%20(Benyland)&oldid=568319",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97713",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Benyland",
+      "parkId": "cp-park-95976",
+      "sourceParkId": 95976,
+      "parkAliases": [],
+      "country": "Japan",
+      "countryCode": "JP",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1968-04-14",
+          "earliest": "1968-04-14",
+          "latest": "1968-04-14"
+        },
+        "closed": {
+          "edtf": "2022-11-07",
+          "earliest": "2022-11-07",
+          "latest": "2022-11-07"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=NbR8WoUOdiM",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97714,
+      "name": "Mini Cyclone",
+      "sourceRevision": 568320,
+      "sourceUpdatedAt": "2026-12-14T10:29:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mini%20Cyclone&oldid=568320",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97714",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Benyland",
+      "parkId": "cp-park-95976",
+      "sourceParkId": 95976,
+      "parkAliases": [],
+      "country": "Japan",
+      "countryCode": "JP",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Midgety Engineering",
+      "manufacturerRefs": [
+        {
+          "id": null,
+          "name": "Midgety Engineering"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2023-03-18",
+          "earliest": "2023-03-18",
+          "latest": "2023-03-18"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=2rpStOABL2U",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97715,
+      "name": "Happy Family Roller Coaster",
+      "sourceRevision": 568322,
+      "sourceUpdatedAt": "2026-12-14T10:41:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Happy%20Family%20Roller%20Coaster&oldid=568322",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97715",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Chuanlord Holiday Manor",
+      "parkId": "cp-park-13879",
+      "sourceParkId": 13879,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..2024]",
+          "earliest": null,
+          "latest": "2024-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97723,
+      "name": "Jurassic Roller Coaster",
+      "sourceRevision": 568337,
+      "sourceUpdatedAt": "2026-12-14T12:32:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jurassic%20Roller%20Coaster&oldid=568337",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97723",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Chuanlord Holiday Manor",
+      "parkId": "cp-park-13879",
+      "sourceParkId": 13879,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Beijing Shibaolai Amusement Equipment",
+      "manufacturerRefs": [
+        {
+          "id": 74161,
+          "name": "Beijing Shibaolai Amusement Equipment"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024",
+          "earliest": "2024-01-01",
+          "latest": "2024-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97742,
+      "name": "Treasure Mine",
+      "sourceRevision": 568367,
+      "sourceUpdatedAt": "2026-12-14T13:29:21.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Treasure%20Mine&oldid=568367",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97742",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Dream Island",
+      "parkId": "cp-park-43637",
+      "sourceParkId": 43637,
+      "parkAliases": [],
+      "country": "Russia",
+      "countryCode": "RU",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2026-08-01",
+          "earliest": "2026-08-01",
+          "latest": "2026-08-01"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97745,
+      "name": "Whirlwind in the Jungle",
+      "sourceRevision": 568371,
+      "sourceUpdatedAt": "2026-12-14T13:46:36.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Whirlwind%20in%20the%20Jungle&oldid=568371",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97745",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Dream Island",
+      "parkId": "cp-park-43637",
+      "sourceParkId": 43637,
+      "parkAliases": [],
+      "country": "Russia",
+      "countryCode": "RU",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "SBF Visa Group",
+      "manufacturerRefs": [
+        {
+          "id": 10715,
+          "name": "SBF Visa Group"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024",
+          "earliest": "2024-01-01",
+          "latest": "2024-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning",
+        "Indoor"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97746,
+      "name": "Mountain Caterpillar Railway",
+      "sourceRevision": 568375,
+      "sourceUpdatedAt": "2026-12-14T14:12:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mountain%20Caterpillar%20Railway&oldid=568375",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97746",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Adventure Coast Southport",
+      "parkId": "cp-park-10387",
+      "sourceParkId": 10387,
+      "parkAliases": [
+        "Pleasureland Southport",
+        "New Pleasureland Southport",
+        "Southport Pleasureland",
+        "Adventure Coast Southport"
+      ],
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1925",
+          "earliest": "1925-01-01",
+          "latest": "1925-12-31"
+        },
+        "closed": {
+          "edtf": "1938",
+          "earliest": "1938-01-01",
+          "latest": "1938-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie"
+      ],
       "trackCount": 1
     },
     {
@@ -261544,6 +262001,32 @@
           "edtf": "1964-06-15",
           "earliest": "1964-06-15",
           "latest": "1964-06-15"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97708,
+      "name": "Angry Birds World",
+      "sourceRevision": 568298,
+      "sourceUpdatedAt": "2026-12-14T05:33:18.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Angry%20Birds%20World&oldid=568298",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97708",
+      "country": "Qatar",
+      "countryCode": "QA",
+      "place": "Umm Salal, Doha",
+      "state": "",
+      "coordinates": {
+        "lat": 25.382310549193,
+        "lon": 51.443474197771
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2018-05-31",
+          "earliest": "2018-05-31",
+          "latest": "2018-05-31"
         }
       },
       "aliases": []
