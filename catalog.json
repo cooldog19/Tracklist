@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-14T14:34:52.285Z",
+  "updatedAt": "2026-12-15T14:13:06.178Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -21891,7 +21891,7 @@
       "sourceId": 13886,
       "name": "Jungle Squirrels",
       "sourceRevision": 488324,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-12-15T03:17:12.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Jungle%20Squirrels&oldid=488324",
       "license": "CC-BY-SA-4.0",
       "id": "cp-13886",
@@ -46886,10 +46886,12 @@
       "id": "cp-23300",
       "aliases": [],
       "legacyIds": [],
-      "park": "Barmouth Amusement Park",
+      "park": "Las Vegas Amusements",
       "parkId": "cp-park-17587",
       "sourceParkId": 17587,
-      "parkAliases": [],
+      "parkAliases": [
+        "Barmouth Amusement Park"
+      ],
       "country": "United Kingdom",
       "countryCode": "GB",
       "locationKind": "park",
@@ -69847,25 +69849,24 @@
     },
     {
       "sourceId": 34864,
-      "name": "Caterpillar",
-      "sourceRevision": 487048,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Caterpillar%20(Hemsby%20Fun%20Park)&oldid=487048",
+      "name": "Happy Caterpillar",
+      "sourceRevision": 568739,
+      "sourceUpdatedAt": "2026-12-15T12:15:46.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Happy%20Caterpillar%20(Warren%20Taylor)&oldid=568739",
       "license": "CC-BY-SA-4.0",
       "id": "cp-34864",
-      "aliases": [],
+      "aliases": [
+        "Caterpillar"
+      ],
       "legacyIds": [],
-      "park": "Hemsby Fun Park",
-      "parkId": "cp-park-49432",
-      "sourceParkId": 49432,
+      "park": "",
+      "parkId": "",
+      "sourceParkId": null,
       "parkAliases": [],
       "country": "United Kingdom",
       "countryCode": "GB",
-      "locationKind": "park",
-      "coordinates": {
-        "lat": 52.6961317,
-        "lon": 1.7065025
-      },
+      "locationKind": "travelling",
+      "coordinates": null,
       "manufacturer": "SBF Visa Group",
       "manufacturerRefs": [
         {
@@ -69874,18 +69875,13 @@
         }
       ],
       "type": "Steel",
-      "status": "Defunct",
-      "sourceStatus": "defunct",
+      "status": "Operating",
+      "sourceStatus": "operating",
       "dates": {
         "opened": {
-          "edtf": "2003",
-          "earliest": "2003-01-01",
-          "latest": "2003-12-31"
-        },
-        "closed": {
-          "edtf": "2022",
-          "earliest": "2022-01-01",
-          "latest": "2022-12-31"
+          "edtf": "2025",
+          "earliest": "2025-01-01",
+          "latest": "2025-12-31"
         }
       },
       "rcdb": "https://rcdb.com/3622.htm",
@@ -79066,9 +79062,9 @@
     {
       "sourceId": 394,
       "name": "Flight of Fear",
-      "sourceRevision": 560297,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Flight%20of%20Fear%20(Kings%20Dominion)&oldid=560297",
+      "sourceRevision": 568385,
+      "sourceUpdatedAt": "2026-12-14T16:31:52.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Flight%20of%20Fear%20(Kings%20Dominion)&oldid=568385",
       "license": "CC-BY-SA-4.0",
       "id": "cp-394",
       "aliases": [
@@ -110304,9 +110300,9 @@
     {
       "sourceId": 5245,
       "name": "Lisebergbanan",
-      "sourceRevision": 563430,
-      "sourceUpdatedAt": "2026-12-01T15:53:38.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Lisebergbanan&oldid=563430",
+      "sourceRevision": 568734,
+      "sourceUpdatedAt": "2026-12-15T10:59:01.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lisebergbanan&oldid=568734",
       "license": "CC-BY-SA-4.0",
       "id": "cp-5245",
       "aliases": [],
@@ -148679,9 +148675,9 @@
     {
       "sourceId": 76474,
       "name": "Speedblaze",
-      "sourceRevision": 489712,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Speedblaze&oldid=489712",
+      "sourceRevision": 568707,
+      "sourceUpdatedAt": "2026-12-15T10:23:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Speedblaze&oldid=568707",
       "license": "CC-BY-SA-4.0",
       "id": "cp-76474",
       "aliases": [],
@@ -175541,9 +175537,9 @@
     {
       "sourceId": 85785,
       "name": "Jet Star",
-      "sourceRevision": 493955,
-      "sourceUpdatedAt": "2026-10-22T10:35:22.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Star%20(Lunapark%20Robland)&oldid=493955",
+      "sourceRevision": 568432,
+      "sourceUpdatedAt": "2026-12-14T18:35:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Star%20(Lunapark%20Robland)&oldid=568432",
       "license": "CC-BY-SA-4.0",
       "id": "cp-85785",
       "aliases": [
@@ -198619,6 +198615,136 @@
       "trackCount": 1
     },
     {
+      "sourceId": 97748,
+      "name": "Magic Ring Vertical Coaster",
+      "sourceRevision": 568578,
+      "sourceUpdatedAt": "2026-12-14T21:51:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Magic%20Ring%20Vertical%20Coaster&oldid=568578",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97748",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Chuanlord Holiday Manor",
+      "parkId": "cp-park-13879",
+      "sourceParkId": 13879,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 22.88196,
+        "lon": 113.285171
+      },
+      "manufacturer": "Beijing Shibaolai Amusement Equipment",
+      "manufacturerRefs": [
+        {
+          "id": 74161,
+          "name": "Beijing Shibaolai Amusement Equipment"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2013-10-31",
+          "earliest": "2013-10-31",
+          "latest": "2013-10-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=5X7QbgdwyW8",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97749,
+      "name": "Jungle Mouse",
+      "sourceRevision": 568382,
+      "sourceUpdatedAt": "2026-12-14T16:12:22.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jungle%20Mouse%20(Chuanlord%20Holiday%20Manor)&oldid=568382",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97749",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Chuanlord Holiday Manor",
+      "parkId": "cp-park-13879",
+      "sourceParkId": 13879,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[2007..2009]",
+          "earliest": "2007-01-01",
+          "latest": "2009-12-31"
+        },
+        "closed": {
+          "edtf": "[2015..2017]",
+          "earliest": "2015-01-01",
+          "latest": "2017-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=pOq10AJghEk",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97750,
+      "name": "Jungle Pulley",
+      "sourceRevision": 568383,
+      "sourceUpdatedAt": "2026-12-14T16:16:07.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jungle%20Pulley&oldid=568383",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97750",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Chuanlord Holiday Manor",
+      "parkId": "cp-park-13879",
+      "sourceParkId": 13879,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Zhongshan Jinbo Recreation Equipment",
+      "manufacturerRefs": [
+        {
+          "id": null,
+          "name": "Zhongshan Jinbo Recreation Equipment"
+        }
+      ],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "2016",
+          "earliest": "2016-01-01",
+          "latest": "2016-12-31"
+        },
+        "closed": {
+          "edtf": "[..2024]",
+          "earliest": null,
+          "latest": "2024-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning"
+      ],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9776,
       "name": "Dreamcatcher",
       "sourceRevision": 487580,
@@ -198799,6 +198925,96 @@
       "rcdb": "https://rcdb.com/1446.htm",
       "pov": "",
       "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97857,
+      "name": "Jokeride",
+      "sourceRevision": 568727,
+      "sourceUpdatedAt": "2026-12-15T10:46:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jokeride&oldid=568727",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97857",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Dream Island",
+      "parkId": "cp-park-43637",
+      "sourceParkId": 43637,
+      "parkAliases": [],
+      "country": "Russia",
+      "countryCode": "RU",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 55.69603,
+        "lon": 37.669311
+      },
+      "manufacturer": "Intamin",
+      "manufacturerRefs": [
+        {
+          "id": 546,
+          "name": "Intamin"
+        }
+      ],
+      "type": "Steel",
+      "status": "Under construction",
+      "sourceStatus": "under_construction",
+      "dates": {
+        "opened": {
+          "edtf": "2027",
+          "earliest": "2027-01-01",
+          "latest": "2027-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97865,
+      "name": "Black Hole Coaster",
+      "sourceRevision": 568766,
+      "sourceUpdatedAt": "2026-12-15T14:07:02.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Black%20Hole%20Coaster%20(Dream%20World)&oldid=568766",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97865",
+      "aliases": [
+        "Supernova",
+        "Space Mountain"
+      ],
+      "legacyIds": [],
+      "park": "Dream World",
+      "parkId": "cp-park-56233",
+      "sourceParkId": 56233,
+      "parkAliases": [],
+      "country": "Thailand",
+      "countryCode": "TH",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Vekoma",
+      "manufacturerRefs": [
+        {
+          "id": 548,
+          "name": "Vekoma"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "1994-02-05",
+          "earliest": "1994-02-05",
+          "latest": "1994-02-05"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=MBHk1DGSxe4",
+      "categories": [
+        "Enclosed"
+      ],
       "trackCount": 1
     },
     {
@@ -204995,9 +205211,9 @@
     {
       "sourceId": 16087,
       "name": "Clarence Pier",
-      "sourceRevision": 567991,
-      "sourceUpdatedAt": "2026-12-13T04:58:05.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Clarence%20Pier&oldid=567991",
+      "sourceRevision": 568723,
+      "sourceUpdatedAt": "2026-12-15T10:36:45.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Clarence%20Pier&oldid=568723",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-16087",
       "country": "United Kingdom",
@@ -206374,10 +206590,10 @@
     },
     {
       "sourceId": 17587,
-      "name": "Barmouth Amusement Park",
-      "sourceRevision": 461817,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Barmouth%20Amusement%20Park&oldid=461817",
+      "name": "Las Vegas Amusements",
+      "sourceRevision": 568755,
+      "sourceUpdatedAt": "2026-12-15T13:15:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Las%20Vegas%20Amusements&oldid=568755",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-17587",
       "country": "United Kingdom",
@@ -206387,7 +206603,9 @@
       "coordinates": null,
       "status": "Operating",
       "dates": {},
-      "aliases": []
+      "aliases": [
+        "Barmouth Amusement Park"
+      ]
     },
     {
       "sourceId": 17589,
@@ -262060,6 +262278,107 @@
       "aliases": []
     },
     {
+      "sourceId": 97758,
+      "name": "Keighley Leisure Centre",
+      "sourceRevision": 568399,
+      "sourceUpdatedAt": "2026-12-14T17:47:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Keighley%20Leisure%20Centre&oldid=568399",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97758",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Keighley, West Yorkshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.873537645397,
+        "lon": -1.9009945892303
+      },
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 97762,
+      "name": "Thornwick Bay Holiday Village",
+      "sourceRevision": 568404,
+      "sourceUpdatedAt": "2026-12-14T17:51:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Thornwick%20Bay%20Holiday%20Village&oldid=568404",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97762",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Flamborough, East Riding of Yorkshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 54.125503053724,
+        "lon": -0.11756356572691
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..2015]",
+          "earliest": null,
+          "latest": "2015-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97764,
+      "name": "Waterworld",
+      "sourceRevision": 568406,
+      "sourceUpdatedAt": "2026-12-14T17:58:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Waterworld%20(Wrexham)&oldid=568406",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97764",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Wrexham, Wales",
+      "state": "",
+      "coordinates": {
+        "lat": 53.047783037493,
+        "lon": -2.9893441864695
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1970",
+          "earliest": "1970-01-01",
+          "latest": "1970-12-31"
+        }
+      },
+      "aliases": [
+        "Wrexham Baths",
+        "Waterworld"
+      ]
+    },
+    {
+      "sourceId": 97767,
+      "name": "Bootle Leisure Centre",
+      "sourceRevision": 568410,
+      "sourceUpdatedAt": "2026-12-14T18:05:20.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bootle%20Leisure%20Centre&oldid=568410",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97767",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bootle, Merseyside, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.45645869834,
+        "lon": -2.9940764756142
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1997-03-16",
+          "earliest": "1997-03-16",
+          "latest": "1997-03-16"
+        }
+      },
+      "aliases": []
+    },
+    {
       "sourceId": 9777,
       "name": "Tivoli Gardens",
       "sourceRevision": 472495,
@@ -262081,6 +262400,35 @@
         }
       },
       "aliases": []
+    },
+    {
+      "sourceId": 97770,
+      "name": "Brio Northgate",
+      "sourceRevision": 568414,
+      "sourceUpdatedAt": "2026-12-14T18:12:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Brio%20Northgate&oldid=568414",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97770",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Chester, Cheshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.196121026683,
+        "lon": -2.8913417667464
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1977",
+          "earliest": "1977-01-01",
+          "latest": "1977-12-31"
+        }
+      },
+      "aliases": [
+        "Northgate Arena",
+        "Brio Northgate"
+      ]
     },
     {
       "sourceId": 9778,
@@ -262113,6 +262461,123 @@
         "Walygator Parc",
         "Walygator Grand Est"
       ]
+    },
+    {
+      "sourceId": 97789,
+      "name": "Bubbles Leisure Park",
+      "sourceRevision": 568510,
+      "sourceUpdatedAt": "2026-12-14T20:36:36.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bubbles%20Leisure%20Park&oldid=568510",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97789",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Morecambe, Lancashire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 54.07325,
+        "lon": -2.873078
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[..1988]",
+          "earliest": null,
+          "latest": "1988-12-31"
+        },
+        "closed": {
+          "edtf": "[1999..2000]",
+          "earliest": "1999-01-01",
+          "latest": "2000-12-31"
+        }
+      },
+      "aliases": [
+        "Morecambe Leisure Park",
+        "Bubbles Leisure Park"
+      ]
+    },
+    {
+      "sourceId": 97792,
+      "name": "Derby Baths",
+      "sourceRevision": 568511,
+      "sourceUpdatedAt": "2026-12-14T20:46:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Derby%20Baths&oldid=568511",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97792",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Blackpool, Lancashire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.830374437157,
+        "lon": -3.0552315335768
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1939-07-21",
+          "earliest": "1939-07-21",
+          "latest": "1939-07-21"
+        },
+        "closed": {
+          "edtf": "1988-07-16",
+          "earliest": "1988-07-16",
+          "latest": "1988-07-16"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97796,
+      "name": "Dunes Splash World",
+      "sourceRevision": 568523,
+      "sourceUpdatedAt": "2026-12-14T21:05:07.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dunes%20Splash%20World&oldid=568523",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97796",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Southport, Merseyside, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.646901139445,
+        "lon": -3.0173300114936
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2007-06",
+          "earliest": "2007-06-01",
+          "latest": "2007-06-30"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97806,
+      "name": "Europa Pools",
+      "sourceRevision": 568535,
+      "sourceUpdatedAt": "2026-12-14T21:15:22.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Europa%20Pools&oldid=568535",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97806",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Birkenhead, Merseyside, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.393213809282,
+        "lon": -3.0248818187324
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1995-09-30",
+          "earliest": "1995-09-30",
+          "latest": "1995-09-30"
+        }
+      },
+      "aliases": []
     },
     {
       "sourceId": 9799,
