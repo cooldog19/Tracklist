@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-16T08:43:43.945Z",
+  "updatedAt": "2026-12-16T21:16:04.219Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -7474,9 +7474,9 @@
     {
       "sourceId": 10921,
       "name": "Fireball",
-      "sourceRevision": 487729,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Fireball%20(Furuvik)&oldid=487729",
+      "sourceRevision": 569129,
+      "sourceUpdatedAt": "2026-12-16T19:47:56.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Fireball%20(Furuvik)&oldid=569129",
       "license": "CC-BY-SA-4.0",
       "id": "cp-10921",
       "aliases": [],
@@ -25466,9 +25466,9 @@
     {
       "sourceId": 15113,
       "name": "Orion",
-      "sourceRevision": 557144,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Orion&oldid=557144",
+      "sourceRevision": 569016,
+      "sourceUpdatedAt": "2026-12-16T14:08:37.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Orion&oldid=569016",
       "license": "CC-BY-SA-4.0",
       "id": "cp-15113",
       "aliases": [],
@@ -31578,9 +31578,9 @@
     {
       "sourceId": 16005,
       "name": "Sandy's Blasting Bronco",
-      "sourceRevision": 489438,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Sandy's%20Blasting%20Bronco&oldid=489438",
+      "sourceRevision": 569036,
+      "sourceUpdatedAt": "2026-12-16T16:34:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Sandy's%20Blasting%20Bronco&oldid=569036",
       "license": "CC-BY-SA-4.0",
       "id": "cp-16005",
       "aliases": [],
@@ -36485,9 +36485,9 @@
     {
       "sourceId": 17283,
       "name": "Batflyer",
-      "sourceRevision": 538837,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Batflyer%20(Duinrell)&oldid=538837",
+      "sourceRevision": 569113,
+      "sourceUpdatedAt": "2026-12-16T18:26:40.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Batflyer%20(Duinrell)&oldid=569113",
       "license": "CC-BY-SA-4.0",
       "id": "cp-17283",
       "aliases": [],
@@ -53416,9 +53416,9 @@
     {
       "sourceId": 26054,
       "name": "Draken",
-      "sourceRevision": 487540,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Draken%20(Furuvik)&oldid=487540",
+      "sourceRevision": 569128,
+      "sourceUpdatedAt": "2026-12-16T19:26:56.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Draken%20(Furuvik)&oldid=569128",
       "license": "CC-BY-SA-4.0",
       "id": "cp-26054",
       "aliases": [],
@@ -84206,9 +84206,9 @@
     {
       "sourceId": 42371,
       "name": "Storm",
-      "sourceRevision": 558550,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Storm%20(Dubai%20Hills%20Mall)&oldid=558550",
+      "sourceRevision": 569040,
+      "sourceUpdatedAt": "2026-12-16T16:36:23.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Storm%20(Dubai%20Hills%20Mall)&oldid=569040",
       "license": "CC-BY-SA-4.0",
       "id": "cp-42371",
       "aliases": [],
@@ -142468,9 +142468,9 @@
     {
       "sourceId": 73428,
       "name": "Legend of the Peaks",
-      "sourceRevision": 508209,
-      "sourceUpdatedAt": "2026-10-27T19:34:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Legend%20of%20the%20Peaks&oldid=508209",
+      "sourceRevision": 569038,
+      "sourceUpdatedAt": "2026-12-16T16:34:38.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Legend%20of%20the%20Peaks&oldid=569038",
       "license": "CC-BY-SA-4.0",
       "id": "cp-73428",
       "aliases": [],
@@ -167887,9 +167887,9 @@
     {
       "sourceId": 83740,
       "name": "Rokan",
-      "sourceRevision": 549749,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Rokan&oldid=549749",
+      "sourceRevision": 569017,
+      "sourceUpdatedAt": "2026-12-16T14:47:37.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Rokan&oldid=569017",
       "license": "CC-BY-SA-4.0",
       "id": "cp-83740",
       "aliases": [
@@ -167917,7 +167917,13 @@
       "type": "Steel",
       "status": "Under construction",
       "sourceStatus": "under_construction",
-      "dates": {},
+      "dates": {
+        "opening": {
+          "edtf": "2027",
+          "earliest": "2027-01-01",
+          "latest": "2027-12-31"
+        }
+      },
       "rcdb": "https://rcdb.com/22709.htm",
       "pov": "",
       "categories": [
@@ -198490,9 +198496,9 @@
     {
       "sourceId": 97742,
       "name": "Treasure Mine",
-      "sourceRevision": 568367,
-      "sourceUpdatedAt": "2026-12-14T13:29:21.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Treasure%20Mine&oldid=568367",
+      "sourceRevision": 569001,
+      "sourceUpdatedAt": "2026-12-16T10:09:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Treasure%20Mine&oldid=569001",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97742",
       "aliases": [],
@@ -198504,7 +198510,10 @@
       "country": "Russia",
       "countryCode": "RU",
       "locationKind": "park",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 55.696465,
+        "lon": 37.673172
+      },
       "manufacturer": "",
       "manufacturerRefs": [],
       "type": "Steel",
@@ -199240,9 +199249,9 @@
     {
       "sourceId": 9800,
       "name": "Krater",
-      "sourceRevision": 490721,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Krater&oldid=490721",
+      "sourceRevision": 569019,
+      "sourceUpdatedAt": "2026-12-16T14:56:37.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Krater&oldid=569019",
       "license": "CC-BY-SA-4.0",
       "id": "cp-9800",
       "aliases": [],
@@ -262657,6 +262666,141 @@
           "edtf": "1995-09-30",
           "earliest": "1995-09-30",
           "latest": "1995-09-30"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97899,
+      "name": "Neptune's Kingdom",
+      "sourceRevision": 569072,
+      "sourceUpdatedAt": "2026-12-16T17:30:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Neptune's%20Kingdom&oldid=569072",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97899",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Gorton, Manchester, England",
+      "state": "",
+      "coordinates": null,
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1988-09",
+          "earliest": "1988-09-01",
+          "latest": "1988-09-30"
+        },
+        "closed": {
+          "edtf": "2001",
+          "earliest": "2001-01-01",
+          "latest": "2001-12-31"
+        }
+      },
+      "aliases": [
+        "Gorton Tub",
+        "Neptune's Kingdom"
+      ]
+    },
+    {
+      "sourceId": 97901,
+      "name": "Grand Central Pools",
+      "sourceRevision": 569074,
+      "sourceUpdatedAt": "2026-12-16T17:41:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Grand%20Central%20Pools&oldid=569074",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97901",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Stockport, Greater Manchester, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.406867074711,
+        "lon": -2.1616663295799
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1993-04-03",
+          "earliest": "1993-04-03",
+          "latest": "1993-04-03"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97906,
+      "name": "Lifestyles Garston",
+      "sourceRevision": 569083,
+      "sourceUpdatedAt": "2026-12-16T17:48:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lifestyles%20Garston&oldid=569083",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97906",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Liverpool, Merseyside, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.359043470328,
+        "lon": -2.8959747727935
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "[1985..]",
+          "earliest": "1985-01-01",
+          "latest": null
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97918,
+      "name": "Lifestyles Peter Lloyd",
+      "sourceRevision": 569096,
+      "sourceUpdatedAt": "2026-12-16T17:54:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lifestyles%20Peter%20Lloyd&oldid=569096",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97918",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Liverpool, Merseyside, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.426083886851,
+        "lon": -2.9248202458515
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1987",
+          "earliest": "1987-01-01",
+          "latest": "1987-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97920,
+      "name": "Pendle Wavelengths",
+      "sourceRevision": 569103,
+      "sourceUpdatedAt": "2026-12-16T18:03:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Pendle%20Wavelengths&oldid=569103",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97920",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Nelson, Lancashire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.837333172639,
+        "lon": -2.2119385334776
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1989-07-15",
+          "earliest": "1989-07-15",
+          "latest": "1989-07-15"
         }
       },
       "aliases": []
