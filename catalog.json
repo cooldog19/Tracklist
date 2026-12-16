@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-15T14:13:06.178Z",
+  "updatedAt": "2026-12-16T08:43:43.945Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -23244,9 +23244,9 @@
     {
       "sourceId": 14326,
       "name": "Family Roller Coaster",
-      "sourceRevision": 559578,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Family%20Roller%20Coaster%20(Wildlife%20World)&oldid=559578",
+      "sourceRevision": 568884,
+      "sourceUpdatedAt": "2026-12-15T22:15:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Family%20Roller%20Coaster%20(Wildlife%20World)&oldid=568884",
       "license": "CC-BY-SA-4.0",
       "id": "cp-14326",
       "aliases": [],
@@ -28757,9 +28757,9 @@
     {
       "sourceId": 15545,
       "name": "Nickelodeon Slime Streak",
-      "sourceRevision": 488950,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Nickelodeon%20Slime%20Streak&oldid=488950",
+      "sourceRevision": 568883,
+      "sourceUpdatedAt": "2026-12-15T22:15:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Nickelodeon%20Slime%20Streak&oldid=568883",
       "license": "CC-BY-SA-4.0",
       "id": "cp-15545",
       "aliases": [],
@@ -41004,9 +41004,9 @@
     {
       "sourceId": 202,
       "name": "Goliath",
-      "sourceRevision": 567799,
-      "sourceUpdatedAt": "2026-12-11T20:49:53.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Goliath%20(Six%20Flags%20Over%20Georgia)&oldid=567799",
+      "sourceRevision": 568854,
+      "sourceUpdatedAt": "2026-12-15T21:40:21.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Goliath%20(Six%20Flags%20Over%20Georgia)&oldid=568854",
       "license": "CC-BY-SA-4.0",
       "id": "cp-202",
       "aliases": [],
@@ -41030,8 +41030,8 @@
         }
       ],
       "type": "Steel",
-      "status": "Standing but not operating",
-      "sourceStatus": "standing_but_not_operating",
+      "status": "Under refurbishment",
+      "sourceStatus": "under_refurbishment",
       "dates": {
         "opened": {
           "edtf": "2006-04-01",
@@ -62760,9 +62760,9 @@
     {
       "sourceId": 3118,
       "name": "Thunderation",
-      "sourceRevision": 482699,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Thunderation&oldid=482699",
+      "sourceRevision": 568851,
+      "sourceUpdatedAt": "2026-12-15T21:35:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Thunderation&oldid=568851",
       "license": "CC-BY-SA-4.0",
       "id": "cp-3118",
       "aliases": [],
@@ -62801,7 +62801,7 @@
         }
       },
       "rcdb": "https://rcdb.com/220.htm",
-      "pov": "https://www.youtube.com/watch?v=Yz72Bjc0_oU",
+      "pov": "https://www.youtube.com/watch?v=mfimf6-2HbE",
       "categories": [
         "Terrain"
       ],
@@ -69894,9 +69894,9 @@
     {
       "sourceId": 349,
       "name": "The Great American Scream Machine",
-      "sourceRevision": 489978,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=The%20Great%20American%20Scream%20Machine%20(Six%20Flags%20Great%20Adventure)&oldid=489978",
+      "sourceRevision": 568852,
+      "sourceUpdatedAt": "2026-12-15T21:36:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=The%20Great%20American%20Scream%20Machine%20(Six%20Flags%20Great%20Adventure)&oldid=568852",
       "license": "CC-BY-SA-4.0",
       "id": "cp-349",
       "aliases": [],
@@ -175537,9 +175537,9 @@
     {
       "sourceId": 85785,
       "name": "Jet Star",
-      "sourceRevision": 568432,
-      "sourceUpdatedAt": "2026-12-14T18:35:35.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Star%20(Lunapark%20Robland)&oldid=568432",
+      "sourceRevision": 568817,
+      "sourceUpdatedAt": "2026-12-15T19:50:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Star%20(Lunapark%20Robland)&oldid=568817",
       "license": "CC-BY-SA-4.0",
       "id": "cp-85785",
       "aliases": [
@@ -199060,6 +199060,88 @@
       "categories": [
         "Kiddie"
       ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97885,
+      "name": "Car City",
+      "sourceRevision": 568981,
+      "sourceUpdatedAt": "2026-12-16T08:10:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Car%20City%20(Fantasilandia)&oldid=568981",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97885",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Fantasilandia",
+      "parkId": "cp-park-16222",
+      "sourceParkId": 16222,
+      "parkAliases": [],
+      "country": "Chile",
+      "countryCode": "CL",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "SBF Visa Group",
+      "manufacturerRefs": [
+        {
+          "id": 10715,
+          "name": "SBF Visa Group"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024-12-19",
+          "earliest": "2024-12-19",
+          "latest": "2024-12-19"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=BRq1ebyrwQU",
+      "categories": [
+        "Double Mine Train Extended"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97886,
+      "name": "Montaña Dragón",
+      "sourceRevision": 568982,
+      "sourceUpdatedAt": "2026-12-16T08:11:44.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Monta%C3%B1a%20Drag%C3%B3n%20(Fantasilandia)&oldid=568982",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97886",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Fantasilandia",
+      "parkId": "cp-park-16222",
+      "sourceParkId": 16222,
+      "parkAliases": [],
+      "country": "Chile",
+      "countryCode": "CL",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Zamperla",
+      "manufacturerRefs": [
+        {
+          "id": 2399,
+          "name": "Zamperla"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..2004]",
+          "earliest": null,
+          "latest": "2004-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=HEGIbK9wa10",
+      "categories": [],
       "trackCount": 1
     },
     {
