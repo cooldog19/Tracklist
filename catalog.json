@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-17T06:13:14.099Z",
+  "updatedAt": "2026-12-17T22:18:12.381Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -18651,9 +18651,9 @@
     {
       "sourceId": 1298,
       "name": "Turbo",
-      "sourceRevision": 490222,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Turbo%20(Brighton%20Palace%20Pier)&oldid=490222",
+      "sourceRevision": 569234,
+      "sourceUpdatedAt": "2026-12-17T19:16:07.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Turbo%20(Brighton%20Palace%20Pier)&oldid=569234",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1298",
       "aliases": [],
@@ -18681,8 +18681,8 @@
         }
       ],
       "type": "Steel",
-      "status": "Standing but not operating",
-      "sourceStatus": "standing_but_not_operating",
+      "status": "Under refurbishment",
+      "sourceStatus": "under_refurbishment",
       "dates": {
         "opened": {
           "edtf": "1996",
@@ -202472,9 +202472,9 @@
     {
       "sourceId": 10923,
       "name": "Furuvik",
-      "sourceRevision": 470291,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Furuvik&oldid=470291",
+      "sourceRevision": 569208,
+      "sourceUpdatedAt": "2026-12-17T14:01:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Furuvik&oldid=569208",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-10923",
       "country": "Sweden",
@@ -202482,8 +202482,8 @@
       "place": "Gävle, Gävleborgs",
       "state": "",
       "coordinates": {
-        "lat": 60.649504057136,
-        "lon": 17.345953849201
+        "lat": 60.653446,
+        "lon": 17.339564
       },
       "status": "Operating",
       "dates": {
@@ -213262,9 +213262,9 @@
     {
       "sourceId": 3474,
       "name": "Liseberg",
-      "sourceRevision": 486129,
-      "sourceUpdatedAt": "2026-10-13T16:37:25.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Liseberg&oldid=486129",
+      "sourceRevision": 569220,
+      "sourceUpdatedAt": "2026-12-17T15:47:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Liseberg&oldid=569220",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-3474",
       "country": "Sweden",
@@ -225419,9 +225419,9 @@
     {
       "sourceId": 58636,
       "name": "Liseberg Oceana",
-      "sourceRevision": 567301,
-      "sourceUpdatedAt": "2026-12-09T08:17:28.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Liseberg%20Oceana&oldid=567301",
+      "sourceRevision": 569221,
+      "sourceUpdatedAt": "2026-12-17T15:47:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Liseberg%20Oceana&oldid=569221",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-58636",
       "country": "Sweden",
@@ -228164,9 +228164,9 @@
     {
       "sourceId": 61169,
       "name": "Frognerbadet",
-      "sourceRevision": 462440,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Frognerbadet&oldid=462440",
+      "sourceRevision": 569222,
+      "sourceUpdatedAt": "2026-12-17T15:50:36.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Frognerbadet&oldid=569222",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-61169",
       "country": "Norway",
@@ -228174,7 +228174,7 @@
       "place": "Oslo, Oslo",
       "state": "",
       "coordinates": null,
-      "status": "Standing but not operating",
+      "status": "Under refurbishment",
       "dates": {
         "opened": {
           "edtf": "1956",
