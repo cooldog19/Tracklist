@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-16T21:16:04.219Z",
+  "updatedAt": "2026-12-17T06:13:14.099Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -71273,9 +71273,9 @@
     {
       "sourceId": 359,
       "name": "Skull Mountain",
-      "sourceRevision": 489578,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Skull%20Mountain%20(Six%20Flags%20Great%20Adventure)&oldid=489578",
+      "sourceRevision": 569135,
+      "sourceUpdatedAt": "2026-12-16T21:20:57.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Skull%20Mountain%20(Six%20Flags%20Great%20Adventure)&oldid=569135",
       "license": "CC-BY-SA-4.0",
       "id": "cp-359",
       "aliases": [],
@@ -79777,9 +79777,9 @@
     {
       "sourceId": 40053,
       "name": "Jack Rabbit",
-      "sourceRevision": 488276,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Jack%20Rabbit%20(Clementon%20Park)&oldid=488276",
+      "sourceRevision": 569134,
+      "sourceUpdatedAt": "2026-12-16T21:17:42.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jack%20Rabbit%20(Clementon%20Park)&oldid=569134",
       "license": "CC-BY-SA-4.0",
       "id": "cp-40053",
       "aliases": [],
@@ -79791,7 +79791,10 @@
       "country": "United States",
       "countryCode": "US",
       "locationKind": "park",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 39.80383,
+        "lon": -74.984933
+      },
       "manufacturer": "Philadelphia Toboggan Company",
       "manufacturerRefs": [
         {
@@ -79815,7 +79818,7 @@
         }
       },
       "rcdb": "https://rcdb.com/221.htm",
-      "pov": "",
+      "pov": "https://www.youtube.com/watch?v=TwT1Mgn3kco",
       "categories": [],
       "trackCount": 1
     },
