@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-18T05:39:38.774Z",
+  "updatedAt": "2026-12-18T13:04:41.994Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -199246,6 +199246,257 @@
       "pov": "https://www.youtube.com/watch?v=zwuQeuomyuw",
       "categories": [
         "Möbius"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97964,
+      "name": "Dino Tracker",
+      "sourceRevision": 569279,
+      "sourceUpdatedAt": "2026-12-18T09:44:33.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dino%20Tracker&oldid=569279",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97964",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Funland",
+      "parkId": "cp-park-47076",
+      "sourceParkId": 47076,
+      "parkAliases": [],
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2008",
+          "earliest": "2008-01-01",
+          "latest": "2008-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=C_r5K7Sudw8",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97965,
+      "name": "Shenzhou Surfing",
+      "sourceRevision": 569280,
+      "sourceUpdatedAt": "2026-12-18T09:48:03.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Shenzhou%20Surfing&oldid=569280",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97965",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Chuanlord Holiday Manor",
+      "parkId": "cp-park-13879",
+      "sourceParkId": 13879,
+      "parkAliases": [],
+      "country": "China",
+      "countryCode": "CN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Chengdu Xindu Xin'an Playingment",
+      "manufacturerRefs": [
+        {
+          "id": null,
+          "name": "Chengdu Xindu Xin'an Playingment"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "[2017..2018]",
+          "earliest": "2017-01-01",
+          "latest": "2018-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Shuttle"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97966,
+      "name": "Spinning Coaster / Con Tàu Luốc Xoáy",
+      "sourceRevision": 569281,
+      "sourceUpdatedAt": "2026-12-18T09:58:18.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20%2F%20Con%20T%C3%A0u%20Lu%E1%BB%91c%20Xo%C3%A1y&oldid=569281",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97966",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Dai Nam Wonderland",
+      "parkId": "cp-park-78736",
+      "sourceParkId": 78736,
+      "parkAliases": [],
+      "country": "Vietnam",
+      "countryCode": "VN",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Jinma Rides",
+      "manufacturerRefs": [
+        {
+          "id": 10008,
+          "name": "Jinma Rides"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2008-09-11",
+          "earliest": "2008-09-11",
+          "latest": "2008-09-11"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97967,
+      "name": "Scenic Railway",
+      "sourceRevision": 569283,
+      "sourceUpdatedAt": "2026-12-18T10:01:18.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Scenic%20Railway&oldid=569283",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97967",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Adventure Coast Southport",
+      "parkId": "cp-park-10387",
+      "sourceParkId": 10387,
+      "parkAliases": [
+        "Pleasureland Southport",
+        "New Pleasureland Southport",
+        "Southport Pleasureland",
+        "Adventure Coast Southport"
+      ],
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1922",
+          "earliest": "1922-01-01",
+          "latest": "1922-12-31"
+        },
+        "closed": {
+          "edtf": "1938",
+          "earliest": "1938-01-01",
+          "latest": "1938-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97968,
+      "name": "Switchback Railway",
+      "sourceRevision": 569286,
+      "sourceUpdatedAt": "2026-12-18T10:04:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Switchback%20Railway&oldid=569286",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97968",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Adventure Coast Southport",
+      "parkId": "cp-park-10387",
+      "sourceParkId": 10387,
+      "parkAliases": [
+        "Pleasureland Southport",
+        "New Pleasureland Southport",
+        "Southport Pleasureland",
+        "Adventure Coast Southport"
+      ],
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Wooden",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1895",
+          "earliest": "1895-01-01",
+          "latest": "1895-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97969,
+      "name": "Roller Coaster",
+      "sourceRevision": 569288,
+      "sourceUpdatedAt": "2026-12-18T10:06:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Roller%20Coaster%20(Adventureland)&oldid=569288",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97969",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Adventureland",
+      "parkId": "cp-park-10058",
+      "sourceParkId": 10058,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "park",
+      "coordinates": null,
+      "manufacturer": "Allan Herschell Company",
+      "manufacturerRefs": [
+        {
+          "id": 43114,
+          "name": "Allan Herschell Company"
+        }
+      ],
+      "type": "Steel",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
+      "dates": {
+        "opened": {
+          "edtf": "[1962..1964]",
+          "earliest": "1962-01-01",
+          "latest": "1964-12-31"
+        },
+        "closed": {
+          "edtf": "[..1980]",
+          "earliest": null,
+          "latest": "1980-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Kiddie"
       ],
       "trackCount": 1
     },
