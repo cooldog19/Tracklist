@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-18T13:04:41.994Z",
+  "updatedAt": "2026-12-18T22:13:23.878Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -166894,9 +166894,9 @@
     {
       "sourceId": 83556,
       "name": "Time Machine the Coaster",
-      "sourceRevision": 490118,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Time%20Machine%20the%20Coaster&oldid=490118",
+      "sourceRevision": 569306,
+      "sourceUpdatedAt": "2026-12-18T16:51:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Time%20Machine%20the%20Coaster&oldid=569306",
       "license": "CC-BY-SA-4.0",
       "id": "cp-83556",
       "aliases": [],
@@ -170718,9 +170718,9 @@
     {
       "sourceId": 84156,
       "name": "Heidi - The Coaster",
-      "sourceRevision": 488153,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Heidi%20-%20The%20Coaster&oldid=488153",
+      "sourceRevision": 569305,
+      "sourceUpdatedAt": "2026-12-18T16:51:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Heidi%20-%20The%20Coaster&oldid=569305",
       "license": "CC-BY-SA-4.0",
       "id": "cp-84156",
       "aliases": [],
@@ -199497,6 +199497,49 @@
       "pov": "",
       "categories": [
         "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 97972,
+      "name": "Heidi Coaster",
+      "sourceRevision": 569307,
+      "sourceUpdatedAt": "2026-12-18T16:54:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Heidi%20Coaster&oldid=569307",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-97972",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "",
+      "parkId": "",
+      "sourceParkId": null,
+      "parkAliases": [],
+      "country": "United States",
+      "countryCode": "US",
+      "locationKind": "travelling",
+      "coordinates": null,
+      "manufacturer": "Reverchon",
+      "manufacturerRefs": [
+        {
+          "id": 11233,
+          "name": "Reverchon"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024",
+          "earliest": "2024-01-01",
+          "latest": "2024-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [
+        "Spinning",
+        "Wild Mouse"
       ],
       "trackCount": 1
     },
