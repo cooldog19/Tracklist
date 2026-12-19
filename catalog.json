@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-19T12:35:04.188Z",
+  "updatedAt": "2026-12-19T21:31:21.273Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -89175,7 +89175,10 @@
       "park": "Wonderla Amusement Park Kochi",
       "parkId": "cp-park-74404",
       "sourceParkId": 74404,
-      "parkAliases": [],
+      "parkAliases": [
+        "Veega Land",
+        "Wonderla Amusement Park Kochi"
+      ],
       "country": "India",
       "countryCode": "IN",
       "locationKind": "park",
@@ -107990,17 +107993,20 @@
     {
       "sourceId": 5160,
       "name": "TL*3 Coaster",
-      "sourceRevision": 489931,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=TL*3%20Coaster&oldid=489931",
+      "sourceRevision": 569456,
+      "sourceUpdatedAt": "2026-12-19T18:32:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=TL*3%20Coaster&oldid=569456",
       "license": "CC-BY-SA-4.0",
       "id": "cp-5160",
       "aliases": [],
       "legacyIds": [],
-      "park": "Adventurers Family Entertainment Center",
-      "parkId": "",
-      "sourceParkId": null,
-      "parkAliases": [],
+      "park": "Adventurers Park",
+      "parkId": "cp-park-97984",
+      "sourceParkId": 97984,
+      "parkAliases": [
+        "Nellie Bly Park",
+        "Adventurers Park"
+      ],
       "country": "United States",
       "countryCode": "US",
       "locationKind": "park",
@@ -136542,9 +136548,9 @@
     {
       "sourceId": 6852,
       "name": "Twistosaurus",
-      "sourceRevision": 569378,
-      "sourceUpdatedAt": "2026-12-19T12:33:29.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Twistosaurus&oldid=569378",
+      "sourceRevision": 566372,
+      "sourceUpdatedAt": "2026-12-06T17:27:08.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Twistosaurus&oldid=566372",
       "license": "CC-BY-SA-4.0",
       "id": "cp-6852",
       "aliases": [],
@@ -198262,9 +198268,9 @@
     {
       "sourceId": 97711,
       "name": "Worm Coaster",
-      "sourceRevision": 568316,
-      "sourceUpdatedAt": "2026-12-14T10:21:49.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Worm%20Coaster%20(Bahria%20Adventure%20Land)&oldid=568316",
+      "sourceRevision": 569543,
+      "sourceUpdatedAt": "2026-12-19T20:16:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Worm%20Coaster%20(Bahria%20Adventure%20Land)&oldid=569543",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97711",
       "aliases": [],
@@ -198422,9 +198428,9 @@
     {
       "sourceId": 97715,
       "name": "Happy Family Roller Coaster",
-      "sourceRevision": 568322,
-      "sourceUpdatedAt": "2026-12-14T10:41:05.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Happy%20Family%20Roller%20Coaster&oldid=568322",
+      "sourceRevision": 569540,
+      "sourceUpdatedAt": "2026-12-19T20:15:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Happy%20Family%20Roller%20Coaster&oldid=569540",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97715",
       "aliases": [],
@@ -198582,9 +198588,9 @@
     {
       "sourceId": 97746,
       "name": "Mountain Caterpillar Railway",
-      "sourceRevision": 568375,
-      "sourceUpdatedAt": "2026-12-14T14:12:51.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mountain%20Caterpillar%20Railway&oldid=568375",
+      "sourceRevision": 569539,
+      "sourceUpdatedAt": "2026-12-19T20:13:50.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mountain%20Caterpillar%20Railway&oldid=569539",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97746",
       "aliases": [],
@@ -198712,9 +198718,9 @@
     {
       "sourceId": 97750,
       "name": "Jungle Pulley",
-      "sourceRevision": 568383,
-      "sourceUpdatedAt": "2026-12-14T16:16:07.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Jungle%20Pulley&oldid=568383",
+      "sourceRevision": 569536,
+      "sourceUpdatedAt": "2026-12-19T20:07:35.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jungle%20Pulley%20(Chuanlord%20Holiday%20Manor)&oldid=569536",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97750",
       "aliases": [],
@@ -199354,13 +199360,15 @@
     },
     {
       "sourceId": 97966,
-      "name": "Spinning Coaster / Con Tàu Luốc Xoáy",
-      "sourceRevision": 569281,
-      "sourceUpdatedAt": "2026-12-18T09:58:18.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20%2F%20Con%20T%C3%A0u%20Lu%E1%BB%91c%20Xo%C3%A1y&oldid=569281",
+      "name": "Spinning Coaster",
+      "sourceRevision": 569463,
+      "sourceUpdatedAt": "2026-12-19T18:42:19.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Spinning%20Coaster%20(Dai%20Nam%20Wonderland)&oldid=569463",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97966",
-      "aliases": [],
+      "aliases": [
+        "Spinning Coaster / Con Tàu Luốc Xoáy"
+      ],
       "legacyIds": [],
       "park": "Dai Nam Wonderland",
       "parkId": "cp-park-78736",
@@ -199397,9 +199405,9 @@
     {
       "sourceId": 97967,
       "name": "Scenic Railway",
-      "sourceRevision": 569283,
-      "sourceUpdatedAt": "2026-12-18T10:01:18.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Scenic%20Railway&oldid=569283",
+      "sourceRevision": 569469,
+      "sourceUpdatedAt": "2026-12-19T18:44:34.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Scenic%20Railway%20(Pleasureland%20Southport)&oldid=569469",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97967",
       "aliases": [],
@@ -199442,9 +199450,9 @@
     {
       "sourceId": 97968,
       "name": "Switchback Railway",
-      "sourceRevision": 569286,
-      "sourceUpdatedAt": "2026-12-18T10:04:34.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Switchback%20Railway&oldid=569286",
+      "sourceRevision": 569473,
+      "sourceUpdatedAt": "2026-12-19T18:46:49.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Switchback%20Railway%20(Pleasureland%20Southport)&oldid=569473",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97968",
       "aliases": [],
@@ -244250,9 +244258,9 @@
     {
       "sourceId": 74404,
       "name": "Wonderla Amusement Park Kochi",
-      "sourceRevision": 463994,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Wonderla%20Amusement%20Park%20Kochi&oldid=463994",
+      "sourceRevision": 569546,
+      "sourceUpdatedAt": "2026-12-19T20:21:05.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wonderla%20Amusement%20Park%20Kochi&oldid=569546",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-74404",
       "country": "India",
@@ -244271,7 +244279,10 @@
           "latest": "2000-04-04"
         }
       },
-      "aliases": []
+      "aliases": [
+        "Veega Land",
+        "Wonderla Amusement Park Kochi"
+      ]
     },
     {
       "sourceId": 74414,
@@ -263124,6 +263135,37 @@
       "aliases": []
     },
     {
+      "sourceId": 97984,
+      "name": "Adventurers Park",
+      "sourceRevision": 569457,
+      "sourceUpdatedAt": "2026-12-19T18:32:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Adventurers%20Park&oldid=569457",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97984",
+      "country": "United States",
+      "countryCode": "US",
+      "place": "Brooklyn",
+      "state": "New York",
+      "coordinates": null,
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1966",
+          "earliest": "1966-01-01",
+          "latest": "1966-12-31"
+        },
+        "closed": {
+          "edtf": "2026",
+          "earliest": "2026-01-01",
+          "latest": "2026-12-31"
+        }
+      },
+      "aliases": [
+        "Nellie Bly Park",
+        "Adventurers Park"
+      ]
+    },
+    {
       "sourceId": 9799,
       "name": "Freestyle Music Park",
       "sourceRevision": 477179,
@@ -263147,6 +263189,63 @@
           "edtf": "2009",
           "earliest": "2009-01-01",
           "latest": "2009-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 97993,
+      "name": "Aquasplash",
+      "sourceRevision": 569444,
+      "sourceUpdatedAt": "2026-12-19T18:24:04.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Aquasplash%20(Hemel%20Hempstead)&oldid=569444",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-97993",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Hemel Hempstead, Hertfordshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.747399,
+        "lon": -0.45579
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1995",
+          "earliest": "1995-01-01",
+          "latest": "1995-12-31"
+        },
+        "closed": {
+          "edtf": "2013",
+          "earliest": "2013-01-01",
+          "latest": "2013-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98018,
+      "name": "Beccles Lido",
+      "sourceRevision": 569580,
+      "sourceUpdatedAt": "2026-12-19T21:26:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Beccles%20Lido&oldid=569580",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98018",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Beccles, Suffolk, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.457799382394,
+        "lon": 1.5597049016874
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1959",
+          "earliest": "1959-01-01",
+          "latest": "1959-12-31"
         }
       },
       "aliases": []
