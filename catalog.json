@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-18T22:13:23.878Z",
+  "updatedAt": "2026-12-19T05:29:31.736Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -25466,9 +25466,9 @@
     {
       "sourceId": 15113,
       "name": "Orion",
-      "sourceRevision": 569016,
-      "sourceUpdatedAt": "2026-12-16T14:08:37.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Orion&oldid=569016",
+      "sourceRevision": 569328,
+      "sourceUpdatedAt": "2026-12-19T01:43:58.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Orion&oldid=569328",
       "license": "CC-BY-SA-4.0",
       "id": "cp-15113",
       "aliases": [],
@@ -199287,9 +199287,9 @@
     {
       "sourceId": 97965,
       "name": "Shenzhou Surfing",
-      "sourceRevision": 569280,
-      "sourceUpdatedAt": "2026-12-18T09:48:03.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Shenzhou%20Surfing&oldid=569280",
+      "sourceRevision": 569324,
+      "sourceUpdatedAt": "2026-12-18T23:28:42.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Shenzhou%20Surfing&oldid=569324",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97965",
       "aliases": [],
@@ -199301,7 +199301,10 @@
       "country": "China",
       "countryCode": "CN",
       "locationKind": "park",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 22.880602,
+        "lon": 113.284075
+      },
       "manufacturer": "Chengdu Xindu Xin'an Playingment",
       "manufacturerRefs": [
         {
@@ -199322,9 +199325,32 @@
       "rcdb": "",
       "pov": "",
       "categories": [
-        "Shuttle"
+        "Shuttle",
+        "Kiddie"
       ],
-      "trackCount": 1
+      "trackCount": 4,
+      "tracks": [
+        {
+          "id": "track-1",
+          "name": "Track 1",
+          "ridden": false
+        },
+        {
+          "id": "track-2",
+          "name": "Track 2",
+          "ridden": false
+        },
+        {
+          "id": "track-3",
+          "name": "Track 3",
+          "ridden": false
+        },
+        {
+          "id": "track-4",
+          "name": "Track 4",
+          "ridden": false
+        }
+      ]
     },
     {
       "sourceId": 97966,
