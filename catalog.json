@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-20T12:41:18.269Z",
+  "updatedAt": "2026-12-20T21:48:07.823Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -44670,9 +44670,9 @@
     {
       "sourceId": 2275,
       "name": "Cyclone",
-      "sourceRevision": 559267,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Luna%20Park)&oldid=559267",
+      "sourceRevision": 569802,
+      "sourceUpdatedAt": "2026-12-20T14:31:44.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Luna%20Park)&oldid=569802",
       "license": "CC-BY-SA-4.0",
       "id": "cp-2275",
       "aliases": [],
@@ -44701,7 +44701,7 @@
         }
       },
       "rcdb": "https://rcdb.com/222.htm",
-      "pov": "https://www.youtube.com/watch?v=o2-RXqU4Lg8",
+      "pov": "https://www.youtube.com/watch?v=7Zy4vCxwF4s",
       "categories": [],
       "trackCount": 1
     },
@@ -54277,12 +54277,15 @@
     {
       "sourceId": 26337,
       "name": "Mine de Thor",
-      "sourceRevision": 488805,
-      "sourceUpdatedAt": "2026-10-19T16:44:26.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Mine%20de%20Thor&oldid=488805",
+      "sourceRevision": 569955,
+      "sourceUpdatedAt": "2026-12-20T18:58:31.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Mine%20de%20Thor&oldid=569955",
       "license": "CC-BY-SA-4.0",
       "id": "cp-26337",
-      "aliases": [],
+      "aliases": [
+        "Zig Zag",
+        "Scratch"
+      ],
       "legacyIds": [],
       "park": "Walygator Sud-Ouest",
       "parkId": "cp-park-16521",
@@ -104039,9 +104042,9 @@
     {
       "sourceId": 5025,
       "name": "Jet Star 2",
-      "sourceRevision": 488256,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Star%202%20(Vaik%C5%B3%20Pasaulis)&oldid=488256",
+      "sourceRevision": 569973,
+      "sourceUpdatedAt": "2026-12-20T19:23:46.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Jet%20Star%202%20(Vaik%C5%B3%20Pasaulis)&oldid=569973",
       "license": "CC-BY-SA-4.0",
       "id": "cp-5025",
       "aliases": [],
@@ -153867,9 +153870,9 @@
     {
       "sourceId": 78541,
       "name": "Azteka",
-      "sourceRevision": 527275,
-      "sourceUpdatedAt": "2026-10-29T19:41:00.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Azteka&oldid=527275",
+      "sourceRevision": 569929,
+      "sourceUpdatedAt": "2026-12-20T18:35:31.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Azteka&oldid=569929",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78541",
       "aliases": [],
@@ -153885,11 +153888,11 @@
         "lat": 46.509048,
         "lon": 3.625806
       },
-      "manufacturer": "Soquet",
+      "manufacturer": "OCEM Structural Steelwork",
       "manufacturerRefs": [
         {
-          "id": 30995,
-          "name": "Soquet"
+          "id": null,
+          "name": "OCEM Structural Steelwork"
         }
       ],
       "type": "Steel",
@@ -156469,12 +156472,13 @@
     {
       "sourceId": 78957,
       "name": "Train de la Mine",
-      "sourceRevision": 496215,
-      "sourceUpdatedAt": "2026-10-26T18:36:21.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Train%20de%20la%20Mine%20(Pap%C3%A9a%20Parc)&oldid=496215",
+      "sourceRevision": 569927,
+      "sourceUpdatedAt": "2026-12-20T18:33:01.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Train%20de%20la%20Mine%20(Pap%C3%A9a%20Parc)&oldid=569927",
       "license": "CC-BY-SA-4.0",
       "id": "cp-78957",
       "aliases": [
+        "Papéa Express",
         "Train de la Mine (Papéa Parc)"
       ],
       "legacyIds": [],
@@ -160970,9 +160974,9 @@
     {
       "sourceId": 81680,
       "name": "Auto BergBahn",
-      "sourceRevision": 495119,
-      "sourceUpdatedAt": "2026-10-25T14:25:52.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Auto%20BergBahn&oldid=495119",
+      "sourceRevision": 569858,
+      "sourceUpdatedAt": "2026-12-20T16:07:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Auto%20BergBahn&oldid=569858",
       "license": "CC-BY-SA-4.0",
       "id": "cp-81680",
       "aliases": [],
@@ -160984,7 +160988,10 @@
       "country": "Austria",
       "countryCode": "AT",
       "locationKind": "park",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 48.214905,
+        "lon": 16.402789
+      },
       "manufacturer": "",
       "manufacturerRefs": [],
       "type": "Wooden",
@@ -263365,6 +263372,84 @@
       "aliases": []
     },
     {
+      "sourceId": 98072,
+      "name": "Moorways Sports Village",
+      "sourceRevision": 569801,
+      "sourceUpdatedAt": "2026-12-20T14:26:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Moorways%20Sports%20Village&oldid=569801",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98072",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Derby, Derbyshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.89135734136,
+        "lon": -1.4601938351964
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2022-05-21",
+          "earliest": "2022-05-21",
+          "latest": "2022-05-21"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98078,
+      "name": "Parkside Pools",
+      "sourceRevision": 569815,
+      "sourceUpdatedAt": "2026-12-20T15:07:14.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Parkside%20Pools&oldid=569815",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98078",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Cambridge, Cambridgeshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.201413753338,
+        "lon": 0.13116219148928
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1999-05",
+          "earliest": "1999-05-01",
+          "latest": "1999-05-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98094,
+      "name": "Vauxhall Holiday Park",
+      "sourceRevision": 569837,
+      "sourceUpdatedAt": "2026-12-20T15:19:59.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Vauxhall%20Holiday%20Park&oldid=569837",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98094",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Great Yarmouth, Norfolk, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.618374765426,
+        "lon": 1.717288253181
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "[..1975]",
+          "earliest": null,
+          "latest": "1975-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
       "sourceId": 9810,
       "name": "Playland",
       "sourceRevision": 469976,
@@ -263388,6 +263473,32 @@
       "aliases": []
     },
     {
+      "sourceId": 98104,
+      "name": "Water Meadows",
+      "sourceRevision": 569872,
+      "sourceUpdatedAt": "2026-12-20T16:29:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Water%20Meadows&oldid=569872",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98104",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Mansfield, Nottinghamshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 53.140040592661,
+        "lon": -1.1947660440289
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1990-12-16",
+          "earliest": "1990-12-16",
+          "latest": "1990-12-16"
+        }
+      },
+      "aliases": []
+    },
+    {
       "sourceId": 9811,
       "name": "Edaville Family Theme Park",
       "sourceRevision": 462280,
@@ -263406,6 +263517,32 @@
           "edtf": "1945",
           "earliest": "1945-01-01",
           "latest": "1945-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98117,
+      "name": "Wigston Swimming Pool",
+      "sourceRevision": 569903,
+      "sourceUpdatedAt": "2026-12-20T16:57:30.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wigston%20Swimming%20Pool&oldid=569903",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98117",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Wigston, Leicestershire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.581309,
+        "lon": -1.121389
+      },
+      "status": "Defunct",
+      "dates": {
+        "closed": {
+          "edtf": "2014",
+          "earliest": "2014-01-01",
+          "latest": "2014-12-31"
         }
       },
       "aliases": []
