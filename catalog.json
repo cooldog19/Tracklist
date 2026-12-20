@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-19T21:31:21.273Z",
+  "updatedAt": "2026-12-20T05:22:36.486Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -136761,9 +136761,9 @@
     {
       "sourceId": 68777,
       "name": "100% Wolf",
-      "sourceRevision": 486582,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=100%25%20Wolf&oldid=486582",
+      "sourceRevision": 569662,
+      "sourceUpdatedAt": "2026-12-19T21:53:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=100%25%20Wolf&oldid=569662",
       "license": "CC-BY-SA-4.0",
       "id": "cp-68777",
       "aliases": [],
@@ -151194,9 +151194,9 @@
     {
       "sourceId": 77282,
       "name": "Space 2000",
-      "sourceRevision": 489713,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Space%202000&oldid=489713",
+      "sourceRevision": 569693,
+      "sourceUpdatedAt": "2026-12-19T23:00:22.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Space%202000&oldid=569693",
       "license": "CC-BY-SA-4.0",
       "id": "cp-77282",
       "aliases": [],
@@ -197909,9 +197909,9 @@
     {
       "sourceId": 97659,
       "name": "Dragon Roller Coaster",
-      "sourceRevision": 568154,
-      "sourceUpdatedAt": "2026-12-13T17:35:43.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Roller%20Coaster&oldid=568154",
+      "sourceRevision": 569660,
+      "sourceUpdatedAt": "2026-12-19T21:53:51.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Dragon%20Roller%20Coaster%20(Tangxia%20Guanguang%20Park)&oldid=569660",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97659",
       "aliases": [],
@@ -230809,9 +230809,9 @@
     {
       "sourceId": 62792,
       "name": "Six Flags Hurricane Harbor Los Angeles",
-      "sourceRevision": 463570,
-      "sourceUpdatedAt": "2026-10-13T16:37:25.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Six%20Flags%20Hurricane%20Harbor%20Los%20Angeles&oldid=463570",
+      "sourceRevision": 569710,
+      "sourceUpdatedAt": "2026-12-20T01:25:53.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Six%20Flags%20Hurricane%20Harbor%20Los%20Angeles&oldid=569710",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-62792",
       "country": "United States",
@@ -263274,6 +263274,89 @@
           "edtf": "2025-06",
           "earliest": "2025-06-01",
           "latest": "2025-06-30"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98035,
+      "name": "Bedworth Leisure Centre",
+      "sourceRevision": 569616,
+      "sourceUpdatedAt": "2026-12-19T21:34:36.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bedworth%20Leisure%20Centre&oldid=569616",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98035",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bedworth, Warwickshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.475675149397,
+        "lon": -1.4732488600988
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1975",
+          "earliest": "1975-01-01",
+          "latest": "1975-12-31"
+        },
+        "closed": {
+          "edtf": "2026-03",
+          "earliest": "2026-03-01",
+          "latest": "2026-03-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98059,
+      "name": "Harborough Leisure Centre",
+      "sourceRevision": 569681,
+      "sourceUpdatedAt": "2026-12-19T22:09:06.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Harborough%20Leisure%20Centre&oldid=569681",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98059",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Market Harborough, Leicestershire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.466830397074,
+        "lon": -0.9158344951127
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1991-08-03",
+          "earliest": "1991-08-03",
+          "latest": "1991-08-03"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98063,
+      "name": "Marina Centre",
+      "sourceRevision": 569685,
+      "sourceUpdatedAt": "2026-12-19T22:19:21.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Marina%20Centre&oldid=569685",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98063",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Great Yarmouth, Norfolk, England",
+      "state": "",
+      "coordinates": {
+        "lat": 52.604778214322,
+        "lon": 1.7373812968215
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1981-06",
+          "earliest": "1981-06-01",
+          "latest": "1981-06-30"
         }
       },
       "aliases": []
