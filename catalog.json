@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-20T05:22:36.486Z",
+  "updatedAt": "2026-12-20T12:41:18.269Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -243031,16 +243031,19 @@
     {
       "sourceId": 73593,
       "name": "Sportoase De Watermolen",
-      "sourceRevision": 464492,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Sportoase%20De%20Watermolen&oldid=464492",
+      "sourceRevision": 569744,
+      "sourceUpdatedAt": "2026-12-20T10:21:27.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Sportoase%20De%20Watermolen&oldid=569744",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-73593",
       "country": "Belgium",
       "countryCode": "BE",
       "place": "Sint-Niklaas, Flemish Region",
       "state": "",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 51.167898,
+        "lon": 4.121494
+      },
       "status": "Operating",
       "dates": {
         "opened": {
