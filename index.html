@@ -2,10 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com/firebasejs/12.19.0/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://tracklist-accounts.kmullendore19.workers.dev; frame-src https://coasterlist.firebaseapp.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; manifest-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://tracklist-accounts.kmullendore19.workers.dev; frame-src https://coasterlist.firebaseapp.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#182c2b">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f6f7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121f1f" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tracklist">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
   <meta name="description" content="A personal roller coaster ranking with easy reordering, notes, POV links, and portable backups.">
   <title>Tracklist — Your personal coaster ranking</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
@@ -14,9 +19,10 @@
   <link rel="stylesheet" href="./comparison.css">
   <link rel="stylesheet" href="./social.css">
   <link rel="stylesheet" href="./statistics.css">
+  <link rel="stylesheet" href="./mobile.css">
   <script src="./core.js" defer></script>
   <script src="./social-model.js" defer></script>
-  <script src="./catalog-data.js" defer></script>
+  <script src="./offline.js" defer></script>
   <script src="./catalog.js" defer></script>
   <script src="./park-map-data.js" defer></script>
   <script src="./statistics-model.js" defer></script>
@@ -31,6 +37,7 @@
   <script src="./comparison.js" defer></script>
   <script src="./social.js" defer></script>
   <script src="./statistics.js" defer></script>
+  <script src="./pwa.js" defer></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -58,14 +65,14 @@
       <div id="sync-warning" class="warning" hidden></div>
       <section class="page-heading"><div><h1 id="page-title">My ranking<span>.</span></h1><p id="page-description">Drag rides to reorder, or click a rank to move them.</p></div><div class="heading-actions"><button class="button quiet" id="statistics-shortcut" data-view="statistics"><span data-icon="chart"></span>Statistics</button><p id="credit-entry-note" class="credit-entry-note">You can add rides from the <button class="text-button" data-view="all">Credits page</button>.</p><button class="button primary" id="add-button" hidden><span data-icon="plus"></span>Add a ride</button></div></section>
       <section id="collection-stats" class="stats" aria-label="Collection statistics"><div><span class="stat-icon" data-icon="ticket"></span><div><strong id="stat-total">0</strong><span>Total credits</span></div></div><div><span class="stat-icon" data-icon="ranking"></span><div><strong id="stat-ranked">0</strong><span>Ranked rides</span></div></div><div><span class="stat-icon" data-icon="park"></span><div><strong id="stat-parks">0</strong><span>Parks visited</span></div></div><div class="favorite-stat"><span class="stat-icon" data-icon="star"></span><div><strong id="stat-favorite">—</strong><span>Your number one</span></div></div></section>
-      <div id="demo-banner" class="demo-banner"><span>This is a sample collection. Drag a ride and make it yours.</span><button id="clear-demo">Start my own list <span aria-hidden="true">↗</span></button></div>
+      <div id="demo-banner" class="demo-banner"><span>This is a sample collection. Drag a ride and make it yours.</span><button id="clear-demo">Start my own list</button></div>
       <section class="ranking-panel" id="ranking-panel" aria-label="Ride list">
         <div class="list-toolbar"><button class="button small" id="select-multiple" aria-pressed="false">Select multiple</button><div class="list-tools"><label id="credits-view-control" class="credits-view-control" hidden>View <select id="credits-view"><option value="name">Alphabetically</option><option value="park">Group by park</option></select></label><label class="search"><span data-icon="search"></span><input type="search" id="search" placeholder="Find a ride or park…" aria-label="Search rides and parks"><kbd>/</kbd></label></div></div>
         <div id="credits-filters" class="credits-filters" hidden><label class="field"><span>Ride type</span><select id="credits-type"><option value="">All ride types</option></select></label><label class="field"><span>Manufacturer</span><select id="credits-manufacturer"><option value="">All manufacturers</option></select></label><button class="button small quiet" id="clear-credit-filters">Clear filters</button></div>
         <div class="comparison-toolbar"><button class="button" id="compare-button">Rank by comparison</button></div>
         <div class="list-meta"><span id="list-summary"></span><span id="reorder-hint"><span data-icon="grip"></span>Drag to reorder · click a rank to jump</span></div>
         <div class="bulk-toolbar" id="bulk-toolbar" hidden><strong id="selection-count"></strong><label>Move to # <input id="bulk-rank" type="number" min="1" value="1" aria-label="Destination rank for selected rides"></label><button class="button small" id="bulk-move">Move rides</button><button class="button small quiet" id="bulk-unrank">Unrank</button><button class="icon-button" id="clear-selection" aria-label="Clear selection"><span data-icon="close"></span></button></div>
-        <div class="table-header"><label class="check-wrap"><input type="checkbox" id="select-all" hidden aria-label="Select all visible rides"></label><span class="rank-label">RANK</span><span>ROLLER COASTER / PARK</span><span class="type-heading">TYPE</span><span class="actions-heading">YOUR RIDE</span></div>
+        <div class="table-header"><label class="check-wrap"><input type="checkbox" id="select-all" aria-label="Select all visible rides" hidden></label><span class="rank-label">RANK</span><span>ROLLER COASTER / PARK</span><span class="type-heading">TYPE</span><span class="actions-heading">YOUR RIDE</span></div>
         <div id="ride-list"></div>
         <div class="list-footer"><span id="footer-summary"></span><button id="undo-button" disabled><span data-icon="undo"></span>Undo last change</button></div>
       </section>

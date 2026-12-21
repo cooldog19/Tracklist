@@ -62,22 +62,37 @@
     const park=allParks.find(p=>p.id===parkId),rides=!!park||catalogMode==='rides';
     const items=K.search(rides?records:allParks,catalogQuery,r=>
       (!country||r.country===country)&&(!park||K.parkKey(r)===park.id)&&(!rides||status==='all'||current(r)));
-    const pageSize=30,shown=items.slice(catalogPage*pageSize,(catalogPage+1)*pageSize);
+    const pageSize=window.innerWidth<=740?12:30,shown=items.slice(catalogPage*pageSize,(catalogPage+1)*pageSize);
     if(catalogPage>0&&!shown.length){catalogPage=0;return renderCatalog();}
-    if(!typing)$('explore-panel').innerHTML=`<div class="catalog-toolbar"><div class="modal-tabs"><button data-catalog-mode="parks" class="${catalogMode==='parks'?'active':''}">Parks</button><button data-catalog-mode="rides" class="${catalogMode==='rides'?'active':''}">Rides</button></div><label class="catalog-search field"><span class="sr-only">Search park or ride catalog</span><input id="catalog-search" type="search" value="${e(catalogQuery)}" placeholder="${park?'Search rides in this park…':catalogMode==='parks'?'Search a park you want to visit…':'Search any coaster or manufacturer…'}"></label><label class="field"><span class="sr-only">Country</span><select id="catalog-country"><option value="">Every country</option>${countries.map(c=>`<option ${c===country?'selected':''}>${e(c)}</option>`).join('')}</select></label><label class="field"><span class="sr-only">Ride status</span><select id="catalog-status"><option value="current" ${status==='current'?'selected':''}>Current / status unknown</option><option value="all" ${status==='all'?'selected':''}>Include historic & planned</option></select></label></div>
+    if(!typing)$('explore-panel').innerHTML=`<div class="catalog-toolbar"><div class="modal-tabs"><button data-catalog-mode="parks" class="${catalogMode==='parks'?'active':''}">Parks</button><button data-catalog-mode="rides" class="${catalogMode==='rides'?'active':''}">Rides</button></div><label class="catalog-search field"><span class="sr-only">Search park or ride catalog</span><input id="catalog-search" type="search" value="${e(catalogQuery)}" placeholder="${park?'Search rides in this park…':catalogMode==='parks'?'Park or country…':'Coaster, park or manufacturer…'}"></label><label class="field"><span class="sr-only">Country</span><select id="catalog-country"><option value="">Every country</option>${countries.map(c=>`<option ${c===country?'selected':''}>${e(c)}</option>`).join('')}</select></label><label class="field"><span class="sr-only">Ride status</span><select id="catalog-status"><option value="current" ${status==='current'?'selected':''}>Current & unknown</option><option value="all" ${status==='all'?'selected':''}>Include historic & planned</option></select></label></div>
     <div id="catalog-results"></div>`;
     $('catalog-results').innerHTML=`<div class="catalog-caption" role="status">${park?`<button class="text-button" id="catalog-back">← All parks</button><h2>${e(park.name)}</h2><button class="button small" data-park-save="${e(park.id)}" ${savedPark(park.id)?'disabled':''}>${savedPark(park.id)?'Park saved':'Add park to wish list'}</button><p>${e(park.country)} · ${items.length} catalog rides in this view</p>`:`<strong>${items.length.toLocaleString()} ${catalogMode==='parks'?'parks':'rides'} found</strong>`}<p>Community catalog: ${records.length.toLocaleString()} rides · ${allParks.length.toLocaleString()} parks. Coverage may be incomplete; status is not live. Check the source before a trip.</p></div>
     ${shown.length?parkId||catalogMode==='rides'?`<div class="catalog-rides">${shown.map(r=>recordCard(r)).join('')}</div>`:`<div class="park-grid">${shown.map(p=>parkCard(p)).join('')}</div>`:'<div class="empty-state"><h2>No catalog matches.</h2><p>Try a broader search. You can always add a credit manually if this community catalog is missing a ride.</p></div>'}
     <div class="catalog-footer"><span>Data: <a href="${e(data.sourceURL)}" target="_blank" rel="noopener noreferrer">${e(data.source)}</a> · ${e(K.freshness(data))} · <a href="${e(data.licenseURL)}" target="_blank" rel="noopener noreferrer">${e(data.license)}</a></span><div><button class="button small" id="catalog-previous" ${catalogPage===0?'disabled':''}>Previous</button><span>${items.length?catalogPage+1:0} / ${Math.ceil(items.length/pageSize)}</span><button class="button small" id="catalog-next" ${(catalogPage+1)*pageSize>=items.length?'disabled':''}>Next</button></div></div>`;
+    document.dispatchEvent(new Event('tracklist:filter-state'));
     $('catalog-search').oninput=event=>{catalogQuery=event.target.value;catalogPage=0;renderCatalog(true);};
-    $('catalog-country').onchange=event=>{country=event.target.value;parkId='';catalogPage=0;renderCatalog();};
+    $('catalog-country').onchange=event=>{country=event.target.value;parkId='';catalogPage=0;renderCatalog();document.dispatchEvent(new Event('tracklist:park'));};
     $('catalog-status').onchange=event=>{status=event.target.value;catalogPage=0;renderCatalog();};
-    $('catalog-previous').onclick=()=>{catalogPage--;renderCatalog();};$('catalog-next').onclick=()=>{catalogPage++;renderCatalog();};
-    if($('catalog-back'))$('catalog-back').onclick=()=>{
-      parkId='';catalogQuery=parkOrigin?.query||'';catalogPage=parkOrigin?.page||0;renderCatalog();
-      if(window.scrollY||parkOrigin?.y)window.scrollTo(0,parkOrigin?.y||0);
-    };
+    $('catalog-previous').onclick=()=>{catalogPage--;renderCatalog();if(window.scrollY)window.scrollTo(0,0);};$('catalog-next').onclick=()=>{catalogPage++;renderCatalog();if(window.scrollY)window.scrollTo(0,0);};
+    if($('catalog-back'))$('catalog-back').onclick=()=>navigatePark('');
   }
+  function navigatePark(id,notify=true){
+    if(id===parkId)return;
+    if(id){
+      if(records.length&&!allParks.some(p=>p.id===id))return;
+      if(!parkId)parkOrigin={query:catalogQuery,page:catalogPage,y:window.scrollY};
+      catalogMode='parks';catalogQuery='';catalogPage=0;
+      if(country&&allParks.find(p=>p.id===id)?.country!==country)country='';
+    }else{
+      catalogQuery=parkOrigin?.query||'';catalogPage=parkOrigin?.page||0;
+    }
+    parkId=id;
+    renderCatalog();
+    const y=id?0:parkOrigin?.y||0;
+    if(window.scrollY||y)window.scrollTo(0,y);
+    if(notify)document.dispatchEvent(new Event('tracklist:park'));
+  }
+  globalThis.TracklistExplore={park:()=>parkId,open:id=>navigatePark(id,false)};
   function renderWishlist(){
     if(A.getView()!=='wishlist')return;
     const state=A.getState(),q=K.fold(wishQuery),activeId=document.activeElement?.id,caret=activeId==='wish-search'?document.activeElement.selectionStart:null;
@@ -137,8 +152,9 @@
     const wishTab=event.target.closest('[data-wish-view]');if(wishTab){wishView=wishTab.dataset.wishView;wishQuery='';wishPage=0;renderWishlist();return;}
     const wishPagination=event.target.closest('[data-wish-page]');if(wishPagination){wishPage=Number(wishPagination.dataset.wishPage);renderWishlist();return;}
     const wishPark=event.target.closest('[data-wish-park]');if(wishPark){wishParkId=wishPark.dataset.wishPark;renderWishlist();return;}
-    const mode=event.target.closest('[data-catalog-mode]');if(mode){catalogMode=mode.dataset.catalogMode;parkId='';catalogQuery='';catalogPage=0;renderCatalog();return;}
-    const park=event.target.closest('[data-park-id]');if(park){parkOrigin={query:catalogQuery,page:catalogPage,y:window.scrollY};parkId=park.dataset.parkId;catalogQuery='';catalogPage=0;renderCatalog();if(window.scrollY)window.scrollTo(0,0);return;}
+    const mode=event.target.closest('[data-catalog-mode]');if(mode){catalogMode=mode.dataset.catalogMode;parkId='';catalogQuery='';catalogPage=0;renderCatalog();document.dispatchEvent(new Event('tracklist:park'));return;}
+    const park=event.target.closest('[data-park-id]');
+    if(park){navigatePark(park.dataset.parkId);return;}
     const action=event.target.closest('[data-catalog-action]');if(!action)return;
     const card=action.closest('[data-catalog-id]'),id=card.dataset.catalogId;
     const record=records.find(r=>r.id===id)||A.getState().wishlist.find(r=>r.id===id);if(!record)return;
@@ -189,14 +205,17 @@
   let account=null,cloudState=null,authMode='login',deferredSocialSave=false;
   const coordinator=Cloud.init({
     getState:A.getState,
-    onAccount:user=>{
-      const uid=user?.uid||null;if(account?.uid===uid)return {base:coordinator.base,dirty:coordinator.dirty};
-      account=user;deferredSocialSave=false;const local=A.switchAccount(uid);let meta={};try{meta=JSON.parse(localStorage.getItem(A.getStorageKey()+'.sync')||'{}');}catch{}
-      if(user&&!meta.base)meta.dirty=local.meaningful;
+    onAccount:(user,mirror)=>{
+      const uid=user?.uid||null;if((account?.uid||null)===uid)return coordinator.meta();
+      $('explore-panel').replaceChildren();$('wishlist-panel').replaceChildren();
+      parkId=wishParkId=wishQuery=catalogQuery=country='';catalogPage=wishPage=0;parkOrigin=null;
+      account=user;deferredSocialSave=false;const local=A.switchAccount(uid,mirror);let meta={};try{meta=local.meta||JSON.parse(localStorage.getItem(A.getStorageKey()+'.sync')||'{}');}catch{}
+      if(user&&!meta.base)meta.dirty=!!meta.dirty||local.meaningful;
+      if(user&&!local.hasLocal)meta={dirty:local.meaningful};
       if(user&&local.unreadable){meta={base:'unreadable-local-save',dirty:true};}
       cloudState=coordinator;updateCloudStatus();document.dispatchEvent(new CustomEvent('tracklist:account',{detail:user}));return meta;
     },
-    onMetadata:meta=>{try{localStorage.setItem(A.getStorageKey()+'.sync',JSON.stringify(meta));}catch{}},
+    onMetadata:meta=>{A.persist(meta);try{localStorage.setItem(A.getStorageKey()+'.sync',JSON.stringify(meta));}catch{}},
     onRemote:A.applyRemote,
     onStatus:state=>{cloudState=state;updateCloudStatus();if(state.status==='synced'&&deferredSocialSave){deferredSocialSave=false;const uid=account?.uid;queueMicrotask(()=>{if(uid&&uid===account?.uid)coordinator.changed();});}},
     merge:(remote,local)=>{const rides=C.merge(remote.rides,local.rides).rides;return C.normalize({...remote,rides,parkWishlist:C.parkList([...remote.parkWishlist,...local.parkWishlist]),wishlist:C.merge(remote.wishlist,local.wishlist).rides.filter(w=>!rides.some(r=>K.same(r,w)))});},
@@ -206,7 +225,7 @@
     const value=cloudState?.status||'local';$('cloud-top').textContent=account?labels[value]:value==='error'?'Account unavailable':'Guest';$('cloud-top').dataset.status=value;
     $('account-email').hidden=!account;$('account-email').textContent=account?.email||'';
     $('login-button').hidden=!!account;$('logout-button').hidden=!account;
-    $('cloud-top').title=account?.email||'Log in to save across devices';$('cloud-top').setAttribute('aria-label',account?'Account for '+account.email:'Log in to save across devices');
+    $('cloud-top').title=account?.email||'Log in to save across devices';$('cloud-top').setAttribute('aria-label',$('cloud-top').textContent+' · '+(account?'Account for '+account.email:'Log in to save across devices'));
     $('save-status').hidden=!!account&&$('storage-warning').hidden;
     const warn=['conflict','error','offline'].includes(value);$('sync-warning').hidden=!warn;
     if(warn)$('sync-warning').textContent=(cloudState.message||'Account saving needs attention.')+' Open Account to retry or review your saves.';
@@ -263,13 +282,19 @@
   }
   document.addEventListener('tracklist:account-modal',()=>{const body=$('modal-content').querySelector('.modal-body');if(!body||!Cloud.user?.())return;body.insertAdjacentHTML('beforeend','<div class="backup-card"><h3>Delete account</h3><p>Permanently remove your account, private saves, recovery history and shared profile.</p><button class="button quiet danger" id="open-delete-account">Delete account</button></div>');$('open-delete-account').onclick=()=>{const uid=Cloud.user()?.uid;A.openModal(`${A.modalHeader('Delete your account?')}<div class="modal-body"><p>Your profile is hidden immediately. All account data is removed by a retryable deletion job, normally within 24 hours. Guest collections and downloaded backups remain under your control.</p><form id="delete-account-form"><label class="field"><span>Confirm your password</span><input type="password" name="password" autocomplete="current-password" required></label><p id="delete-account-error" class="form-error" hidden></p></form><button class="button" id="delete-export">Export backup first</button></div><div class="modal-actions"><button class="button quiet" data-close>Cancel</button><button class="button primary" id="delete-account-submit" form="delete-account-form" type="submit">Delete account permanently</button></div>`);$('delete-export').onclick=()=>A.exportData();$('delete-account-form').onsubmit=async event=>{event.preventDefault();if(uid!==Cloud.user()?.uid)return;const form=event.target,button=$('delete-account-submit');button.disabled=true;try{await Cloud.deleteAccount(new FormData(form).get('password'));A.closeModal();A.toast('Account deletion started. Your profile is hidden.',false);}catch(error){if(form.isConnected){$('delete-account-error').hidden=false;$('delete-account-error').textContent=error.message;button.disabled=false;}}};};});
   $('cloud-button').onclick=$('cloud-top').onclick=()=>cloudModal();
-  $('footer-privacy').onclick=()=>A.openModal(`${A.modalHeader('Privacy & saving')}<div class="modal-body help-copy"><h3>Your collection</h3><p>Guest collections stay in this browser. When you log in, your email and password are sent to Google’s account service, and your collection is saved to your account. Your full collection and recovery copies are private to your account. Cloud saving keeps up to 10 recovery revisions.</p><h3>Your Social profile</h3><p>Choose a username to use Social. When sharing is on, other signed-in users can look up your username and view a separate copy of your credits, ranking and wish lists. Notes, ride dates, email and your saved friends list are excluded. Turn sharing off in Profile settings to stop new profile views. People may retain information they have already viewed. Your username stays reserved.</p><h3>This device</h3><p>Your login persists until you log out. Separate browser copies of account collections and recovery checkpoints stay on this device after logout. On a shared computer, export anything you need, log out, and clear this site’s browser data.</p><h3>Backups & other services</h3><p>Downloaded backups contain your collection and notes. Your username, profile setting and friends are saved separately to your account and are not included in collection backups. Keep backups somewhere private. GitHub serves this website and Google supplies its fonts. Video, ride database and catalog source links open other websites with their own privacy practices. Tracklist does not enable analytics or advertising tracking.</p></div><div class="modal-actions"><button class="button quiet" data-close>Done</button></div>`);
+  $('footer-privacy').onclick=()=>A.openModal(`${A.modalHeader('Privacy & saving')}<div class="modal-body help-copy"><h3>Your collection</h3><p>Guest collections stay in this browser. When you log in, your email and password are sent to Google’s account service, and your collection is saved to your account. Your full collection and recovery copies are private to your account. Cloud saving keeps up to 10 recovery revisions.</p><h3>Your Social profile</h3><p>Choose a username to use Social. When sharing is on, other signed-in users can look up your username and view a separate copy of your credits, ranking and wish lists. Notes, ride dates, email and your saved friends list are excluded. Turn sharing off in Profile settings to stop new profile views. People may retain information they have already viewed. Your username stays reserved.</p><h3>This device</h3><p>Your login persists until you log out. Separate browser copies of account collections and recovery checkpoints stay on this device after logout. On a shared computer, export anything you need, log out, and clear this site’s browser data.</p><h3>Backups & other services</h3><p>Downloaded backups contain your collection and notes. Your username, profile setting and friends are saved separately to your account and are not included in collection backups. Keep backups somewhere private. GitHub serves this website. Firestore caching, when enabled in Settings, can retain previously viewed documents on this device. Video, ride database and catalog source links open other websites with their own privacy practices. Tracklist does not enable analytics or advertising tracking.</p></div><div class="modal-actions"><button class="button quiet" data-close>Done</button></div>`);
   $('login-button').onclick=()=>cloudModal('login');$('logout-button').onclick=logOut;
-  globalThis.TracklistAccount={requestSave:()=>{if(!account)return;if(['connecting','loading'].includes(coordinator.status))deferredSocialSave=true;else coordinator.changed();}};
+  globalThis.TracklistAccount={active:()=>!!account,requestSave:()=>{if(!account)return;if(['connecting','loading'].includes(coordinator.status))deferredSocialSave=true;else coordinator.changed();}};
   document.addEventListener('tracklist:render',updateCloudStatus);
   document.addEventListener('tracklist:change',()=>coordinator.changed());
-  window.addEventListener('online',()=>coordinator.retry());
-  window.addEventListener('offline',()=>{if(account)coordinator.report('offline','Local saving continues. Pending changes will retry when online.');});
+  function resume(){
+    if(!account||!navigator.onLine||document.hidden||coordinator.status==='conflict')return;
+    if(coordinator.dirty||['offline','error'].includes(coordinator.status))coordinator.retry();
+  }
+  window.addEventListener('online',resume);
+  window.addEventListener('pageshow',resume);
+  document.addEventListener('visibilitychange',()=>document.hidden?coordinator.flush():resume());
+  window.addEventListener('offline',()=>{if(account&&coordinator.status!=='conflict')coordinator.report('offline','Local saving continues. Pending changes will retry when online.');});
   if(Cloud.configured())Cloud.start().catch(error=>{coordinator.report('error',error.message);});
   renderCatalog();renderWishlist();updateCloudStatus();
 })();

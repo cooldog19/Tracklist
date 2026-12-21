@@ -36,7 +36,7 @@
   let storageBlocked = false, recoveryRaw = '', saveFailed = false, pendingImport = null, drag = null, dragFrame = null;
   try {
     const raw = localStorage.getItem(STORAGE);
-    state = raw ? C.normalize(JSON.parse(raw)) : C.sample();
+    state = raw ? C.normalize(JSON.parse(raw)) : C.normalize({version:2,rides:[]});
   } catch (error) {
     state = C.normalize({version:1, rides:[]});
     storageBlocked = true;
@@ -44,11 +44,17 @@
     showStorageWarning('Your saved collection could not be read. It has been preserved. Download a recovery file in Data & backup before importing a valid backup or starting a new collection.');
   }
   function showStorageWarning(message) { $('storage-warning').textContent = message; $('storage-warning').hidden = false; }
-  function persist() {
+  let syncMeta=null;
+  function persist(meta=syncMeta) {
+    syncMeta=meta;
     if(forgottenOwners.has(STORAGE))return;
     if (storageBlocked) { saveFailed = true; updateSaveStatus(); return; }
     try {
-      localStorage.setItem(STORAGE, JSON.stringify(state));
+      const copy=meta?{...state,_sync:meta,_savedAt:Date.now()}:state;
+      const text=JSON.stringify(copy);
+      // Account data and operation ID are one atomic value, even on abrupt termination.
+      if(meta)globalThis.TracklistStore?.access(STORAGE,text).catch(()=>{});
+      localStorage.setItem(STORAGE,text);
       saveFailed = false; $('storage-warning').hidden = true;
     } catch {
       saveFailed = true;
@@ -65,11 +71,16 @@
     history.push(JSON.stringify(state)); if (history.length > 30) history.shift();
     state = next;
     selection = new Set([...selection].filter(id => rides.some(r => r.id === id)));
-    persist();checkpoint();render(); toast(message);document.dispatchEvent(new Event('tracklist:change')); return true;
+    saveChange();checkpoint();render(); toast(message); return true;
+  }
+  function saveChange(){
+    // Signed-in edits are persisted by the synchronous coordinator metadata callback.
+    if(!globalThis.TracklistAccount?.active())persist();
+    document.dispatchEvent(new Event('tracklist:change'));
   }
   function undo() {
     if (!history.length) return;
-    state = C.normalize(JSON.parse(history.pop())); selection.clear(); persist(); render(); toast('Last change undone.', false);document.dispatchEvent(new Event('tracklist:change'));
+    state = C.normalize(JSON.parse(history.pop())); selection.clear(); saveChange(); render(); toast('Last change undone.', false);
   }
   function toast(message, undoable = true) {
     clearTimeout(toastTimer); $('toast-text').textContent = message;
@@ -92,16 +103,17 @@
     const tracks = ['M-2 26C7 26 5 5 17 5S25 26 37 26 48 9 53 9','M-2 27C9 27 8 4 22 4S32 29 39 29 43 15 53 15','M-2 20C10 20 10 8 18 8S24 28 34 28 37 4 44 4 45 20 53 20'];
     return `<span class="ride-art" style="--art-bg:${bg};--art-ink:${ink}" aria-hidden="true"><svg viewBox="0 0 50 36"><path class="support" d="M8 14v22M17 6v30M26 18v18M37 26v10M44 15v21"/><path d="${tracks[hash % 3]}"/><path transform="translate(0 4)" d="${tracks[hash % 3]}"/></svg></span>`;
   }
-  let reportState,reportData,report;
+  let reportState,reportData,reportMap,report;
   function statistics(){
-    if(state!==reportState||reportData!==globalThis.TRACKLIST_CATALOG){
+    if(reportMap!==globalThis.TRACKLIST_PARK_MAP||state!==reportState||reportData!==globalThis.TRACKLIST_CATALOG){
       report=TracklistStatisticsModel.analyze(state);
-      reportState=state;reportData=globalThis.TRACKLIST_CATALOG;
+      reportMap=globalThis.TRACKLIST_PARK_MAP;reportState=state;reportData=globalThis.TRACKLIST_CATALOG;
     }
     return report;
   }
   let rowLimit=60;
   function render() {
+    document.body.classList.toggle('first-ride',view==='ranked'&&!state.rides.length&&!query&&!storageBlocked);
     const manufacturers=[...new Set(state.rides.map(r=>r.manufacturer.trim()))].sort(alphabetical.compare);
     if(creditsManufacturer&&!manufacturers.some(m=>JSON.stringify(m)===creditsManufacturer))creditsManufacturer='';
     $('credits-type').innerHTML='<option value="">All ride types</option>'+C.TYPES.map(t=>`<option value="${escape(t)}">${escape(t)}</option>`).join('');
@@ -120,7 +132,7 @@
     $('collection-stats').hidden=['explore','wishlist','social','statistics'].includes(view);
     $('page-title').innerHTML = `${titles[view]}<span>.</span>`;
     $('page-description').textContent = descriptions[view]; $('breadcrumb-view').textContent = titles[view];
-    document.querySelectorAll('[data-view]').forEach(b => {b.classList.toggle('active', b.dataset.view === view); b.setAttribute('aria-pressed', String(b.dataset.view === view));});
+    document.querySelectorAll('button[data-view]').forEach(b => {b.classList.toggle('active', b.dataset.view === view); b.setAttribute('aria-pressed', String(b.dataset.view === view));});
     $('ranked-count').textContent = $('stat-ranked').textContent = ranked.length;
     $('unranked-count').textContent = unranked;
     $('all-count').textContent = $('stat-total').textContent = C.creditCount(state.rides);
@@ -132,10 +144,11 @@
     $('reorder-hint').hidden = view !== 'ranked';
     $('credits-view-control').hidden = view !== 'all';
     $('credits-view').value = creditsView;
+    const credits=C.creditCount(state.rides);
     const plural = visible.length === 1 ? 'ride' : 'rides';
     const filtered=!!query||(view==='all'&&!!(creditsType||creditsManufacturer));
-    $('list-summary').textContent = `${visible.length} ${plural}${filtered ? ' found' : view === 'ranked' ? ' in your ranking' : view === 'unranked' ? ' waiting to be ranked' : ' in your collection'}${view==='all'?' · '+C.creditCount(visible)+' credits':''}`;
-    $('footer-summary').textContent = filtered ? `Showing ${visible.length} of ${state.rides.filter(r => view === 'all' || r.ranked === (view === 'ranked')).length} rides` : `${C.creditCount(state.rides)} credits · ${state.rides.length} rides · ${ranked.length} ranked`;
+    $('list-summary').textContent = `${visible.length} ${plural}${filtered ? ' found' : view === 'ranked' ? ' in your ranking' : view === 'unranked' ? ' waiting to be ranked' : ' in your collection'}${view==='all'?' · '+C.creditCount(visible)+(C.creditCount(visible)===1?' credit':' credits'):''}`;
+    $('footer-summary').textContent = filtered ? `Showing ${visible.length} of ${state.rides.filter(r => view === 'all' || r.ranked === (view === 'ranked')).length} rides` : `${credits} credit${credits===1?'':'s'} · ${state.rides.length} ride${state.rides.length===1?'':'s'} · ${ranked.length} ranked`;
     const rankMap = new Map(ranked.map((r,i) => [r.id,i+1]));
     const shown=visible.slice(0,rowLimit);
     const rowMarkup = shown.map(r => {
@@ -164,6 +177,19 @@
     renderSelection(); updateSaveStatus();document.dispatchEvent(new Event('tracklist:render'));
   }
   function emptyHTML() {
+    if(document.body.classList.contains('first-ride'))return `<section class="welcome">
+      <div class="welcome-copy"><h2>Every ride has<br>its place.</h2>
+      <p>Log the coasters you’ve ridden and build your own ranking.</p></div>
+      <svg aria-hidden="true" viewBox="0 0 360 112" fill="none" stroke="currentColor" stroke-width="3">
+        <path opacity=".27" stroke-width="2" d="M16 69v50M40 44v68M65 20v92M90 13v99M115 29v83M140 66v46M165 91v21M190 95v17M215 81v34M240 57v55M265 40v72M290 48v64M315 75v37M340 90v22"/>
+        <path id="rails" d="M-5 72C38 71 41 9 85 9S135 94 181 94 234 37 270 37 311 99 370 89"/>
+        <use href="#rails" y="6"/></svg>
+      <div class="welcome-actions">
+        <button class="button primary" data-action="first">${icon('plus')}Add first ride</button>
+        <button class="button" data-action="backup">${icon('download')}Import collection</button>
+        ${STORAGE==='tracklist.collection.v1'?'<button data-action="login">Log in</button><button data-action="sample">Preview a sample collection</button>':''}
+      </div></section>`;
+
     if(view==='all'&&(creditsType||creditsManufacturer))return `<div class="empty-state"><h2>No credits match.</h2><p>Try another type, manufacturer or search.</p><button class="button" data-action="clear-filters">Clear search and filters</button></div>`;
     if (query) return `<div class="empty-state"><div class="empty-symbol">${icon('search')}</div><h2>No rides found.</h2><p>Try another ride, park, or a word from your notes.</p><button class="button" data-action="clear-search">Clear search</button></div>`;
     const isUnranked = view === 'unranked';
@@ -181,7 +207,13 @@
     $('bulk-rank').max = Math.max(1,state.rides.filter(r => r.ranked && !selection.has(r.id)).length + 1);
     document.querySelectorAll('.ride-row').forEach(row => {const on = selection.has(row.dataset.id),check=row.querySelector('.ride-select'); row.classList.toggle('selected',on);check.checked=on;check.hidden=!selectionMode;check.disabled=!selectionMode;});
   }
-  function setView(next) { if (drag) finishDrag(true); view = next; selectionMode=false;selection.clear(); lastSelected = null; render(); }
+  const listStates=new Map();
+  function setView(next) {
+    if(drag)finishDrag(true);
+    listStates.set(view,{query,rowLimit});
+    ({query='',rowLimit=60}=listStates.get(next)||{});
+    $('search').value=query;
+    view = next; selectionMode=false;selection.clear(); lastSelected = null; render(); }
   function modalHeader(title, description = '') { return `<div class="modal-header"><div><h2 id="modal-title">${title}</h2>${description ? `<p>${description}</p>` : ''}</div><button class="icon-button" data-close aria-label="Close dialog">${icon('close')}</button></div>`; }
   function openModal(content) { $('modal-content').innerHTML = content; if (!$('modal').open) $('modal').showModal(); $('modal').scrollTop = 0; }
   function closeModal() { $('modal').close(); pendingImport = null; }
@@ -195,9 +227,9 @@
     return `<label class="${classes}"><span>${label}${optional}</span>${input}${options.help ? `<small>${options.help}</small>` : ''}</label>`;
   }
   function addModal(multiple = false, initialRecord = null) {
-    const records=globalThis.TRACKLIST_CATALOG?.rides||[],K=globalThis.TracklistCatalog;
+    let records=globalThis.TRACKLIST_CATALOG?.rides||[];const K=globalThis.TracklistCatalog;
     const sameCredit=(a,b)=>K?K.same(records.find(r=>r.id===a.catalogId)||a,records.find(r=>r.id===b.catalogId)||b):C.sameRide(a,b);
-    const catalogAvailable=!!(K&&records.length);let selectedRecord=null;
+    const catalogAvailable=!!(K&&globalThis.TRACKLIST_CATALOG);let selectedRecord=null;
     const today=()=>{const now=new Date();return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;};
     openModal(`${modalHeader('Add a ride', 'Find a coaster you’ve ridden. Choose when to rank it after saving.')}<div class="modal-body"><div class="modal-tabs"><button id="single-tab" class="${multiple?'':'active'}">Find a ride</button><button id="multiple-tab" class="${multiple?'active':''}">Add several manually</button></div><form id="ride-form">${multiple?`<div class="form-grid">${field('Ride names','names','',{textarea:true,full:true,required:true,placeholder:'Ride name | Park name\nAnother ride | Another park',help:'One ride per line. You can rank them together after saving.'})}</div>`:`${catalogAvailable?'<div class="catalog-autofill"><label class="field"><span>Find in the ride catalog</span><input type="search" id="add-catalog-search" placeholder="Search a ride or park…" autocomplete="off"></label><div id="add-catalog-results" aria-live="polite"></div></div><div id="selected-catalog-ride" class="selected-catalog-ride" hidden></div><button class="button quiet" type="button" id="add-manually" aria-expanded="false" aria-controls="manual-ride-fields">Add manually</button>':''}<fieldset id="manual-ride-fields" class="manual-ride-fields" ${catalogAvailable?'hidden disabled':''}><legend class="sr-only">Ride details</legend>${rideFields({ranked:false},{adding:true,tracks:false})}</fieldset><div id="track-fields" ${catalogAvailable?'hidden':''}></div>`}<p id="form-error" class="form-error" role="alert" hidden></p></form></div><div class="modal-actions"><button class="button quiet" data-close>Cancel</button><button class="button primary" id="save-new-credit" type="submit" form="ride-form">${multiple?'Add credits':'Add credit'}</button></div>`);
     $('single-tab').onclick=()=>addModal(false);$('multiple-tab').onclick=()=>addModal(true);
@@ -238,12 +270,18 @@
       $('track-fields').hidden=false;mountTrackFields(C.ride({...record,ranked:false}),{automatic:true});$('form-error').hidden=true;
     }
     $('add-catalog-search').oninput=event=>{
+      records=globalThis.TRACKLIST_CATALOG.rides;
+      if(!records.length){$('add-catalog-results').textContent=globalThis.TracklistStore?.status||'Catalog unavailable.';return;}
       const q=K.searchText(event.target.value),matches=q.length>=2?K.search(records,event.target.value).slice(0,12):[];
       $('add-catalog-results').innerHTML=matches.map(r=>`<button class="autofill-result" type="button" data-autofill="${escape(r.id)}"><strong>${escape(r.name)}</strong><span>${escape(r.park)}${r.status?' · '+escape(r.status):''}</span></button>`).join('')+(q.length>=2&&!matches.length?'<p class="help-copy">No catalog matches. Use Add manually to enter this ride.</p>':'');
     };
     $('add-catalog-results').onclick=event=>{const b=event.target.closest('[data-autofill]');if(b){const r=records.find(r=>r.id===b.dataset.autofill);if(r)selectRecord(r);}};
     if(initialRecord)selectRecord(initialRecord);else $('add-catalog-search').focus();
   }
+  document.addEventListener('tracklist:catalog',()=>{
+    const input=$('add-catalog-search');
+    if(input?.value&&!$('ride-form').dataset.catalogId)input.dispatchEvent(new Event('input'));
+  });
   function offerRanking(ids){
     if(!globalThis.TracklistQuiz)return;
     const rides=state.rides.filter(r=>ids.includes(r.id)&&!r.ranked);if(!rides.length)return;
@@ -376,7 +414,7 @@
       }catch(error){formError(error.message);}
     };
   }
-  document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+  document.querySelectorAll('button[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
   $('search').addEventListener('input',e=>{query=e.target.value;rowLimit=60;selection.clear();lastSelected=null;render();});
   $('credits-view').onchange=e=>{if(drag)finishDrag(true);creditsView=e.target.value==='park'?'park':'name';selection.clear();lastSelected=null;render();};
   const filterCredits=()=>{creditsType=$('credits-type').value;creditsManufacturer=$('credits-manufacturer').value;selection.clear();lastSelected=null;render();};
@@ -404,7 +442,12 @@
     }
     if(!action)return;
     const id=row?.dataset.id;
-    if(action.dataset.action==='rank')rankModal(id);
+    if(action.dataset.action==='first'){setView('all');addModal();}
+    else if(action.dataset.action==='sample'&&!state.rides.length&&STORAGE==='tracklist.collection.v1'){
+      commit(C.sample().rides,'Previewing sample rides.',true);
+    }
+    else if(action.dataset.action==='login')$('login-button').click();
+    else if(action.dataset.action==='rank')rankModal(id);
     else if(['edit','notes'].includes(action.dataset.action))editModal(id,action.dataset.action==='notes');
     else if(action.dataset.action==='add'&&view==='all')addModal();
     else if(action.dataset.action==='credits')setView('all');
@@ -470,19 +513,26 @@
   window.addEventListener('blur',()=>finishDrag(true));
   window.addEventListener('storage',e=>{
     if(e.key!==STORAGE||!e.newValue)return;
-    try{const next=C.normalize(JSON.parse(e.newValue));finishDrag(true);state=next;history=[];selection.clear();storageBlocked=false;saveFailed=false;$('storage-warning').hidden=true;if($('modal').open)closeModal();render();toast('Collection updated from another tab.',false);}catch{showStorageWarning('Another tab changed the saved data to an unreadable format. Export your current collection before continuing.');storageBlocked=true;saveFailed=true;updateSaveStatus();}
+    try{
+      const raw=JSON.parse(e.newValue);
+      if(syncMeta?.dirty||raw._sync?.dirty)return;
+      if(raw._sync)syncMeta=raw._sync;
+      const next=C.normalize(raw);finishDrag(true);state=next;history=[];selection.clear();storageBlocked=false;saveFailed=false;$('storage-warning').hidden=true;if($('modal').open)closeModal();render();toast('Collection updated from another tab.',false);}catch{showStorageWarning('Another tab changed the saved data to an unreadable format. Export your current collection before continuing.');storageBlocked=true;saveFailed=true;updateSaveStatus();}
   });
-  function forgetAccountLocal(uid){const key='tracklist.collection.v1.'+uid;forgottenOwners.add(key);try{for(const suffix of ['', '.sync', '.comparison'])localStorage.removeItem(key+suffix);const all=JSON.parse(localStorage.getItem('tracklist.recovery.v1')||'[]');if(Array.isArray(all))localStorage.setItem('tracklist.recovery.v1',JSON.stringify(all.filter(s=>s.owner!==key)));}catch{}if(STORAGE===key){state=C.normalize({version:2,rides:[]});history=[];selection.clear();render();}}
-  globalThis.TracklistApp={render,statistics,forgetAccountLocal,getState:()=>JSON.parse(JSON.stringify(state)),getView:()=>view,getStorageKey:()=>STORAGE,escape,icon,art,openModal,closeModal,modalHeader,toast,setView,rankModal,editModal,backupModal,exportData,mountTrackFields,offerRanking,addFromCatalog:record=>addModal(false,record),
+  function forgetAccountLocal(uid){const key='tracklist.collection.v1.'+uid;forgottenOwners.add(key);globalThis.TracklistStore?.access(key,null).catch(()=>{});try{for(const suffix of ['', '.sync', '.comparison'])localStorage.removeItem(key+suffix);const all=JSON.parse(localStorage.getItem('tracklist.recovery.v1')||'[]');if(Array.isArray(all))localStorage.setItem('tracklist.recovery.v1',JSON.stringify(all.filter(s=>s.owner!==key)));}catch{}if(STORAGE===key){state=C.normalize({version:2,rides:[]});history=[];selection.clear();render();}}
+  globalThis.TracklistApp={persist,render,statistics,forgetAccountLocal,getState:()=>JSON.parse(JSON.stringify(state)),getView:()=>view,getStorageKey:()=>STORAGE,escape,icon,art,openModal,closeModal,modalHeader,toast,setView,rankModal,editModal,backupModal,exportData,mountTrackFields,offerRanking,addFromCatalog:record=>addModal(false,record),
     change:(patch,message)=>commit(patch.rides||state.rides,message,state.demo,patch.wishlist||state.wishlist,patch.parkWishlist||state.parkWishlist),
     restore:(next,message)=>{const data=C.normalize(next);return commit(data.rides,message,data.demo,data.wishlist,data.parkWishlist);},
-    switchAccount:(uid)=>{
-      persist();const current=state,fromGuest=STORAGE==='tracklist.collection.v1';STORAGE=uid?`tracklist.collection.v1.${uid}`:'tracklist.collection.v1';
+    switchAccount:(uid,mirror)=>{
+      listStates.clear();rowLimit=60;syncMeta=null;const current=state,fromGuest=STORAGE==='tracklist.collection.v1';STORAGE=uid?`tracklist.collection.v1.${uid}`:'tracklist.collection.v1';
       let saved=null;try{saved=localStorage.getItem(STORAGE);}catch{}
-      recoveryRaw='';try{state=saved?C.normalize(JSON.parse(saved)):C.normalize({version:1,rides:uid&&fromGuest?current.rides.filter(r=>!r.demoRide):[],wishlist:uid&&fromGuest?current.wishlist:[],parkWishlist:uid&&fromGuest?current.parkWishlist:[]});storageBlocked=false;}catch{state=C.normalize({version:1,rides:[]});storageBlocked=true;showStorageWarning('This account’s local save is unreadable. Export a recovery file before replacing it.');recoveryRaw=saved||'';}
-      history=[];selectionMode=false;creditsType='';creditsManufacturer='';selection.clear();if($('modal').open)closeModal();view='ranked';query='';$('search').value='';persist();render();return {hasLocal:!!saved,unreadable:storageBlocked,meaningful:!!(state.rides.length||state.wishlist.length||state.parkWishlist.length)&&!state.demo};
+      recoveryRaw='';try{
+        if(mirror&&(!saved||JSON.parse(mirror)._savedAt>JSON.parse(saved)._savedAt))saved=mirror;
+        if(uid&&saved)syncMeta=JSON.parse(saved)._sync||null;
+        state=saved?C.normalize(JSON.parse(saved)):C.normalize({version:1,rides:uid&&fromGuest?current.rides.filter(r=>!r.demoRide):[],wishlist:uid&&fromGuest?current.wishlist:[],parkWishlist:uid&&fromGuest?current.parkWishlist:[]});storageBlocked=false;}catch{state=C.normalize({version:1,rides:[]});storageBlocked=true;showStorageWarning('This account’s local save is unreadable. Export a recovery file before replacing it.');recoveryRaw=saved||'';}
+      history=[];selectionMode=false;creditsType='';creditsManufacturer='';selection.clear();if($('modal').open)closeModal();view='ranked';query='';$('search').value='';if(!uid||!saved)persist();render();return {meta:syncMeta,hasLocal:!!saved,unreadable:storageBlocked,meaningful:!!(state.rides.length||state.wishlist.length||state.parkWishlist.length)&&!state.demo};
     },
-    applyRemote:next=>{checkpoint(true);state=C.normalize(next);storageBlocked=false;history=[];selection.clear();if($('modal').open)closeModal();persist();render();},
+    applyRemote:next=>{checkpoint(true);state=C.normalize(next);storageBlocked=false;history=[];selection.clear();if(!globalThis.TracklistAccount?.active())persist();render();},
   };
   render(); if(!storageBlocked)persist();else updateSaveStatus();
 })();

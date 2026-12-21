@@ -56,3 +56,24 @@ test('chunked snapshots survive Unicode boundaries and enforce the sync size lim
   const state={notes:'x'.repeat(119988)+'🎢'.repeat(100000)},parts=chunks(state);assert(parts.length>1);assert.deepEqual(JSON.parse(parts.map(p=>Buffer.from(p,'utf8').toString('utf8')).join('')),state);
   assert.throws(()=>chunks({notes:'🎢'.repeat(1600000)}),/too large/);
 });
+test('reopening after an interrupted acknowledgement recognizes the same operation without a second save',async t=>{
+  const h=harness(t);
+  h.c.attach('one');
+  h.c.changed();
+  const pending=h.c.meta();
+  await h.c.flush();
+  assert.equal(h.head.revision,pending.operation);
+  h.c.attach('one',pending);
+  await h.c.receive(h.head);
+  assert.equal(h.c.status,'synced');
+  assert.equal(h.c.dirty,false);
+  assert.equal(h.writes.length,1);
+});
+test('foreground retry reuses the pending revision and never bypasses a conflict',async t=>{
+  const h=harness(t);h.online=false;h.c.attach('one');h.c.changed();
+  const pending=h.c.meta();await h.c.flush();h.c.detach();
+  h.online=true;h.c.attach('one',pending);await h.c.receive(null);await tick();
+  assert.equal(h.head.revision,pending.operation);
+  h.c.changed();await h.c.receive({revision:'different'});await h.c.retry();
+  assert.equal(h.c.status,'conflict');assert.equal(h.writes.length,1);
+});

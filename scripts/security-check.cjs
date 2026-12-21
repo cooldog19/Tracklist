@@ -27,16 +27,20 @@ for(const name of git(['ls-files','--cached','--others','--exclude-standard','-z
 }
 if(process.argv.includes('--history')){
   const objects=git(['rev-list','--objects','--all']).toString().trim().split('\n').map(line=>{const i=line.indexOf(' ');return {id:i<0?line:line.slice(0,i),name:i<0?'':line.slice(i+1)};});
-  const buffer=git(['cat-file','--batch'],objects.map(o=>o.id).join('\n')+'\n');let offset=0;
-  for(const object of objects){
+  // Catalog history can exceed a gigabyte unpacked. Bound peak memory per batch.
+  for(let i=0;i<objects.length;i+=6){
+  const batch=objects.slice(i,i+6);
+  const buffer=git(['cat-file','--batch'],batch.map(o=>o.id).join('\n')+'\n');let offset=0;
+  for(const object of batch){
     const end=buffer.indexOf(10,offset),header=buffer.subarray(offset,end).toString().split(' '),size=Number(header[2]);offset=end+1;
     if(header[1]==='blob')scan(object.name,buffer.subarray(offset,offset+size).toString(),`history ${object.id.slice(0,8)}`);
     offset+=size+1;
   }
+  }
 }
 const dist=path.join(root,'dist');
 if(fs.existsSync(dist))for(const name of fs.readdirSync(dist)){
-  if(!/^(?:index\.html|(?:catalog|catalog-manifest)\.json|(?:styles|features|comparison|social|statistics)\.css|(?:core|app|catalog-data|catalog|migration|recovery|firebase-config|sync-model|cloud|features|comparison-model|comparison|social-model|social|statistics-model|statistics|park-map-data)\.js|favicon\.svg|(?:CATALOG_LICENSE|MAP_LICENSE)\.md|\.nojekyll)$/.test(name))findings.push(`build: ${name} (unexpected deployed file)`);
+  if(!require('./public.cjs').files.includes(name))findings.push(`build: ${name} (unexpected deployed file)`);
   else scan(name,fs.readFileSync(path.join(dist,name),'utf8'),'build');
 }
 if(findings.length){console.error(findings.join('\n'));process.exitCode=1;}
