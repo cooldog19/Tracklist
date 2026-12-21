@@ -240,6 +240,22 @@
   }
   document.addEventListener('pointercancel',end);
   document.addEventListener('pointerup',end);
+  // Put results in the visible part of the screen before the keyboard finishes
+  // opening. Do this once per focus, never on every input or scroll event.
+  const inlineSearch='main input[type="search"]';
+  document.addEventListener('focusin',e=>{
+    const input=e.target;
+    if(!compact.matches||!input.matches(inlineSearch))return;
+    requestAnimationFrame(()=>{
+      if(document.activeElement===input)input.scrollIntoView({block:'start',behavior:'instant'});
+    });
+  });
+  document.addEventListener('keydown',e=>{
+    if(compact.matches&&e.key==='Enter'&&!e.isComposing&&e.target.matches(inlineSearch)){
+      e.preventDefault();
+      e.target.blur();
+    }
+  });
   function resize(){
     const v=window.visualViewport;if(!v)return;
     document.documentElement.style.setProperty('--viewport',v.height+'px');

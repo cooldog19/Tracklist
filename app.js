@@ -150,6 +150,7 @@
     $('list-summary').textContent = `${visible.length} ${plural}${filtered ? ' found' : view === 'ranked' ? ' in your ranking' : view === 'unranked' ? ' waiting to be ranked' : ' in your collection'}${view==='all'?' · '+C.creditCount(visible)+(C.creditCount(visible)===1?' credit':' credits'):''}`;
     $('footer-summary').textContent = filtered ? `Showing ${visible.length} of ${state.rides.filter(r => view === 'all' || r.ranked === (view === 'ranked')).length} rides` : `${credits} credit${credits===1?'':'s'} · ${state.rides.length} ride${state.rides.length===1?'':'s'} · ${ranked.length} ranked`;
     const rankMap = new Map(ranked.map((r,i) => [r.id,i+1]));
+    $('ride-list').classList.toggle('long-ranks',ranked.length>=1000);
     const shown=visible.slice(0,rowLimit);
     const rowMarkup = shown.map(r => {
       const rank = rankMap.get(r.id), selected = selection.has(r.id);
@@ -196,7 +197,7 @@
     return `<div class="empty-state"><div class="empty-symbol">${icon(isUnranked ? 'inbox' : 'ticket')}</div><h2>${isUnranked ? 'No unranked rides.' : 'No rides in this view.'}</h2><p>${isUnranked ? 'New credits can wait here until you’re ready to give them a place in your ranking.' : 'Add a coaster you’ve ridden, or bring in your collection from a JSON or CSV file.'}</p>${view==='all'?`<button class="button primary" data-action="add">${icon('plus')}Add a ride</button>`:'<button class="button primary" data-action="credits">Go to Credits</button>'}${isUnranked ? '' : '<button class="button" data-action="backup">Import a collection</button>'}</div>`;
   }
   function renderSelection() {
-    $('select-multiple').textContent=selectionMode?'Done selecting':'Select multiple';$('select-multiple').setAttribute('aria-pressed',String(selectionMode));
+    $('select-multiple').innerHTML=selectionMode?'Done<span> selecting</span>':'Select<span> multiple</span>';$('select-multiple').setAttribute('aria-pressed',String(selectionMode));
     $('select-all').hidden=!selectionMode;
     $('bulk-toolbar').hidden = selection.size === 0; $('selection-count').textContent = `${selection.size} selected`;
     $('bulk-unrank').hidden = !state.rides.some(r => r.ranked && selection.has(r.id));

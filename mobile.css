@@ -36,6 +36,23 @@ body .sidebar{background:#182c2b}
 body .nav-item.active{color:#182c2b}
 body .table-header{font-size:10px}
 body .catalog-caption strong{font-size:16px}
+.catalog-note{margin:14px 22px;font-size:13px;line-height:1.45;color:var(--muted)}
+.catalog-ride-main>div:last-child,.catalog-tags span,.catalog-caption h2{min-width:0;overflow-wrap:anywhere}
+body .catalog-tags span{white-space:normal;line-height:1.35}
+.park-save .icon{display:none}
+body .ride-row .rank-button{min-height:44px;padding:0;font-family:var(--round)}
+body .ride-row .ride-edit,body .social-ride-links a{color:var(--green)}
+body .ride-track-summary,body .ride-track-details,body .credits-park-heading small,body .credits-park-heading>span{font-size:12px;line-height:1.45;color:var(--muted)}
+body .credits-park-heading h2{font:650 16px/1.35 var(--round)}
+body :is(.review-summary,.rank-preview,.selected-catalog-ride,.comparison-mode,.bulk-toolbar,.help-copy kbd,.empty-symbol){background:var(--soft);border-color:var(--line);color:var(--ink)}
+body :is(.rank-preview small,.privacy-note,.comparison-mode span,.comparison-mode p,.selected-catalog-ride span){color:var(--muted);font-size:13px;line-height:1.5}
+body .comparison-card :is(h3,p,small){height:auto;display:block;white-space:normal;overflow-wrap:anywhere}
+body .comparison-target .comparison-card{background:var(--soft);border-color:var(--green)}
+body :is(.comparison-card summary,.comparison-target h3,.comparison-target .comparison-label,.comparison-links a){color:var(--green)}
+body .bulk-toolbar input{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}
+body .form-error:not(:empty){border-radius:10px;padding:10px 12px}
+body .search:focus-within{outline:2px solid var(--green);outline-offset:2px}
+
 body .catalog-ride-actions{max-width:52%}
 body a .icon{vertical-align:middle}
 body .catalog-links a .icon{width:13px;height:13px;margin-inline-start:4px}
@@ -105,7 +122,24 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
   .tabbar button[aria-current]{color:var(--green);font-weight:750}
   .tabbar button[aria-current] svg{stroke-width:2.2}
   .tabbar button[aria-current]::before{position:absolute;content:'';background:var(--soft);z-index:-1;width:17%;height:50px;border-radius:16px}
-  .keyboard .tabbar{display:none}
+  /* iOS standalone can shrink both viewports together. Hide the fixed bar
+     on text focus even when the visual viewport reports no keyboard inset. */
+  .keyboard .tabbar,body:has(main :is(input:not([type=checkbox],[type=radio]),textarea):focus) .tabbar{display:none}
+  /* Keep a short result list stationary between pointerdown, blur and click. */
+  #wish-results,#catalog-results,#ranking-panel:has(#search:not(:placeholder-shown)){min-height:calc(100svh - 130px - env(safe-area-inset-top))}
+  :root{scroll-padding-top:calc(env(safe-area-inset-top) + 12px)}
+  body .topbar{gap:6px}
+  .topbar-actions{min-width:0}
+  #mobile-settings,#mobile-account{flex-shrink:0}
+  #cloud-top{min-width:0;overflow-wrap:anywhere;line-height:1.3}
+  #social-panel .social-friend>.button{padding-inline:10px;color:var(--green);font-size:13px}
+  .catalog-note{margin:16px 2px}
+  .catalog-panel .catalog-footer{gap:14px}
+  .catalog-panel .catalog-footer>div{flex-wrap:wrap;gap:10px}
+  .catalog-panel .catalog-footer>span{line-height:1.55;overflow-wrap:anywhere}
+  body .catalog-caption .text-button{min-height:44px}
+  body .catalog-caption h2{font-family:var(--round);margin:4px 0 12px}
+  body .catalog-toolbar .field input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
   body main{padding:10px max(16px,env(safe-area-inset-right)) calc(98px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));touch-action:pan-y pinch-zoom}
   body .page-heading{margin:0 0 16px;gap:10px}
   #page-title{font-size:34px;font-weight:770;line-height:1.15;letter-spacing:-1px}
@@ -117,11 +151,11 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
   body[data-view=ranked] .rank-tabs,body[data-view=unranked] .rank-tabs,body .catalog-toolbar .modal-tabs{display:flex;border-radius:12px;background:var(--soft);width:100%;gap:0;padding:4px;flex-wrap:nowrap}
   .rank-tabs button,body .catalog-toolbar .modal-tabs button{flex:1;border-radius:9px;min-height:38px;font-size:14px;font-weight:600;border:0;line-height:1.25;padding:6px;color:var(--muted)}
   .rank-tabs button[aria-pressed=true],body .catalog-toolbar .modal-tabs .active{background:var(--surface);color:var(--green);box-shadow:0 1px 3px #0d302318}
-  body .stats{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:12px 0 10px;background:none;border:0;margin:0}
-  body .stats>div{border:0;padding:0;gap:4px}
-  body .stats>div>div{flex-direction:row;align-items:baseline;gap:4px}
+  body .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 0;background:none;border:0;margin:0}
+  body .stats>div{border:0;padding:0;justify-content:center;min-width:0;text-align:center}
+  body .stats>div>div{flex-direction:column;align-items:center;gap:3px}
   body .stats .stat-icon{display:none}
-  body .stats strong{font-size:16px;color:var(--green)}
+  body .stats strong{font-size:20px;color:var(--green);font-variant-numeric:tabular-nums}
   body .stats div span:not(.stat-icon){font-size:12px}
   body .stats .favorite-stat{display:none}
   body .demo-banner{padding:0 12px;flex-wrap:nowrap;justify-content:space-between;gap:5px;margin:2px 0 12px;line-height:1.3;border:0;border-radius:12px}
@@ -132,17 +166,45 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
   body .list-toolbar,body .catalog-toolbar{padding:0;display:flex;align-items:center;gap:10px;border:0;flex-direction:row;flex-wrap:wrap}
   body .list-tools{flex:1;min-width:0;flex-direction:column;align-items:stretch}
   body .list-tools .search{min-width:0;height:44px;padding:8px 12px;gap:6px;background:var(--surface)}
-  #select-multiple{order:2;background:transparent;padding:0;border:none;color:var(--green);min-height:44px;font-size:13px}
-  body .comparison-toolbar{padding:10px 0}
+  #select-multiple{order:2;background:var(--soft);padding:0 14px;border:none;color:var(--green);min-height:44px;font-size:14px;gap:0}
+  #select-multiple span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #select-multiple[aria-pressed=true]{background:var(--green);color:var(--surface)}
+  body .comparison-toolbar{padding:10px 0 4px}
   .comparison-toolbar #compare-button{width:100%;min-height:44px;background:var(--green);color:var(--surface);font-size:15px;border:0}
-  body .list-meta{padding:6px 2px 10px}
+  body .list-meta{padding:10px 2px;line-height:1.4}
   #ride-list,.list-footer,.table-header:has(input:not([hidden])){background:var(--surface)}
   #ride-list{border-radius:16px 16px 0 0;overflow:hidden}
   .list-footer{border-radius:0 0 16px 16px;flex-wrap:wrap;gap:4px}
   body .table-header:has(input:not([hidden])){display:flex!important;gap:12px;min-height:44px}
   body .table-header>span{display:none}
   .check-wrap:has(input:not([hidden]))::after{content:'Select all results';font-size:13px}
-  body .ride-row{grid-template-columns:36px minmax(0,1fr) 44px 38px;padding:10px 6px;min-height:72px}
+  body .ride-row{--rank-width:44px;grid-template-columns:var(--rank-width) minmax(0,1fr) 44px 44px;column-gap:4px;padding:12px 8px;min-height:72px}
+  #ride-list.long-ranks .ride-row{--rank-width:52px}
+  body .ride-row .rank-button{width:100%;min-width:0;font-size:17px}
+  body .ride-row .row-actions .ride-edit{width:44px;padding:0}
+  .ride-row .ride-copy{padding-block:1px;line-height:1.3}
+  body .ride-row .ride-location{margin-top:4px;line-height:1.35}
+  body .ride-row .ride-title{display:block}
+  body .ride-row .ride-track-summary{display:block;margin-top:4px;overflow-wrap:anywhere}
+  body .credits-park-heading{flex-wrap:wrap;gap:6px 12px;padding:14px}
+  body .credits-park-heading h2{flex:1 1 130px}
+  body .credits-park-heading>span{white-space:normal}
+  .row-controls .drag-handle{padding:0}
+  body .table-header:has(input:not([hidden])) .check-wrap{display:flex;align-items:center;gap:8px;width:auto;color:var(--muted)}
+  body .list-footer{padding:10px 14px;line-height:1.5}
+  body #bulk-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px;border-radius:14px;margin:4px 0 10px;font-size:14px}
+  #selection-count{grid-column:1;grid-row:1}
+  #bulk-toolbar #clear-selection{grid-column:2;grid-row:1;width:44px}
+  #bulk-toolbar label{grid-column:1/-1;justify-content:space-between;margin:0}
+  #bulk-toolbar input{width:50%;min-height:44px;padding-inline:12px}
+  #bulk-toolbar .button{min-width:0;font-size:14px}
+  body .comparison-card h3{font-size:15px}
+  body .comparison-progress{flex-wrap:wrap;gap:6px}
+  body .comparison-progress span{white-space:normal;flex:1 1 130px}
+  body .comparison-mode{padding:14px}
+  body .modal-header h2{overflow-wrap:anywhere}
+  body .rank-preview>div{min-width:0;overflow-wrap:anywhere}
+  body .list-footer button{min-height:44px}
   .ride-row .ride-identity{gap:10px;padding:0}
   .ride-row .ride-art{height:44px;width:44px}
   .ride-row .row-controls{order:4;margin:0;justify-content:center}
@@ -151,7 +213,7 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
   .row-controls .drag-handle,.row-actions .ride-edit{width:100%;min-height:44px}
   .row-controls .drag-handle svg{width:20px;color:var(--muted)}
   .row-actions{justify-content:center}
-  body:not([data-view=ranked]) .ride-row:not(:has(input:not([hidden]))){grid-template-columns:36px minmax(0,1fr) 44px}
+  body:not([data-view=ranked]) .ride-row:not(:has(input:not([hidden]))){grid-template-columns:var(--rank-width) minmax(0,1fr) 44px}
   body:not([data-view=ranked]) .row-controls:has(input[hidden]){display:none}
   body .credits-filters{padding:10px 0;gap:8px}
   body .credits-filters .field{flex:1;min-width:0}
@@ -169,14 +231,22 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
   body .park-open{min-height:54px;gap:2px;min-width:0;overflow-wrap:anywhere}
   .park-open .park-card-symbol{display:none}
   body .park-open small{margin:2px 0;line-height:1.4}
-  body .park-save{font-size:12px;white-space:normal;padding:6px;max-width:82px}
+  body .park-save{font-size:13px;white-space:normal;padding:6px;max-width:82px}
+  #explore-panel .park-save{width:44px;height:44px;flex:none;border:0;border-radius:50%;color:var(--green);background:var(--soft)}
+  #explore-panel .park-save .icon{display:block;width:21px;height:21px}
+  #explore-panel .park-save:disabled{opacity:1}
+  #explore-panel .park-save:disabled .icon{fill:currentColor}
+  #explore-panel .park-save span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  body .park-open strong{line-height:1.3}
+  body .park-open small{display:block;line-height:1.4;margin-top:3px}
+  body .park-card{gap:12px;padding-inline:14px}
   body .catalog-ride{padding:16px 14px;gap:10px;align-items:stretch;flex-direction:column}
   body .catalog-ride-actions{max-width:none;align-items:stretch;flex-direction:column}
   body .catalog-ride-main{gap:10px}
   body .catalog-ride h3{margin:0 0 4px}
   body .catalog-links{justify-content:space-between;gap:8px}
   body .catalog-links a{display:flex;align-items:center;min-height:34px}
-  body .catalog-buttons .button{min-height:44px;font-size:14px;padding:8px;flex:1}
+  body .catalog-buttons .button{min-height:44px;font-size:14px;padding:8px;flex:1 1 105px}
   body .catalog-footer{padding:16px 0;flex-wrap:wrap}
   body .toast{bottom:calc(76px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
   body dialog{width:100%;max-width:100%;margin:auto auto 0;border-radius:24px 24px 0 0;border:0;padding-bottom:env(safe-area-inset-bottom);box-shadow:none;max-height:calc(var(--viewport,100dvh) - 22px - env(safe-area-inset-top))}
@@ -194,14 +264,23 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(prefers-color-scheme:dark){
   :root{--canvas:#121f1f;--surface:#203231;--ink:#f4f7f0;--muted:#bfcdc6;--green:#c2e397;--soft:#2c4340;--line:#39504d;--white:var(--surface)}
-  body :is(.topbar,.modal-actions,.table-header,.list-footer,.backup-card,.modal-body,.social-section,.social-friends,.social-profile,.stats-totals>div,.preference-summary>div,.stats-method,.stats-controls,.comparison-card,.credits-park-heading,.track-editor,.catalog-footer,.button,.catalog-ride,.catalog-panel,.ranking-panel,.stats-card,.wish-picker-row){background:var(--surface);color:var(--ink);border-color:var(--line)}
+  body :is(.modal-actions,.table-header,.list-footer,.backup-card,.modal-body,.stats-totals>div,.preference-summary>div,.stats-method,.stats-controls,.comparison-card,.credits-park-heading,.track-editor,.catalog-footer,.button,.catalog-ride,.stats-card,.wish-picker-row){background:var(--surface);color:var(--ink);border-color:var(--line)}
   body :is(.field input,.field select,.field textarea,select,textarea,.button.quiet,.modal-tabs button,.track-fields,.catalog-tags span,.stat-icon,.type-badge,.search,.autofill-result,.track-card,.catalog-status,.comparison-option,.stats-bar-track){background:var(--soft);color:var(--ink);border-color:var(--line)}
   body :is(.modal-tabs button.active,.button.primary){background:var(--green);color:#122320}
   body .button.primary svg{color:#122320}
   body :is(.stats-card span,.stats-card p,.stats-card small,.help-copy,.stats-totals span,.empty-state p,.ride-track-summary,.stats-method p,.field small,.nav-item:hover,.page-footer button,.sync-status,.list-footer button,.catalog-tags span){color:var(--muted)}
   body .warning,body .form-error,body .sync-status:is([data-status=error],[data-status=conflict]){background:#51342a;color:#ffd3b3}
   body .danger{color:#ffb09c}
-  body button:hover{color:var(--green)}
+  body .button:hover:not(.primary):not(:disabled),body .comparison-mode:hover{background:var(--soft);color:var(--ink)}
+  body .button.primary:hover{background:var(--green);color:var(--canvas)}
+  body .comparison-notice,body .comparison-result>strong,body .comparison-placements strong{color:var(--green)}
+  body .icon-button:hover,body .ride-row .drag-handle:hover{background:var(--soft);color:var(--green)}
+  body .icon-button,body .ride-track-details summary,body .social-rank{color:var(--green)}
+  body .social-own .button:not(.quiet),body .social-friend>.button{background:var(--soft);border-color:var(--line)}
+  body .social-profile,body .social-friend-grid,body .social-friend{color:var(--ink)}
+  body .catalog-panel .button:disabled{color:var(--muted);opacity:1}
+  body .button.primary:disabled{background:var(--soft);color:var(--muted)}
+  body .search input{color:var(--ink)}
   body .stats-bar-track i{background:var(--green)}
   body .demo-banner{border-color:var(--line)}
   body .ride-title,body .park-open strong{color:var(--ink)}
@@ -238,6 +317,10 @@ body .heading-actions{flex-shrink:0}
 @media(max-width:365px){
   body .stats div span:not(.stat-icon){font-size:11px}
   body .ride-row .ride-art{width:34px;height:38px}
+  body .ride-row:has(.row-controls :is(.drag-handle,input:not([hidden]))) .ride-art{display:none}
+  body .ride-row{column-gap:2px;padding-inline:6px}
+  .social-friend-open{column-gap:8px;grid-template-columns:32px minmax(0,1fr)}
+  .social-avatar{width:32px;height:32px}
   body .ride-row .ride-art svg{width:30px}
   body .ride-row .ride-title{font-size:15px}
   body .page-heading .button{padding-inline:9px}
@@ -265,6 +348,15 @@ body .catalog-footer .button:enabled{color:var(--green)}
   body[data-view=all] #add-button{width:44px;height:44px;font-size:0;gap:0;padding:0}
   body[data-view=all] #add-button svg{width:22px;height:22px}
   body .stats>div{min-width:0}
-  body .stats>div>div{flex-wrap:wrap}
   body .list-footer>*{min-width:0}
+}
+
+body .field .optional{font-size:12px;color:var(--muted)}
+body .comparison-notice{height:auto;min-height:20px;white-space:normal}
+@media(max-width:540px){
+  body .form-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  body .form-grid .field{min-width:0}
+  body .field input:not([type=checkbox]),body .field textarea{font-weight:400}
+  body dialog:has(.comparison-body){max-width:100%}
+  body .modal-actions .button{min-height:44px}
 }

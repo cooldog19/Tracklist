@@ -49,13 +49,13 @@ async function run(){
     await page.goBack();await page.waitForSelector('[data-park-id]');
     assert.equal(await page.inputValue('#catalog-search'),'Cedar Point');
     await page.goForward();await page.waitForSelector('#catalog-back');
-    await view('all');await page.fill('#search','mave');await view('explore');
+    await view('all');await page.fill('#search','mave');await page.press('#search','Enter');await view('explore');
     assert(await page.isVisible('#catalog-back'));await click('#catalog-back');
     assert.equal(await page.inputValue('#catalog-search'),'Cedar Point');
     await view('all');assert.equal(await page.inputValue('#search'),'mave');
     await click('#filters');await page.selectOption('#filter-credits-view','park');await click('#apply-options');
     assert.equal(await page.inputValue('#credits-view'),'park');
-    await page.fill('#search','');
+    await page.fill('#search','');await page.press('#search','Enter');
     await view('ranked');
     await page.screenshot({path:out+'/welcome.png'});
     await click('[data-action=sample]');
@@ -133,6 +133,45 @@ async function run(){
     await next.click('#backup-settings');
     await next.waitForSelector('.backup-card');
     await checkAccessibility(390,'dark backups');
+    await next.click('#modal [data-close]');
+    await next.evaluate(()=>TracklistApp.setView('explore'));
+    await next.fill('#catalog-search','Universal');
+    await next.setViewportSize({width:390,height:410});
+    assert(!await next.isVisible('.tabbar'));
+    await next.waitForFunction(()=>document.querySelectorAll('.park-open')[1]?.getBoundingClientRect().bottom<=innerHeight);
+    await next.screenshot({path:out+'/keyboard.png'});
+    await next.press('#catalog-search','Enter');
+    await next.waitForSelector('.tabbar');
+    await next.setViewportSize({width:390,height:844});
+    await next.evaluate(()=>{
+      const rides=TRACKLIST_CATALOG.rides.slice(0,180).map((r,i)=>({
+        id:'ride'+i,name:r.name,park:r.park||'Park',type:'Steel',ranked:true
+      }));
+      TracklistApp.change({rides},'Test collection');
+      TracklistApp.setView('all');
+    });
+    const ranks=next.locator('.ride-row[data-position] .rank-button');
+    assert(await ranks.evaluateAll(buttons=>buttons.some(b=>b.textContent.length===3)&&buttons.every(b=>
+      b.scrollWidth<=b.clientWidth&&b.getBoundingClientRect().right<b.nextElementSibling.getBoundingClientRect().left)));
+    await next.click('#select-multiple');
+    await next.locator('.ride-select').first().check();
+    await checkAccessibility(390,'dark selection');
+    // Exercise signed-in surfaces without sending account traffic.
+    await next.evaluate(()=>{
+      TracklistCloud.social.watch=async ok=>{
+        ok({username:'parkvisitor',visible:false,friendIds:['friend']});
+        return ()=>{};
+      };
+      TracklistCloud.social.header=async uid=>({uid,username:'a_very_long_username_123',visible:true,credits:182,ranked:87});
+      TracklistApp.setView('social');
+      document.dispatchEvent(new CustomEvent('tracklist:account',{detail:{uid:'fixture'}}));
+    });
+    await next.waitForSelector('.social-friend');
+    for(const width of [390,320]){
+      await next.setViewportSize({width,height:844});
+      assert(await next.locator('.social-friend').evaluate(el=>el.scrollWidth<=el.clientWidth));
+      await checkAccessibility(width,'dark friends');
+    }
     assert.deepEqual(errors,[]);
     if(failures.length){console.error(JSON.stringify(failures,null,2));throw Error('Layout or accessibility regressions');}
     console.log('Passed responsive and accessibility checks');
