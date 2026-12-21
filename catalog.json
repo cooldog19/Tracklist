@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-20T21:48:07.823Z",
+  "updatedAt": "2026-12-21T15:51:17.977Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -263601,6 +263601,37 @@
         "Warner Bros. Movie World Germany",
         "Movie Park Germany"
       ]
+    },
+    {
+      "sourceId": 98214,
+      "name": "Kaydeross Park",
+      "sourceRevision": 570147,
+      "sourceUpdatedAt": "2026-12-21T09:05:08.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kaydeross%20Park&oldid=570147",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98214",
+      "country": "United States",
+      "countryCode": "US",
+      "place": "Saratoga Springs",
+      "state": "New York",
+      "coordinates": {
+        "lat": 43.0473,
+        "lon": -73.73151
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "1900",
+          "earliest": "1900-01-01",
+          "latest": "1900-12-31"
+        },
+        "closed": {
+          "edtf": "1987-09-20",
+          "earliest": "1987-09-20",
+          "latest": "1987-09-20"
+        }
+      },
+      "aliases": []
     },
     {
       "sourceId": 9823,
