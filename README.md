@@ -2,11 +2,17 @@
 
 A personal coaster ranking and credit tracker for desktop and mobile. The static frontend runs on GitHub Pages; optional Firebase email/password accounts sync collections across devices. Local saving and downloaded backups work without an account.
 
+## Install Tracklist
+
+Open the Pages project in Safari on iPhone or iPad. Choose Share → Add to Home Screen and turn on Open as Web App if offered. On Android use the browser install action. Installation is optional. Open **Settings → Add to Home Screen** to see the guide again. Load Explore online before a park visit. Sync or export guest collections before switching browser contexts.
+
+The phone tabs are Ranking, Credits, Explore, Wish List and You. Use the top-right menu for settings and backup. On larger displays the sidebar keeps every section available. Read the [native parity inventory, measured results, costs, release steps and iPhone checklist](docs/PWA.md).
+
 ## Run and deploy
 
-Use Node.js 18 or newer. Run `npm start` and open http://127.0.0.1:4173. No installation is needed to run or build. For tests, run `npm ci` then `npm test`. `npm run build` creates `dist/` with all static assets; development packages are never shipped.
+Use Node.js 22 or newer. Run `npm ci`, then `npm start` and open http://127.0.0.1:4173/Tracklist/. The server serves the production build. Rebuild after edits and close old tabs to activate a waiting worker. See [AGENTS.md](AGENTS.md) for test and benchmark commands.
 
-Push `main`, select **Settings → Pages → GitHub Actions**, and use the included deployment workflow. Relative asset paths support project subdirectories. See [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+After reviewing and merging the PR into `main`, select **Settings → Pages → GitHub Actions**, and use the included deployment workflow. Relative asset paths support project subdirectories. See [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 Public Web App configuration is in `firebase-config.js`. Follow [FIREBASE_SETUP.md](FIREBASE_SETUP.md) to enable Email/Password, create the default Firestore database, publish [firestore.rules](firestore.rules), and authorize the website domain. GitHub Pages can remain the host. The shared iOS/web services use Cloudflare Workers Free for trusted profile publication, moderation and account deletion, while Firebase stays on Spark. See [NATIVE_SERVICES.md](NATIVE_SERVICES.md) for the coordinated migration; guest tracking remains local.
 
@@ -24,9 +30,9 @@ Public Web App configuration is in `firebase-config.js`. Follow [FIREBASE_SETUP.
 - **Explore parks** searches the bundled catalog by park, ride, manufacturer, and country. Select a park to see its catalog rides. Filter current/status-unknown entries or include historic/planned rides.
 - **Wish list** has separate **Parks wish list** and **Rides wish list** buttons, with search and pagination. **Wish List a Park/Ride** opens a searchable catalog picker that saves wishes without logging credits. Saving a ride does not save its park; removing a park keeps its individual ride wishes, and removing a ride keeps its saved park. Open saved parks to see all catalog rides and your logged credits. **Log credit** adds a ridden ride, fills metadata and available links, and removes that individual ride wish. Saved parks remain until you remove them. Matching RCDB IDs or names/parks prevent duplicate logging.
 - **Credits → Add a ride** starts with catalog search. Selecting a match fills its details; **Add manually** expands the fields for missing rides, and **Edit ride details** lets you adjust a catalog match. Multi-track rides show track choices before saving. You can also paste multiple lines as `Ride | Park` with **Add several manually**. After saving from Credits or logging through the catalog, **Rank now** starts a comparison quiz; **Do later** or dismissing the offer keeps the new credit safely in Credits and Unranked. New rides never append directly to the ranking. Ranking and Unranked link to Credits for adding rides.
-- The initial sample is clearly marked. **Start my own list** removes demonstration rides while retaining personal additions. New accounts copy personal additions and planned rides, excluding samples.
+- New guests start empty. Choose **Preview a sample collection** for an optional demonstration. **Start my own list** removes demonstration rides while retaining personal additions. New accounts copy personal additions and planned rides, excluding samples.
 
-The catalog currently contains **4,390 rides and 2,194 source park records**, with additional park groups derived from ride metadata from public Coasterpedia articles and supplemental Wikidata entries. It is a dated community snapshot, with incomplete coverage and non-live statuses. Historic names help match imported credits. Source links, RCDB ride pages, and available direct YouTube POVs are included; search links are offered when a direct link is missing. No video or article media is copied. Attribution and reuse terms are in [CATALOG_LICENSE.md](CATALOG_LICENSE.md).
+[The catalog manifest](catalog-manifest.json) records the current ride and park counts, with additional park groups derived from ride metadata from public Coasterpedia articles and supplemental Wikidata entries. It is a dated community snapshot, with incomplete coverage and non-live statuses. Historic names help match imported credits. Source links, RCDB ride pages, and available direct YouTube POVs are included; search links are offered when a direct link is missing. No video or article media is copied. Attribution and reuse terms are in [CATALOG_LICENSE.md](CATALOG_LICENSE.md).
 
 ## Separate tracks, one ranking
 
@@ -92,11 +98,11 @@ Only name is required. Name/Ride/Coaster/Coaster Name/Roller Coaster; Park/Park 
 
 ## Maintenance and verification
 
-Visitors search bundled data without provider requests. The official Coasterpedia API pipeline, staged validation, opt-in six-hour GitHub Actions workflow and shared JSON/manifest are ready to configure. Start with [CATALOG_SETUP.md](CATALOG_SETUP.md): add the provider key as an Actions secret, preview/review a bootstrap, publish it, then enable the schedule. Until that setup succeeds, the app retains its dated snapshot. The legacy bulk wiki and Wikidata updater commands are retired; the existing CC0 supplement remains in the catalog.
+The initialized [Coasterpedia pipeline](CATALOG_SETUP.md) publishes validated static data and retains the Wikidata supplement. Search runs locally using the verified IndexedDB copy. Settings includes a manual version check.
 
-The app uses plain HTML/CSS/JS and modern browser APIs (dialog, Pointer Events, localStorage, Blob). Firebase SDK 12.19.0 loads from Google's CDN for auth/sync; no analytics are initialized. Google Fonts has system-font fallbacks. Collection data goes only to the configured Firebase project when signed in. External video, RCDB, and source links open separately.
+The static app uses system fonts, browser dialogs and pointer events. The build packages the Firebase SDK for offline launches. No analytics are initialized. Account data uses Firebase and the existing trusted account service. External source and video links open separately.
 
-Automated tests cover ranking, pointer/keyboard interactions, imports, catalog logging, wish lists, account isolation, recovery, offline queues, concurrent revisions, unsafe HTML/links, formula-safe CSV, and deployment artifact boundaries. DOM tests use jsdom; actual browser layout and CDN/CSP behavior need checking on the deployed site. Emulator tests exercise the real Firestore rule engine; they require the setup in [SECURITY.md](SECURITY.md). The live rules and provider console settings must also be verified before public release.
+Run the tests in [AGENTS.md](AGENTS.md). The Playwright tests use a local server and the Firestore tests use a demo project. Confirm live project settings separately using [SECURITY.md](SECURITY.md).
 
 Run `npm run security:check -- --history` to scan tracked/current files, repository history and the build for credential and machine-path patterns. See [SECURITY.md](SECURITY.md) for the security boundary and release checks.
 

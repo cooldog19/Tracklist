@@ -100,7 +100,11 @@ async function run(){
         await next.evaluate(v=>TracklistApp.setView(v),name);
         await next.waitForFunction(v=>document.body.dataset.view===v,name);
         const overflow=await next.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
-        if(overflow>1)failures.push({width,name,overflow});
+        if(overflow>1){
+          const elements=await next.evaluate(()=>Array.from(document.querySelectorAll('body *'))
+            .filter(el=>el.getBoundingClientRect().right>innerWidth+1).map(el=>el.id||el.className||el.tagName).slice(0,12));
+          failures.push({width,name,overflow,elements});
+        }
         if(['ranked','explore','all'].includes(name))await next.screenshot({path:out+'/'+width+'-'+name+'.png'});
         if(width===390||width===1366){
           const issues=await next.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations

@@ -2,11 +2,11 @@
 
 Tracklist can keep GitHub Pages and Firebase. GitHub Actions fetches the public ride catalog using a secret provider key; visitors search the resulting static files. No paid server, Firebase admin key, database migration or iOS development is required.
 
-**Current state:** the checked-in catalog still contains the existing 4,232-ride snapshot. It has been converted to the new file format, not freshly downloaded. `catalog-manifest.json` correctly says `initialized: false` and `lastCheckedAt: null`. Automatic updates remain off until you complete the steps below. The authenticated API importer has automated fixture coverage; its first real import needs your provider key and inventory review.
+The checked-in manifest is initialized. Keep the existing cursor and provider key. Use the manual refresh preview for routine verification. The bootstrap procedure below applies to a fresh installation or a reviewed rebuild.
 
 ## 1. Merge this update
 
-Review and merge `feature/automatic-catalog-updates` into `main`, then push `main` to GitHub. These instructions assume the existing repository and a public GitHub Pages site.
+Publish the workflow through a reviewed merge to main. The instructions assume this public repository and its existing Pages origin.
 
 In **Settings → Pages**, keep **Source: GitHub Actions**. Confirm the existing **Deploy Tracklist to GitHub Pages** workflow is enabled and passes. The new catalog workflow intentionally runs only on `main`.
 
@@ -57,7 +57,7 @@ Run the same workflow again with **operation: bootstrap** and **publish checked*
 
 A successful publication:
 
-1. Applies the coherent candidate to a temporary checkout, runs all app tests, builds and scans the deployable files.
+1. Applies the coherent candidate to a temporary checkout and runs catalog and identity tests. The Pages workflow tests, builds and scans the full release before deployment.
 2. Commits only `catalog.json`, `catalog-manifest.json`, `catalog-data.js` and `catalog-sync/state.json` to `main` using the GitHub Actions bot.
 3. Explicitly requests the existing Pages deployment workflow. A bot push alone does not start another push workflow; this extra dispatch handles that [GitHub Actions behavior](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow).
 
@@ -71,7 +71,7 @@ In **Settings → Secrets and variables → Actions → Variables → New reposi
 | --- | --- |
 | `TRACKLIST_CATALOG_AUTO_UPDATE` | `true` |
 
-This is a non-secret on/off switch. The workflow polls at **00:23, 06:23, 12:23 and 18:23 UTC**, then publishes changes that pass validation and the review thresholds. It also publishes successful freshness checks even if ride data did not change. To pause, delete the variable or set it to `false`.
+The public schedule polls at 00:23, 06:23, 12:23 and 18:23 UTC when enabled. Every check records its timestamp in the run report. Unchanged public data skips Git commits and Pages deployment. The public manifest and cursor describe the last published generation. Check Actions for recent successful polls if the displayed snapshot date is old. If the retained cursor expires, the importer falls back to a complete validated bootstrap.
 
 GitHub schedules can be delayed and can be disabled after prolonged repository inactivity; they are not a precise timer. Enable failure notifications under your GitHub account's notification settings, monitor the Actions runs and periodically check the **deployed** manifest. An Explore footer says **updates delayed** after 24 hours without a successful deployed check. Reload an already-open app tab to load a newer bundle. See [GitHub scheduled-workflow rules](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
 
@@ -93,14 +93,14 @@ The importer uses `view=latest`, validates records and follows deletes/merges. A
 | --- | --- | --- |
 | `catalog.json` | Public, app-specific normalized rides and parks; `schemaVersion: 1` | Yes |
 | `catalog-manifest.json` | Schema, version/hash, counts, source attribution, check/change times | Yes |
-| `catalog-data.js` | Generated synchronous browser wrapper of the same data | Yes |
+| `catalog-data.js` | Compatibility wrapper for older browser tabs and tests | Yes |
 | `catalog-sync/state.json` | Maintenance cursor and source redirects; no key | No |
 | `scripts/catalog/*` | Provider client, normalization and refresh pipeline | No |
 | `test-results/catalog-candidate/` | Ignored staging output and review report | No |
 
 Ride IDs are `cp-<wiki page ID>`. New source-backed park IDs are `cp-park-<wiki page ID>`. `legacyIds` and park aliases retain matching across merges/renames. Existing supplemental IDs stay compatible. Public catalog schema versioning is independent of personal backup schema versioning.
 
-A future iOS client can read the manifest and JSON from the existing Pages base URL, cache a last-good copy, verify the SHA-256 and reject unsupported schemas. Use the manifest's version/hash to revalidate a cached catalog and retry a mismatched CDN response; do not discard a last-good offline copy on a network error. This update adds no iOS application or device sync changes.
+The PWA verifies the shared manifest and canonical JSON. Its gzip representation is generated by the production build. See [docs/PWA.md](docs/PWA.md) for cache, recovery and rollback details.
 
 ## Local maintenance and verification
 

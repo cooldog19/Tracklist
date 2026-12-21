@@ -253,3 +253,11 @@ body .catalog-footer .button:enabled{color:var(--green)}
 .welcome-actions .button{grid-column:span 2}
 .welcome-actions button{color:var(--green);min-height:46px;font-size:15px;font-weight:600}
 @media(max-width:400px){.welcome-actions{padding:14px}.welcome-actions button:not(.button){font-size:13px}}
+/* Retain the full accessible name while leaving room for the large title. */
+@media(max-width:365px){
+  body[data-view=all] #add-button{width:44px;height:44px;font-size:0;gap:0;padding:0}
+  body[data-view=all] #add-button svg{width:22px;height:22px}
+  body .stats>div{min-width:0}
+  body .stats>div>div{flex-wrap:wrap}
+  body .list-footer>*{min-width:0}
+}

@@ -1,6 +1,6 @@
 # Public deployment security
 
-The site ships only the explicit static asset list in `scripts/build.cjs`. Each build clears the previous artifact, rejects a symlinked output directory, and excludes development files, database rules, credentials, dependencies and tests. The deployment workflow runs the application tests and credential/path scan before uploading `dist/`.
+The site ships only the explicit static asset list in `scripts/public.cjs`. Each build clears the previous artifact, rejects a symlinked output directory, and excludes development files, database rules, credentials, dependencies and tests. The deployment workflow runs the application tests and credential/path scan before uploading `dist/`.
 
 ## Public configuration and private credentials
 
@@ -32,6 +32,14 @@ User text and recovery metadata are escaped before rendering. Imported HTML is p
 
 Account sessions persist until logout. Logging out returns to the guest collection but **retains the account's separate local collection and checkpoints** for offline recovery. Local copies and downloaded backups are not encrypted by this app. On shared computers, export anything needed, log out and clear site data. GitHub Pages repositories under one `github.io` hostname share a browser origin; a custom domain dedicated to this app gives stronger isolation from other sites on that hostname.
 
+## PWA review
+
+The browser loads Firebase from the same origin. The service worker caches only integrity-checked shell assets. Catalog URLs are fixed, hashes are validated against the same-origin manifest and records are checked before display. A hash detects corruption and mixed releases. It cannot protect against a compromised publisher. Keep Actions permissions scoped, use reviewed merges and keep untrusted scripts out of privileged jobs. No production credential is needed for PR validation.
+
+The rule suite covers anonymous and cross-account access, direct profile and administrator writes, blocked users, immutable snapshots, input bounds, legacy revision compatibility and maximum history size. `firestore.indexes.json` records the shared service's friendIds and block target collection-group indexes. Personal snapshot reads use document paths. Owner-only opaque chunks are size bounded and the trusted service validates the projection. Shared statistics reflect self-reported rides. Controls cannot prove physical attendance or prevent all quota abuse. Authenticated lookups, repeated legitimate private saves, publication and background maintenance can consume Spark quotas.
+
+Keep App Check enforcement off. Web attestation needs provider and no-card quota verification, enrollment for every legitimate client and testing of account recovery, offline resume and the custom Worker. The deployed rules, project tier, provider configuration and Worker secrets cannot be inferred from source or emulator success.
+
 ## Release checks
 
 1. Follow the coordinated service/client/rule migration in [NATIVE_SERVICES.md](NATIVE_SERVICES.md), then confirm Authentication's authorized production domain. Enable only Email/Password. Enable email enumeration protection and set an appropriate password policy. Test the actual sign-in and reset flow.
@@ -46,12 +54,12 @@ Account sessions persist until logout. Logging out returns to the guest collecti
 
 The test fixture uses a `demo-` project and a fixed loopback-only endpoint. No production credentials are used. It loads the current rules before every run and tests allowed writes, anonymous/cross-account denial, unexpected paths, malformed records, immutable snapshots, cleanup, legacy metadata, a full history and the maximum chunk count. Social tests cover denied direct publication/claims, server-seeded public reads, denied directory listing, owner-only friend updates, bilateral blocks, suspension and deletion markers. Backend emulator tests in the native repository exercise the actual trusted callables and retryable recursive deletion.
 
-With Node 18+ and Java 17+, download the test-only official emulator using `node scripts/download-emulator.cjs`. Its version and integrity check come from the official firebase-tools manifest. Start it in one terminal:
+With Node 22+ and Java 17+, download the test-only official emulator using `node scripts/download-emulator.cjs`. The download is pinned by size and SHA-256. Start it in one terminal:
 
 ```sh
 java -jar test-results/emulator/firestore.jar --host 127.0.0.1 --port 8180 --rules firestore.rules --project_id demo-tracklist-security --single_project_mode true
 ```
 
-In another terminal, run `npm run test:rules`. Stop the emulator afterwards. Downloaded binaries and test output are ignored and never deployed. The compatible pinned emulator tests rule semantics; it does not verify live production settings or CDN/browser behavior.
+In another terminal, run `npm run test:rules`, then `npm run build` and `npm run test:sync-browser` with Playwright Chromium available. Stop the emulator afterwards. Downloaded binaries and test output are ignored and never deployed. The compatible pinned emulator tests rule semantics; it does not verify live production settings or CDN/browser behavior.
 
 References: [Firebase API keys](https://firebase.google.com/docs/projects/api-keys), [rule fields](https://firebase.google.com/docs/firestore/security/rules-fields), [rule testing](https://firebase.google.com/docs/firestore/security/test-rules-emulator), [password authentication](https://firebase.google.com/docs/auth/web/password-auth).
