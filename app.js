@@ -92,6 +92,15 @@
     const tracks = ['M-2 26C7 26 5 5 17 5S25 26 37 26 48 9 53 9','M-2 27C9 27 8 4 22 4S32 29 39 29 43 15 53 15','M-2 20C10 20 10 8 18 8S24 28 34 28 37 4 44 4 45 20 53 20'];
     return `<span class="ride-art" style="--art-bg:${bg};--art-ink:${ink}" aria-hidden="true"><svg viewBox="0 0 50 36"><path class="support" d="M8 14v22M17 6v30M26 18v18M37 26v10M44 15v21"/><path d="${tracks[hash % 3]}"/><path transform="translate(0 4)" d="${tracks[hash % 3]}"/></svg></span>`;
   }
+  let reportState,reportData,report;
+  function statistics(){
+    if(state!==reportState||reportData!==globalThis.TRACKLIST_CATALOG){
+      report=TracklistStatisticsModel.analyze(state);
+      reportState=state;reportData=globalThis.TRACKLIST_CATALOG;
+    }
+    return report;
+  }
+  let rowLimit=60;
   function render() {
     const manufacturers=[...new Set(state.rides.map(r=>r.manufacturer.trim()))].sort(alphabetical.compare);
     if(creditsManufacturer&&!manufacturers.some(m=>JSON.stringify(m)===creditsManufacturer))creditsManufacturer='';
@@ -99,7 +108,7 @@
     $('credits-manufacturer').innerHTML='<option value="">All manufacturers</option>'+manufacturers.map(m=>`<option value="${escape(JSON.stringify(m))}">${escape(m||'Manufacturer not listed')}</option>`).join('');
     $('credits-type').value=creditsType;$('credits-manufacturer').value=creditsManufacturer;
     $('credits-filters').hidden=view!=='all';$('clear-credit-filters').hidden=!creditsType&&!creditsManufacturer;
-    const ranked = state.rides.filter(r => r.ranked), unranked = state.rides.length - ranked.length, visible = visibleRides();
+    const ranked = state.rides.filter(r => r.ranked), unranked = state.rides.length - ranked.length, visible = ['ranked','unranked','all'].includes(view)?visibleRides():[];
     const titles = {ranked:'My ranking',unranked:'Unranked',all:'Credits',explore:'Explore parks',wishlist:'Wish list',social:'Social',statistics:'Statistics'};
     const descriptions = {ranked:'Drag rides to reorder, or click a rank to move them.',unranked:'Place your new credits in the ranking.',all:'Your complete ridden coaster collection.',explore:'Search parks and rides, then log credits or save parks.',wishlist:'Keep track of parks to visit and rides to try.',social:'Find your people. Compare your favorites.',statistics:'Find the patterns behind your favorites.'};
     $('ranking-panel').hidden=['explore','wishlist','social','statistics'].includes(view);$('explore-panel').hidden=view!=='explore';$('wishlist-panel').hidden=view!=='wishlist';if($('social-panel'))$('social-panel').hidden=view!=='social';if($('statistics-panel'))$('statistics-panel').hidden=view!=='statistics';
@@ -116,7 +125,7 @@
     $('unranked-count').textContent = unranked;
     $('all-count').textContent = $('stat-total').textContent = C.creditCount(state.rides);
     $('stat-parks').textContent = globalThis.TracklistStatisticsModel
-      ? TracklistStatisticsModel.analyze(state).totals.parks
+      ? statistics().totals.parks
       : new Set(state.rides.map(r => r.park.trim().toLocaleLowerCase()).filter(Boolean)).size;
     $('stat-favorite').textContent = ranked[0]?.name || '—';
     $('demo-banner').hidden = !state.demo || ['explore','wishlist','social','statistics'].includes(view);
@@ -128,7 +137,8 @@
     $('list-summary').textContent = `${visible.length} ${plural}${filtered ? ' found' : view === 'ranked' ? ' in your ranking' : view === 'unranked' ? ' waiting to be ranked' : ' in your collection'}${view==='all'?' · '+C.creditCount(visible)+' credits':''}`;
     $('footer-summary').textContent = filtered ? `Showing ${visible.length} of ${state.rides.filter(r => view === 'all' || r.ranked === (view === 'ranked')).length} rides` : `${C.creditCount(state.rides)} credits · ${state.rides.length} rides · ${ranked.length} ranked`;
     const rankMap = new Map(ranked.map((r,i) => [r.id,i+1]));
-    const rowMarkup = visible.map(r => {
+    const shown=visible.slice(0,rowLimit);
+    const rowMarkup = shown.map(r => {
       const rank = rankMap.get(r.id), selected = selection.has(r.id);
       const pov = r.pov || `https://www.youtube.com/results?search_query=${encodeURIComponent(`${r.name} ${r.park} roller coaster POV`)}`;
       return `<article class="ride-row ${selected ? 'selected' : ''}" data-id="${escape(r.id)}" data-position="${rank || ''}">
@@ -141,9 +151,15 @@
     });
     if(view==='all'&&creditsView==='park'&&visible.length){
       const groups=new Map();
-      visible.forEach((r,i)=>{const key=parkKey(r);if(!groups.has(key))groups.set(key,{park:r.park.trim(),country:r.country,rides:[],rows:[]});const group=groups.get(key);group.rides.push(r);group.rows.push(rowMarkup[i]);});
+      shown.forEach((r,i)=>{const key=parkKey(r);if(!groups.has(key))groups.set(key,{park:r.park.trim(),country:r.country,rides:[],rows:[]});const group=groups.get(key);group.rides.push(r);group.rows.push(rowMarkup[i]);});
       $('ride-list').innerHTML=[...groups.values()].map(g=>`<section class="credits-park-group"><div class="credits-park-heading"><h2>${escape(g.park||'Park not listed')}${g.country?`<small>${escape(g.country)}</small>`:''}</h2><span>${g.rides.length} ${g.rides.length===1?'ride':'rides'} · ${C.creditCount(g.rides)} credits</span></div>${g.rows.join('')}</section>`).join('');
     }else $('ride-list').innerHTML = rowMarkup.length ? rowMarkup.join('') : emptyHTML();
+    if(shown.length<visible.length){
+      const more=document.createElement('button');
+      more.className='button more-rows';more.textContent='Show more · '+(visible.length-shown.length)+' remaining';
+      more.onclick=()=>{rowLimit+=60;render();};
+      $('ride-list').append(more);
+    }
     $('undo-button').disabled = !history.length;
     renderSelection(); updateSaveStatus();document.dispatchEvent(new Event('tracklist:render'));
   }
@@ -158,7 +174,7 @@
     $('select-all').hidden=!selectionMode;
     $('bulk-toolbar').hidden = selection.size === 0; $('selection-count').textContent = `${selection.size} selected`;
     $('bulk-unrank').hidden = !state.rides.some(r => r.ranked && selection.has(r.id));
-    const visible = visibleRides(), count = visible.filter(r => selection.has(r.id)).length;
+    const visible = selectionMode?visibleRides():[], count = visible.filter(r => selection.has(r.id)).length;
     $('select-all').checked = !!visible.length && count === visible.length;
     $('select-all').indeterminate = count > 0 && count < visible.length;
     $('select-all').disabled = !selectionMode||!visible.length;
@@ -222,7 +238,7 @@
       $('track-fields').hidden=false;mountTrackFields(C.ride({...record,ranked:false}),{automatic:true});$('form-error').hidden=true;
     }
     $('add-catalog-search').oninput=event=>{
-      const q=K.fold(event.target.value),matches=q.length>=2?records.filter(r=>K.fold(`${r.name} ${(r.aliases||[]).join(' ')} ${r.park}`).includes(q)).slice(0,12):[];
+      const q=K.searchText(event.target.value),matches=q.length>=2?K.search(records,event.target.value).slice(0,12):[];
       $('add-catalog-results').innerHTML=matches.map(r=>`<button class="autofill-result" type="button" data-autofill="${escape(r.id)}"><strong>${escape(r.name)}</strong><span>${escape(r.park)}${r.status?' · '+escape(r.status):''}</span></button>`).join('')+(q.length>=2&&!matches.length?'<p class="help-copy">No catalog matches. Use Add manually to enter this ride.</p>':'');
     };
     $('add-catalog-results').onclick=event=>{const b=event.target.closest('[data-autofill]');if(b){const r=records.find(r=>r.id===b.dataset.autofill);if(r)selectRecord(r);}};
@@ -361,7 +377,7 @@
     };
   }
   document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
-  $('search').addEventListener('input',e=>{query=e.target.value;selection.clear();lastSelected=null;render();});
+  $('search').addEventListener('input',e=>{query=e.target.value;rowLimit=60;selection.clear();lastSelected=null;render();});
   $('credits-view').onchange=e=>{if(drag)finishDrag(true);creditsView=e.target.value==='park'?'park':'name';selection.clear();lastSelected=null;render();};
   const filterCredits=()=>{creditsType=$('credits-type').value;creditsManufacturer=$('credits-manufacturer').value;selection.clear();lastSelected=null;render();};
   $('credits-type').onchange=filterCredits;$('credits-manufacturer').onchange=filterCredits;
@@ -457,7 +473,7 @@
     try{const next=C.normalize(JSON.parse(e.newValue));finishDrag(true);state=next;history=[];selection.clear();storageBlocked=false;saveFailed=false;$('storage-warning').hidden=true;if($('modal').open)closeModal();render();toast('Collection updated from another tab.',false);}catch{showStorageWarning('Another tab changed the saved data to an unreadable format. Export your current collection before continuing.');storageBlocked=true;saveFailed=true;updateSaveStatus();}
   });
   function forgetAccountLocal(uid){const key='tracklist.collection.v1.'+uid;forgottenOwners.add(key);try{for(const suffix of ['', '.sync', '.comparison'])localStorage.removeItem(key+suffix);const all=JSON.parse(localStorage.getItem('tracklist.recovery.v1')||'[]');if(Array.isArray(all))localStorage.setItem('tracklist.recovery.v1',JSON.stringify(all.filter(s=>s.owner!==key)));}catch{}if(STORAGE===key){state=C.normalize({version:2,rides:[]});history=[];selection.clear();render();}}
-  globalThis.TracklistApp={forgetAccountLocal,getState:()=>JSON.parse(JSON.stringify(state)),getView:()=>view,getStorageKey:()=>STORAGE,escape,icon,art,openModal,closeModal,modalHeader,toast,setView,rankModal,editModal,backupModal,exportData,mountTrackFields,offerRanking,addFromCatalog:record=>addModal(false,record),
+  globalThis.TracklistApp={render,statistics,forgetAccountLocal,getState:()=>JSON.parse(JSON.stringify(state)),getView:()=>view,getStorageKey:()=>STORAGE,escape,icon,art,openModal,closeModal,modalHeader,toast,setView,rankModal,editModal,backupModal,exportData,mountTrackFields,offerRanking,addFromCatalog:record=>addModal(false,record),
     change:(patch,message)=>commit(patch.rides||state.rides,message,state.demo,patch.wishlist||state.wishlist,patch.parkWishlist||state.parkWishlist),
     restore:(next,message)=>{const data=C.normalize(next);return commit(data.rides,message,data.demo,data.wishlist,data.parkWishlist);},
     switchAccount:(uid)=>{

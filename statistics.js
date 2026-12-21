@@ -62,6 +62,6 @@
       container.querySelectorAll('[data-map-park]').forEach(b=>b.onclick=()=>{const p=report.parks.find(p=>p.key===b.dataset.mapPark);select([p]);if(p.location){view=M.fit([p]);draw();}});container.querySelectorAll('[data-map-list-page]').forEach(b=>b.onclick=()=>{listPage=Number(b.dataset.mapListPage);list();});}
     container.querySelector('[data-map-search]').oninput=()=>{listPage=0;list();};list();draw();
   }
-  function render(){const panel=document.getElementById('statistics-panel');if(!panel)return;if(A.getView()!=='statistics'){panel.replaceChildren();return;}const report=M.analyze(A.getState());panel.innerHTML=overview(report);bind(panel,report);}
+  function render(){const panel=document.getElementById('statistics-panel');if(!panel)return;if(A.getView()!=='statistics'){panel.replaceChildren();return;}const report=A.statistics();panel.innerHTML=overview(report);bind(panel,report);}
   globalThis.TracklistStatistics={overview,summary,bind};document.addEventListener('tracklist:render',render);render();
 })();
