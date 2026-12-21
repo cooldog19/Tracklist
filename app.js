@@ -483,14 +483,14 @@
     if(!drag.active&&Math.hypot(e.clientX-drag.startX,e.clientY-drag.startY)>5){
       drag.active=true;document.body.classList.add('is-dragging');
       const row=[...document.querySelectorAll('.ride-row')].find(r=>r.dataset.id===drag.id);row?.classList.add('dragging');
-      const ghost=document.createElement('div');ghost.className='drag-ghost';ghost.textContent=state.rides.find(r=>r.id===drag.id).name;document.body.append(ghost);drag.ghost=ghost;
+      const ghost=document.createElement('div');ghost.className='drag-ghost';ghost.textContent=state.rides.find(r=>r.id===drag.id).name;document.body.append(ghost);drag.ghost=ghost;drag.width=ghost.offsetWidth;drag.height=ghost.offsetHeight;
       dragFrame=requestAnimationFrame(dragTick);
     }
     if(drag.active){e.preventDefault();updateDragTarget();}
   },{passive:false});
   function updateDragTarget(){
     if(!drag?.active)return;
-    drag.ghost.style.left=`${Math.min(drag.x+15,window.innerWidth-180)}px`;drag.ghost.style.top=`${drag.y-20}px`;
+    drag.ghost.style.left=`${Math.max(12,Math.min(drag.x+15,window.innerWidth-drag.width-12))}px`;drag.ghost.style.top=`${Math.max(12,Math.min(drag.y-drag.height-12,window.innerHeight-drag.height-12))}px`;
     document.querySelectorAll('.drop-before,.drop-after').forEach(r=>r.classList.remove('drop-before','drop-after'));
     const row=document.elementFromPoint(drag.x,drag.y)?.closest('.ride-row');
     drag.target=null;

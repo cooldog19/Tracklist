@@ -271,7 +271,7 @@ dialog{overscroll-behavior:contain;max-height:calc(var(--viewport,100dvh) - 32px
   body :is(.stats-card span,.stats-card p,.stats-card small,.help-copy,.stats-totals span,.empty-state p,.ride-track-summary,.stats-method p,.field small,.nav-item:hover,.page-footer button,.sync-status,.list-footer button,.catalog-tags span){color:var(--muted)}
   body .warning,body .form-error,body .sync-status:is([data-status=error],[data-status=conflict]){background:#51342a;color:#ffd3b3}
   body .danger{color:#ffb09c}
-  body .button:hover:not(.primary):not(:disabled),body .comparison-mode:hover{background:var(--soft);color:var(--ink)}
+  body .button:hover:not(.primary):not(:disabled):not([data-comparison-answer]),body .comparison-mode:hover{background:var(--soft);color:var(--ink)}
   body .button.primary:hover{background:var(--green);color:var(--canvas)}
   body .comparison-notice,body .comparison-result>strong,body .comparison-placements strong{color:var(--green)}
   body .icon-button:hover,body .ride-row .drag-handle:hover{background:var(--soft);color:var(--green)}
@@ -359,4 +359,18 @@ body .comparison-notice{height:auto;min-height:20px;white-space:normal}
   body .field input:not([type=checkbox]),body .field textarea{font-weight:400}
   body dialog:has(.comparison-body){max-width:100%}
   body .modal-actions .button{min-height:44px}
+}
+
+/* Keep directional cues visible in the active ranking sheet, including hover. */
+body .comparison-answers .button{gap:5px;border-radius:14px;padding:12px 8px}
+body .comparison-answers strong{font-size:14px;line-height:1.3}
+body .comparison-pair>div{display:flex;flex-direction:column;min-width:0}
+body .comparison-pair .comparison-card{flex:1}
+body .comparison-answers kbd{opacity:1}
+@media(prefers-color-scheme:dark){
+  body .comparison-answers .comparison-up{background:#293f34;color:#d4efad;border-color:#557354}
+  body .comparison-answers .comparison-down{background:#422f2b;color:#ffcebb;border-color:#795447}
+  body .comparison-answers [data-comparison-answer="better"]{background:var(--green);color:#172c29;border-color:var(--green)}
+  body .comparison-answers [data-comparison-answer="worse"]{background:#623e34;color:#ffe2d5;border-color:#906355}
+  body .comparison-answers .button:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
 }

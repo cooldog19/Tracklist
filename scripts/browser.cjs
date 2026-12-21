@@ -153,6 +153,39 @@ async function run(){
     const ranks=next.locator('.ride-row[data-position] .rank-button');
     assert(await ranks.evaluateAll(buttons=>buttons.some(b=>b.textContent.length===3)&&buttons.every(b=>
       b.scrollWidth<=b.clientWidth&&b.getBoundingClientRect().right<b.nextElementSibling.getBoundingClientRect().left)));
+    await next.evaluate(()=>TracklistApp.setView('ranked'));
+    const handle=next.locator('.drag-handle').first();
+    await handle.scrollIntoViewIfNeeded();
+    const box=await handle.boundingBox();
+    await next.mouse.move(box.x+10,box.y+15);
+    await next.mouse.down();
+    await next.mouse.move(box.x+10,box.y+50);
+    await next.waitForSelector('.drag-ghost');
+    for(const colorScheme of ['dark','light']){
+      await next.emulateMedia({colorScheme});
+      await next.screenshot({path:out+'/'+colorScheme+'-drag.png'});
+      assert(await next.evaluate(()=>{
+        const ghost=document.querySelector('.drag-ghost'),style=getComputedStyle(ghost);
+        return ghost.getBoundingClientRect().right<=innerWidth-10&&style.color!==style.backgroundColor
+          &&style.backgroundColor===getComputedStyle(document.querySelector('#compare-button')).backgroundColor;
+      }));
+    }
+    await next.mouse.up();
+    await next.click('#compare-button');
+    await next.click('#comparison-single');
+    await next.waitForSelector('.comparison-answers');
+    await next.mouse.move(0,0);
+    for(const colorScheme of ['light','dark']){
+      await next.emulateMedia({colorScheme});
+      await next.screenshot({path:out+'/'+colorScheme+'-answers.png'});
+      await checkAccessibility(390,colorScheme+' comparison');
+      assert(await next.evaluate(()=>{
+        const style=getComputedStyle(document.querySelector('.comparison-answers'));
+        return style.boxShadow==='none'&&style.backgroundColor===getComputedStyle(document.querySelector('#modal')).backgroundColor;
+      }));
+    }
+    await next.click('#comparison-pause');
+    await next.evaluate(()=>TracklistApp.setView('all'));
     await next.click('#select-multiple');
     await next.locator('.ride-select').first().check();
     await checkAccessibility(390,'dark selection');
