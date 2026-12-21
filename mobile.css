@@ -18,6 +18,11 @@ body :is(.list-meta,.table-header,.catalog-ride p,.list-footer,.list-meta>span:l
 body :is(.rank-button,.ride-row .rank-button,.ride-row .ride-edit,.sync-status,.demo-banner,.demo-banner button,.park-save,.ride-row .rcdb-link,.catalog-links a){color:var(--green)}
 body :is(.ride-row,.ranking-panel,.catalog-panel,.stats,dialog,.stats-card,.park-card,.modal-header,.modal-actions){border-color:var(--line)}
 body :is(.ranking-panel,.catalog-panel,.stats,dialog,.stats-card,.park-card){background:var(--surface);border-radius:var(--radius)}
+body .catalog-autofill{background:var(--canvas);border-color:var(--line);border-radius:12px}
+body .autofill-result{font-size:15px;padding:11px 10px;border-color:var(--line)}
+body .autofill-result span,body .preference-summary small{font-size:13px}
+body :is(.autofill-result span,.preference-summary small,.backup-card p,.stats-method summary){color:var(--muted)}
+#add-catalog-results:not(:empty){margin-top:8px;border-radius:10px;overflow:hidden}
 body .ride-art{border-radius:12px;width:48px;height:48px}
 body .ride-art svg{width:38px;height:31px;stroke-width:1.8}
 body .ride-title,body .catalog-ride h3,body .park-open strong{font-size:16px;font-weight:650;line-height:1.3;letter-spacing:-.28px}

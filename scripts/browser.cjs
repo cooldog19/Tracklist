@@ -93,6 +93,11 @@ async function run(){
     await next.waitForFunction(async()=>(await caches.keys()).some(key=>key.includes(':2-')));
     console.log('Passed installation dismissal, tab state, offline search, wishes, logging, restart, ranking, stats and upgrade');
     const failures=[];
+    async function checkAccessibility(width,name){
+      const issues=await next.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations
+        .filter(v=>['serious','critical'].includes(v.impact)).map(v=>[v.id,v.nodes.slice(0,8).map(n=>n.target.join(' '))]));
+      if(issues.length)failures.push({width,name,issues});
+    }
     const dimensions=[[390,844],[320,568],[412,915],[768,1024],[1366,850]];
     for(const [width,height] of dimensions){
       await next.setViewportSize({width,height});
@@ -107,9 +112,7 @@ async function run(){
         }
         if(['ranked','explore','all'].includes(name))await next.screenshot({path:out+'/'+width+'-'+name+'.png'});
         if(width===390||width===1366){
-          const issues=await next.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations
-            .filter(v=>['serious','critical'].includes(v.impact)).map(v=>[v.id,v.nodes.slice(0,8).map(n=>n.target.join(' '))]));
-          if(issues.length)failures.push({width,name,issues});
+          await checkAccessibility(width,name);
         }
       }
     }
@@ -117,6 +120,19 @@ async function run(){
     await next.setViewportSize({width:390,height:844});
     await next.evaluate(()=>TracklistApp.setView('ranked'));
     await next.screenshot({path:out+'/dark.png'});
+    await checkAccessibility(390,'dark ranking');
+    await next.click('.tabbar [data-tab=statistics]');
+    await checkAccessibility(390,'dark statistics');
+    await next.click('.tabbar [data-tab=all]');
+    await next.click('#add-button');
+    await next.fill('#add-catalog-search','veloci');
+    await next.waitForSelector('.autofill-result');
+    await checkAccessibility(390,'dark ride suggestions');
+    await next.click('#modal [data-close]');
+    await next.click('#mobile-settings');
+    await next.click('#backup-settings');
+    await next.waitForSelector('.backup-card');
+    await checkAccessibility(390,'dark backups');
     assert.deepEqual(errors,[]);
     if(failures.length){console.error(JSON.stringify(failures,null,2));throw Error('Layout or accessibility regressions');}
     console.log('Passed responsive and accessibility checks');
