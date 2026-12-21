@@ -37,6 +37,8 @@ body .nav-item.active{color:#182c2b}
 body .table-header{font-size:10px}
 body .catalog-caption strong{font-size:16px}
 body .catalog-ride-actions{max-width:52%}
+body a .icon{vertical-align:middle}
+body .catalog-links a .icon{width:13px;height:13px;margin-inline-start:4px}
 body .catalog-buttons,body .catalog-links{flex-wrap:wrap}
 body .catalog-toolbar .field{min-width:0}
 body .catalog-toolbar .catalog-search{min-width:195px}

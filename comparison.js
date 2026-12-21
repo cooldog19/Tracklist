@@ -67,7 +67,7 @@
   function card(r, label, rank) {
     const pov = r.pov || `https://www.youtube.com/results?search_query=${encodeURIComponent(`${r.name} ${r.park} roller coaster POV`)}`;
     const rcdb = r.rcdb || `https://rcdb.com/qs.htm?qs=${encodeURIComponent(`${r.name} ${r.park}`)}`;
-    return `<article class="comparison-card"><span class="comparison-label">${label}</span><h3 title="${esc(r.name)}">${esc(r.name)}</h3><p title="${esc(r.park)}">${esc(r.park || 'Park not specified')}</p><small>${esc(rank)}</small><details><summary>Notes & links</summary>${r.notes ? `<p class="comparison-notes">${esc(r.notes)}</p>` : ''}<div class="comparison-links"><a href="${esc(pov)}" target="_blank" rel="noopener noreferrer">${r.pov ? 'Watch POV' : 'Find POV'} ↗</a><a href="${esc(rcdb)}" target="_blank" rel="noopener noreferrer">${r.rcdb ? 'RCDB' : 'Find RCDB'} ↗</a></div></details></article>`;
+    return `<article class="comparison-card"><span class="comparison-label">${label}</span><h3 title="${esc(r.name)}">${esc(r.name)}</h3><p title="${esc(r.park)}">${esc(r.park || 'Park not specified')}</p><small>${esc(rank)}</small><details><summary>Notes & links</summary>${r.notes ? `<p class="comparison-notes">${esc(r.notes)}</p>` : ''}<div class="comparison-links"><a href="${esc(pov)}" target="_blank" rel="noopener noreferrer">${r.pov ? 'Watch POV' : 'Find POV'} ${A.icon('external')}</a><a href="${esc(rcdb)}" target="_blank" rel="noopener noreferrer">${r.rcdb ? 'RCDB' : 'Find RCDB'} ${A.icon('external')}</a></div></details></article>`;
   }
   function render(focusId) {
     if (!session) { choices(); return; }
