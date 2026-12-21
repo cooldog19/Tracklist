@@ -11,7 +11,7 @@
   const publicChunk=(uid,rev,index)=>storeSDK.doc(db,'profiles',uid,'versions',rev,'chunks',String(index));
   const nameDoc=name=>storeSDK.doc(db,'usernames',name);
   function friendly(error){
-    const codes={'auth/invalid-credential':'Email or password is incorrect.','auth/email-already-in-use':'Unable to create this account. Try logging in or resetting your password.','auth/weak-password':'Use a stronger password.','auth/invalid-email':'Enter a valid email address.','auth/too-many-requests':'Too many attempts. Please try again later.','auth/operation-not-allowed':'Accounts are temporarily unavailable. Please try again later.','auth/network-request-failed':'Unable to connect. Check your internet connection and try again.','permission-denied':'Account saving is unavailable. Your edits are kept on this device. Try again later.','unavailable':'The cloud is unavailable. Your local changes are kept. Try again when connected.'};
+    const codes={'resource-exhausted':'Account quota reached. Local edits will wait. Try again later.','auth/invalid-credential':'Email or password is incorrect.','auth/email-already-in-use':'Unable to create this account. Try logging in or resetting your password.','auth/weak-password':'Use a stronger password.','auth/invalid-email':'Enter a valid email address.','auth/too-many-requests':'Too many attempts. Please try again later.','auth/operation-not-allowed':'Accounts are temporarily unavailable. Please try again later.','auth/network-request-failed':'Unable to connect. Check your internet connection and try again.','permission-denied':'Account saving is unavailable. Your edits are kept on this device. Try again later.','unavailable':'The cloud is unavailable. Your local changes are kept. Try again when connected.'};
     if(error.code==='auth/password-does-not-meet-requirements')return 'Choose a longer password with upper- and lowercase letters, a number and a symbol.';
     return codes[error.code]||'Account connection failed. Your local data is kept. Please try again later.';
   }
@@ -51,14 +51,34 @@
     if(!configured())throw new Error('Account saving is currently unavailable. Your collection stays on this device.');
     if(loading)return loading;
     loading=(async()=>{
-      const base='https://www.gstatic.com/firebasejs/12.19.0/';
-      const [appSDK,a,f,fn]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js'),import(base+'firebase-functions.js')]);
-      authSDK=a;storeSDK=f;functionsSDK=fn;const app=appSDK.initializeApp(config());auth=a.getAuth(app);db=f.getFirestore(app);functions=fn.getFunctions(app,config().functionsRegion||'us-central1');
+      const sdk=await import('./firebase-sdk.js');
+      const a=authSDK=sdk,f=storeSDK=sdk;
+      functionsSDK=sdk;
+      const app=sdk.initializeApp(config());
+      auth=a.getAuth(app);
+      // Opt in on trusted devices only. Server revisions always arbitrate conflicts.
+      let cache=false;
+      try{cache=localStorage.getItem('tracklist.trusted')==='yes'&&!!root.indexedDB;}catch{}
+      db=cache?f.initializeFirestore(app,{localCache:f.persistentLocalCache({tabManager:f.persistentMultipleTabManager()})}):f.getFirestore(app);
+      functions=sdk.getFunctions(app,config().functionsRegion||'us-central1');
+      if(root.document){
+        let pause;
+        root.document.addEventListener('visibilitychange',()=>{
+          clearTimeout(pause);
+          if(root.document.hidden)pause=setTimeout(()=>f.disableNetwork(db).catch(()=>{}),60000);
+          else f.enableNetwork(db).catch(()=>{});
+        });
+      }
       // Session persistence is explicit; local collection copies remain account-specific.
       await a.setPersistence(auth,a.browserLocalPersistence);
-      a.onAuthStateChanged(auth,user=>{
+      let generation=0;
+      a.onAuthStateChanged(auth,async user=>{
+        const token=++generation;
         lifecycleStop?.();lifecycleStop=null;
-        const meta=callbacks.onAccount(user);controller.detach();
+        controller.detach();
+        const mirror=user?await root.TracklistStore?.access('tracklist.collection.v1.'+user.uid).catch(()=>null):null;
+        if(token!==generation)return;
+        const meta=callbacks.onAccount(user,mirror);
         if(user)lifecycleStop=f.onSnapshot(f.doc(db,'accountLifecycle',user.uid),snap=>{if(snap.exists()&&auth.currentUser?.uid===user.uid){root.TracklistApp?.forgetAccountLocal?.(user.uid);a.signOut(auth).catch(()=>{});}},()=>{});
         if(user)controller.attach(user.uid,meta);
       });
@@ -104,7 +124,21 @@
       });}catch(error){throw socialError(error);}
     },
     async visibility(visible){await socialUser();return callFunction('setProfileVisibility',{visible});},
-    async blocked(){const uid=await socialUser();try{const docs=await storeSDK.getDocsFromServer(storeSDK.collection(db,'users',uid,'blocks'));return docs.docs.map(d=>({uid:d.id,username:typeof d.data().username==='string'?d.data().username:''}));}catch(error){throw socialError(error);}},
+    async blocked(){
+      const uid=await socialUser(),rows=[];
+      const ref=storeSDK.collection(db,'users',uid,'blocks');
+      let last;
+      try{
+        do{
+          const page=storeSDK.query(ref,...(last?[storeSDK.startAfter(last)]:[]),storeSDK.limit(50));
+          const docs=await storeSDK.getDocsFromServer(page);
+          if(auth.currentUser?.uid!==uid)throw Error();
+          rows.push(...docs.docs.map(d=>({uid:d.id,username:typeof d.data().username==='string'?d.data().username:''})));
+          last=docs.size===50?docs.docs.at(-1):null;
+        }while(last);
+        return rows;
+      }catch(error){throw socialError(error);}
+    },
     async block(target,blocked=true){await socialUser();return callFunction('setBlockedUser',{targetUid:target,blocked});},
     async report(target,revision,reason,details=''){await socialUser();return callFunction('submitReport',{targetUid:target,revision,reason,details});},
     async cleanup(uid,previous){if(!previous?.revision)return;try{const batch=storeSDK.writeBatch(db);for(let i=0;i<previous.parts;i++)batch.delete(publicChunk(uid,previous.revision,i));await batch.commit();}catch{/* Inactive public chunks are unreadable even if cleanup fails. */}},

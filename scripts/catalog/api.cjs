@@ -1,7 +1,7 @@
 'use strict';
 // Maintenance-only client. Never import this module into the browser bundle.
 const BASE='https://api.coasterpedia.net/v1/';
-const USER_AGENT='Tracklist/2.0 (free coaster tracker; https://github.com/cooldog19/Coater-Ranking)';
+const USER_AGENT='Tracklist/2.0 (free coaster tracker; https://github.com/cooldog19/Tracklist)';
 class ApiError extends Error {constructor(status){super(`Coasterpedia request failed (HTTP ${status}).`);this.status=status;}}
 class Coasterpedia {
   constructor({key,fetchImpl=fetch,sleep=ms=>new Promise(r=>setTimeout(r,ms)),now=Date.now,interval=1250}={}){

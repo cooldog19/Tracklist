@@ -126,3 +126,37 @@ test('public files agree, tampering is detected and maintenance state stays out 
   const manifest=JSON.parse(fs.readFileSync(path.join(directory,'catalog-manifest.json'),'utf8'));manifest.sha256='broken';fs.writeFileSync(path.join(directory,'catalog-manifest.json'),JSON.stringify(manifest));assert.throws(()=>check(directory),/inconsistent/);
   const bad=structuredClone(require('../catalog.json'));bad.rides[0].notes='Private';assert.throws(()=>M.validate(bad),/Personal|Unsupported/);
 });
+test('indexed search folds accents, punctuation, park aliases, locations and common mistakes',()=>{
+  const ride={name:'Mávérick!',aliases:['Old Express'],parkId:'p',park:'Cedar Point',parkAliases:['Historic Beach'],country:'United States',manufacturer:'Intamin',categories:['Launched']};
+  const rides=[ride,{name:'Maverick Junior'},{name:'飞龙'}];
+  K.index(rides,[{id:'p',place:'Sandusky',state:'Ohio'}]);
+  for(const query of ['maverick','mav erick','maverik','mavreick','old express','Cedar','historic beach','intamin','Ohio','Sandusky','United States','launched']){
+    assert.equal(K.search(rides,query)[0],ride,query);
+  }
+  assert.equal(K.search(rides,'飞龙').length,1);
+  assert.equal(K.search(rides,'intamin',r=>r.country==='France').length,0);
+});
+test('offline snapshot accepts the complete gzip, skips unchanged data, rejects corruption and rollback',async()=>{
+  const {download}=require('../offline.js');
+  globalThis.Tracklist=C;
+  const manifest=require('../catalog-manifest.json');
+  const bytes=fs.readFileSync(require.resolve('../catalog.json'));
+  const calls=[],request=async url=>{
+    calls.push(url);
+    return url.includes('manifest')?Response.json(manifest):new Response(require('node:zlib').gzipSync(bytes));
+  };
+  const copy=await download(null,request);
+  assert.equal(copy.data.rides.length,manifest.counts.rides);
+  assert.equal(await download(manifest,request),null);
+  assert.equal(calls.length,3);
+  await assert.rejects(download(null,async url=>url.includes('manifest')?Response.json(manifest):new Response(require('node:zlib').gzipSync('{}'))),/Invalid catalog/);
+  await assert.rejects(download({...manifest,sha256:'different',datasetChangedAt:'2099-01-01'},request),/Stale/);
+  assert.equal(copy.data.rides.length,manifest.counts.rides);
+});
+test('a missing upsert fails closed, even if the provider returns an explicit missing list',async()=>{
+  const previous=(await refresh({api:mock(),previous:empty(),state:checkpoint(),now:()=>at}));
+  const api=mock({changes:[{kind:'attraction',op:'upsert',id:1,at}]});
+  api.records=async()=>({records:[],missing:[1],merged:{}});
+  await assert.rejects(refresh({api,previous:previous.catalog,state:previous.state}),/incomplete/i);
+  assert.equal(previous.catalog.rides[0].id,'cp-1');
+});

@@ -10,7 +10,7 @@ async function cloud(){
   },writeBatch:()=>{const refs=[];return {delete:ref=>refs.push(ref),commit:async()=>refs.forEach(ref=>docs.delete(ref))};}};
   sdk.functions={getFunctions:()=>({}),httpsCallable:()=>async()=>({data:{}})};
   const context={Tracklist:C,TracklistSyncModel:Model,TRACKLIST_FIREBASE_CONFIG:{apiKey:'test',projectId:'test',authDomain:'test',appId:'test'},mockSDK:sdk,navigator:{onLine:true},TextEncoder,console,setTimeout,clearTimeout};
-  vm.createContext(context);let source=fs.readFileSync(require.resolve('../cloud.js'),'utf8');source=source.replace("import(base+'firebase-app.js')","Promise.resolve(mockSDK.app)").replace("import(base+'firebase-auth.js')","Promise.resolve(mockSDK.auth)").replace("import(base+'firebase-firestore.js')","Promise.resolve(mockSDK.store)").replace("import(base+'firebase-functions.js')","Promise.resolve(mockSDK.functions)");vm.runInContext(source,context);
+  vm.createContext(context);let source=fs.readFileSync(require.resolve('../cloud.js'),'utf8');source=source.replace("import('./firebase-sdk.js')","Promise.resolve(new Proxy({},{get:(_,key)=>Object.values(mockSDK).find(part=>key in part)?.[key]}))");vm.runInContext(source,context);
   context.TracklistCloud.init({getState:()=>({}),onAccount:()=>({})});await context.TracklistCloud.start();return {adapter:context.TracklistCloud.adapter,api:context.TracklistCloud,docs,sdk,context,setUser:value=>{user=value;}};
 }
 test('Firebase adapter stores chunked snapshots atomically under the signed-in UID',async()=>{

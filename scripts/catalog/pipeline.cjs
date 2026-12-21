@@ -12,6 +12,13 @@ function cleanDuplicateLinks(rides,warnings){
   for(const group of groups.values())if(group.length>1){warnings.push(`Ambiguous RCDB link removed from ${group.map(r=>r.id).join(', ')}; private credits are unchanged.`);for(const r of group)r.rcdb='';}
 }
 async function refresh({api,previous,state,bootstrap=false,now=()=>new Date().toISOString()}){
+  // Only a deletion in the change feed authorizes removal of a missing ID.
+  // A just-enumerated record may disappear partway through a refresh.
+  async function complete(kind,ids){
+    const batch=await api.records(kind,ids);
+    if(batch.missing.length)throw Error('Incomplete provider batch. Keep the previous snapshot and retry.');
+    return batch;
+  }
   const startedAt=now(),warnings=[],old=new Map(previous.rides.map(r=>[r.id,r])),redirects={...(state.redirects||{})};
   let rides=previous.rides.filter(r=>r.id.startsWith('cp-')).map(r=>structuredClone(r)),parks=previous.parks.filter(p=>p.sourceId).map(p=>structuredClone(p));
   const supplemental=previous.rides.filter(r=>!r.id.startsWith('cp-')).map(r=>structuredClone(r));
@@ -21,9 +28,9 @@ async function refresh({api,previous,state,bootstrap=false,now=()=>new Date().to
     catch(error){if(error instanceof ApiError&&error.status===410){mode='bootstrap';warnings.push('Expired change cursor; a complete bootstrap was performed.');}else throw error;}
   }
   if(mode==='bootstrap'){
-    const parkIds=await api.list('parks'),parkBatch=await api.records('parks',parkIds);
+    const parkIds=await api.list('parks'),parkBatch=await complete('parks',parkIds);
     parks=parkBatch.records.map(r=>M.park(r,parks.find(p=>p.sourceId===r.id)));
-    const rideIds=await api.list('attractions'),rideBatch=await api.records('attractions',rideIds);
+    const rideIds=await api.list('attractions'),rideBatch=await complete('attractions',rideIds);
     rides=rideBatch.records.map(r=>M.ride(r,old.get(`cp-${r.id}`),parks)).filter(Boolean);
     for(const [from,to] of Object.entries(rideBatch.merged))redirects[`cp-${from}`]=`cp-${to}`;
     // Replay edits made during enumeration before committing a cursor.
@@ -31,7 +38,7 @@ async function refresh({api,previous,state,bootstrap=false,now=()=>new Date().to
   }
   const latest=new Map();for(const c of delta.changes)latest.set(`${c.kind}:${c.id}`,c);
   function applyRides(batch){
-    const removed=new Set([...batch.missing,...Object.keys(batch.merged).map(Number)]);rides=rides.filter(r=>!removed.has(r.sourceId));
+    const removed=new Set(Object.keys(batch.merged).map(Number));rides=rides.filter(r=>!removed.has(r.sourceId));
     for(const [from,to] of Object.entries(batch.merged))redirects[`cp-${from}`]=`cp-${to}`;
     for(const raw of batch.records){const record=M.ride(raw,rides.find(r=>r.sourceId===raw.id)||old.get(`cp-${raw.id}`),parks);rides=rides.filter(r=>r.sourceId!==raw.id);if(record)rides.push(record);}
   }
@@ -43,7 +50,7 @@ async function refresh({api,previous,state,bootstrap=false,now=()=>new Date().to
       // Only attractions and parks support bulk ids=. Refresh references through
       // their owning attractions instead of calling an unsupported maker bulk API.
       const makerIds=new Set(changes.map(c=>c.id)),affected=rides.filter(r=>(r.manufacturerRefs||[]).some(m=>makerIds.has(m.id))).map(r=>r.sourceId);
-      if(affected.length)applyRides(await api.records('attractions',affected));
+      if(affected.length)applyRides(await complete('attractions',affected));
       continue;
     }
     const previousParks=parks;
@@ -51,9 +58,9 @@ async function refresh({api,previous,state,bootstrap=false,now=()=>new Date().to
     if(kind==='attraction')rides=rides.filter(r=>!deletions.has(r.sourceId));
     if(!wanted.size)continue;
     const endpoint={park:'parks',attraction:'attractions'}[kind];
-    const batch=await api.records(endpoint,[...wanted]);
+    const batch=await complete(endpoint,[...wanted]);
     if(kind==='park'){
-      const removed=new Set([...deletions,...batch.missing,...Object.keys(batch.merged).map(Number)]);
+      const removed=new Set([...deletions,...Object.keys(batch.merged).map(Number)]);
       parks=parks.filter(p=>!removed.has(p.sourceId));
       for(const raw of batch.records){const p=M.park(raw,parks.find(p=>p.sourceId===raw.id));parks=parks.filter(x=>x.sourceId!==raw.id);parks.push(p);}
       const merges=batch.merged;

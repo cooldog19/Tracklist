@@ -7,16 +7,28 @@
     "start": "node scripts/serve.cjs",
     "dev": "node scripts/serve.cjs",
     "build": "node scripts/build.cjs",
-    "test": "node --test tests/core.test.cjs tests/tracks.test.cjs tests/app.test.cjs tests/features.test.cjs tests/comparison.test.cjs tests/social.test.cjs tests/statistics.test.cjs tests/sync.test.cjs tests/cloud.test.cjs tests/security.test.cjs tests/catalog.test.cjs",
+    "test": "node --test tests/core.test.cjs tests/tracks.test.cjs tests/app.test.cjs tests/features.test.cjs tests/comparison.test.cjs tests/social.test.cjs tests/statistics.test.cjs tests/sync.test.cjs tests/cloud.test.cjs tests/security.test.cjs tests/catalog.test.cjs tests/pwa.test.cjs",
     "security:check": "node scripts/security-check.cjs",
     "test:rules": "node --test tests/rules.test.cjs",
     "catalog:refresh": "node scripts/refresh-catalog.cjs",
-    "catalog:check": "node scripts/catalog-files.cjs"
+    "catalog:check": "node scripts/catalog-files.cjs",
+    "prestart": "npm run build",
+    "predev": "npm run build",
+    "benchmark": "node scripts/benchmark.cjs",
+    "test:e2e": "node scripts/browser.cjs",
+    "test:sync-browser": "node scripts/sync-browser.cjs"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "devDependencies": {
-    "jsdom": "^26.1.0"
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "firebase": "^12.19.0",
+    "jsdom": "^26.1.0",
+    "playwright": "^1.66.1"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "1.14.7"
   }
 }

@@ -77,3 +77,11 @@ test('social rules require trusted publication and enforce blocking, suspension 
  assert.equal((await commit(admin,[update(`moderation/${a}`,{suspended:true})])).status,200);assert.equal((await request('/'+chunk,b)).status,403);assert.equal((await commit(admin,[update(`moderation/${a}`,{suspended:false})])).status,200);assert.equal((await request('/'+chunk,b)).status,200);assert.equal((await commit(admin,[remove(`moderation/${a}`)])).status,200);
  assert.equal((await commit(admin,[update(`accountLifecycle/${a}`,{status:'deleting'})])).status,200);assert.equal((await request(`/accountLifecycle/${a}`,a)).status,200);assert.equal((await request(`/accountLifecycle/${a}`,b)).status,403);assert.equal((await request(`/users/${a}/collections/main`,a)).status,403);assert.equal((await request('/'+chunk,b)).status,403);assert.equal((await commit(a,revision(a,'after-delete'))).status,403);
 });
+test('no client admin role, public data writes, fabricated profile statistics or malformed history',async()=>{
+  for(const path of ['admins/eve','catalog/ride','users/eve','rankings/public','profiles/eve','accountLifecycle/eve']){
+    assert.equal((await commit('eve',[update(path,{admin:true,credits:999})])).status,403,path);
+  }
+  for(const fields of [{revision:'bad/path'},{parts:100},{at:'invalid'},{parks:5001}]){
+    assert.equal((await commit('eve',revision('eve','bad',[{...entry('old'),...fields}]))).status,403);
+  }
+});

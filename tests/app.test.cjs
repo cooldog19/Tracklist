@@ -6,7 +6,7 @@ const {JSDOM} = require('jsdom');
 const C = require('../core.js');
 const root = path.resolve(__dirname, '..');
 const KEY = 'tracklist.collection.v1';
-function app(t, {saved, quota = false} = {}) {
+function app(t, {saved=C.sample(), quota = false} = {}) {
   const dom = new JSDOM(fs.readFileSync(path.join(root, 'index.html'),'utf8'), {url:'https://example.test/Coater-Ranking/',runScripts:'outside-only',pretendToBeVisual:true});
   const w=dom.window, errors=[], downloads=[];
   w.addEventListener('error', e=>errors.push(e.error));
@@ -18,7 +18,7 @@ function app(t, {saved, quota = false} = {}) {
   w.URL.createObjectURL=blob=>{downloads.push(blob);return 'blob:test';};
   w.URL.revokeObjectURL=()=>{};
   w.HTMLAnchorElement.prototype.click=function(){};
-  if(saved!==undefined)w.localStorage.setItem(KEY,typeof saved==='string'?saved:JSON.stringify(saved));
+  if(saved!=null)w.localStorage.setItem(KEY,typeof saved==='string'?saved:JSON.stringify(saved));
   if(quota)w.Storage.prototype.setItem=function(){throw new Error('Quota exceeded');};
   w.eval(fs.readFileSync(path.join(root,'core.js'),'utf8'));
   w.eval(fs.readFileSync(path.join(root,'app.js'),'utf8'));
@@ -26,6 +26,11 @@ function app(t, {saved, quota = false} = {}) {
   const doc=w.document;
   return {w,doc,downloads,click:selector=>{const el=doc.querySelector(selector);assert(el,selector);el.click();},saved:()=>JSON.parse(w.localStorage.getItem(KEY)),names:()=>[...doc.querySelectorAll('.ride-title')].map(el=>el.textContent),submit:id=>doc.getElementById(id).dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true})),fill:(id,value)=>{doc.getElementById(id).value=value;}};
 }
+test('new guests start empty with a reversible sample preview',t=>{
+  const a=app(t,{saved:null});
+  assert.equal(a.names().length,0);a.click('[data-action="sample"]');
+  assert.equal(a.names().length,10);a.click('#undo-button');assert.equal(a.names().length,0);
+});
 test('sample is usable immediately; exact movement, undo and reload preserve order', t=>{
   const a=app(t);assert.equal(a.names().length,10);assert.equal(a.doc.getElementById('stat-total').textContent,'12');
   a.click('.ride-row:first-child .rank-button');assert(a.doc.getElementById('move-first'));assert(a.doc.getElementById('move-last'));a.fill('rank-input','10');a.submit('rank-form');

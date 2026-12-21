@@ -12,38 +12,38 @@ service cloud.firestore {
     }
     function entry(data) {
       return data is map
-        && data.keys().hasAll(['revision', 'parts', 'at', 'rides', 'wishlist'])
         && data.keys().hasOnly(['revision', 'parts', 'at', 'rides', 'wishlist', 'parks'])
         && revision(data.revision)
         && data.parts is int && data.parts >= 1 && data.parts <= 60
         && data.at is string && data.at.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]{3}Z$')
         && count(data.rides) && count(data.wishlist)
-        && (!('parks' in data) || count(data.parks));
+        && count(data.get('parks',0));
     }
-    function historyItem(items, index) {
-      // Current snapshot is fully checked separately. Older entries only drive the recovery UI;
-      // keep these checks small enough for a full history within the rule evaluation budget.
-      return items.size() <= index || (items[index] is map
-        && items[index].keys().hasOnly(['revision', 'parts', 'at', 'rides', 'wishlist', 'parks'])
-        && count(items[index].rides) && count(items[index].wishlist));
+    // Bound all historical fields too. Inline checks keep ten revisions
+    // below the emulator's 1,000-expression limit on a maximum-size save.
+    function prior(d) {
+      return d.keys().hasOnly(['revision','parts','at','rides','wishlist','parks'])
+        && d.revision.matches('^[a-zA-Z0-9_-]{1,100}$')
+        && d.at.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]{3}Z$')
+        && d.parts is int && string(d.parts).matches('^([1-9]|[1-5][0-9]|60)$')
+        && d.rides is int && d.wishlist is int && d.get('parks',0) is int
+        && string(d.rides).matches('^([0-9]{1,3}|[1-4][0-9]{3}|5000)$')
+        && string(d.wishlist).matches('^([0-9]{1,3}|[1-4][0-9]{3}|5000)$')
+        && string(d.get('parks',0)).matches('^([0-9]{1,3}|[1-4][0-9]{3}|5000)$');
     }
     function history(items) {
       return items is list && items.size() >= 1 && items.size() <= 10
-        && historyItem(items, 0) && historyItem(items, 1)
-        && historyItem(items, 2) && historyItem(items, 3)
-        && historyItem(items, 4) && historyItem(items, 5)
-        && historyItem(items, 6) && historyItem(items, 7)
-        && historyItem(items, 8) && historyItem(items, 9);
+        // head() binds history[0] to the immutable snapshot, checked on create.
+        && (items.size() <= 1 || prior(items[1]))
+        && (items.size() <= 2 || prior(items[2])) && (items.size() <= 3 || prior(items[3]))
+        && (items.size() <= 4 || prior(items[4])) && (items.size() <= 5 || prior(items[5]))
+        && (items.size() <= 6 || prior(items[6])) && (items.size() <= 7 || prior(items[7]))
+        && (items.size() <= 8 || prior(items[8])) && (items.size() <= 9 || prior(items[9]));
     }
     function head(data, uid) {
       let saved = getAfter(/databases/$(database)/documents/users/$(uid)/snapshots/$(data.revision)).data;
-      return data.keys().hasAll(['revision', 'parts', 'at', 'rides', 'wishlist', 'history'])
-        && data.keys().hasOnly(['revision', 'parts', 'at', 'rides', 'wishlist', 'parks', 'history'])
-        && history(data.history) && entry(saved)
-        && saved == data.history[0]
-        && saved.revision == data.revision && saved.parts == data.parts
-        && saved.at == data.at && saved.rides == data.rides && saved.wishlist == data.wishlist
-        && (!('parks' in data) || saved.parks == data.parks);
+      return data.diff(saved).affectedKeys().hasOnly(['history'])
+        && history(data.history) && saved == data.history[0];
     }
     function active(uid, rev) {
       return getAfter(/databases/$(database)/documents/users/$(uid)/collections/main).data.revision == rev;

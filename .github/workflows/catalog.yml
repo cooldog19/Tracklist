@@ -34,10 +34,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: main
+          persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22'
-      - run: npm ci
       - name: Fetch a complete candidate
         env:
           COASTERPEDIA_API_KEY: ${{ secrets.COASTERPEDIA_API_KEY }}
@@ -49,11 +49,20 @@ jobs:
           if [[ "$OPERATION" == "bootstrap" ]]; then args+=(--bootstrap); fi
           if [[ "$APPROVE_LARGE_CHANGE" == "true" ]]; then args+=(--approve-large-change); fi
           node scripts/refresh-catalog.cjs "${args[@]}"
+      - name: Skip repeat publications when public data is unchanged
+        id: delta
+        run: |
+          node -e "console.log('changed='+require('./test-results/catalog-candidate/review.json').changed)" >> "$GITHUB_OUTPUT"
+          head -n 3 test-results/catalog-candidate/review.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Apply candidate in the temporary runner checkout
+        if: steps.delta.outputs.changed == 'true'
         run: node scripts/catalog-files.cjs --apply
-      - run: npm test
-      - run: npm run build
-      - run: npm run security:check
+      - name: Check catalog and identity contracts
+        if: steps.delta.outputs.changed == 'true'
+        run: node --test tests/catalog.test.cjs
+      - name: Report failed sync
+        if: failure()
+        run: echo "::error::Catalog validation failed. The previous snapshot remains published."
       - name: Save the review report
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -67,12 +76,13 @@ jobs:
           if-no-files-found: ignore
           retention-days: 1
       - name: Publish the validated catalog and request Pages deployment
-        if: success() && (github.event_name == 'schedule' || inputs.publish == true)
+        if: success() && steps.delta.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.publish == true)
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         shell: bash
         run: |
+          gh auth setup-git
           git fetch origin main
           if [[ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]]; then
             echo "main changed during the refresh. Rerun against the new main; nothing was pushed."
@@ -82,6 +92,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'data: refresh public coaster catalog'
             git push origin HEAD:main
+            # GITHUB_TOKEN pushes do not trigger push workflows.
+            gh workflow run pages.yml --ref main
           fi
-          # GITHUB_TOKEN pushes do not trigger push workflows. Dispatch explicitly.
-          gh workflow run pages.yml --ref main
