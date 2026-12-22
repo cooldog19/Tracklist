@@ -178,6 +178,7 @@
     renderSelection(); updateSaveStatus();document.dispatchEvent(new Event('tracklist:render'));
   }
   function emptyHTML() {
+    const guest=STORAGE==='tracklist.collection.v1';
     if(document.body.classList.contains('first-ride'))return `<section class="welcome">
       <div class="welcome-copy"><h2>Every ride has<br>its place.</h2>
       <p>Log the coasters you’ve ridden and build your own ranking.</p></div>
@@ -186,9 +187,16 @@
         <path id="rails" d="M-5 72C38 71 41 9 85 9S135 94 181 94 234 37 270 37 311 99 370 89"/>
         <use href="#rails" y="6"/></svg>
       <div class="welcome-actions">
-        <button class="button primary" data-action="first">${icon('plus')}Add first ride</button>
+        ${guest?`<div class="welcome-account">
+          <h3>Keep your rides safe</h3>
+          <p>We recommend an account so you can recover your collection if you lose or replace your phone.</p>
+          <button class="button primary" data-action="register">Create account</button>
+          <button class="button" data-action="login">Log in</button>
+        </div>
+        <p class="guest-note">Guest rides are saved only on this device.</p>`:''}
+        <button class="button ${guest?'':'primary'}" data-action="first">${icon('plus')}${guest?'Add a ride as a guest':'Add first ride'}</button>
         <button class="button" data-action="backup">${icon('download')}Import collection</button>
-        ${STORAGE==='tracklist.collection.v1'?'<button data-action="login">Log in</button><button data-action="sample">Preview a sample collection</button>':''}
+        ${guest?'<button data-action="sample">Preview a sample collection</button>':''}
       </div></section>`;
 
     if(view==='all'&&(creditsType||creditsManufacturer))return `<div class="empty-state"><h2>No credits match.</h2><p>Try another type, manufacturer or search.</p><button class="button" data-action="clear-filters">Clear search and filters</button></div>`;
@@ -447,6 +455,7 @@
     else if(action.dataset.action==='sample'&&!state.rides.length&&STORAGE==='tracklist.collection.v1'){
       commit(C.sample().rides,'Previewing sample rides.',true);
     }
+    else if(action.dataset.action==='register')document.dispatchEvent(new Event('tracklist:register'));
     else if(action.dataset.action==='login')$('login-button').click();
     else if(action.dataset.action==='rank')rankModal(id);
     else if(['edit','notes'].includes(action.dataset.action))editModal(id,action.dataset.action==='notes');

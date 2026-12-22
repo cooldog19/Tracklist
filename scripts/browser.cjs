@@ -28,6 +28,16 @@ async function run(){
     await ios.route('https://**/*',r=>r.abort());
     const safariPage=await ios.newPage();
     await safariPage.goto(url);
+    assert.match(await safariPage.innerText('#install-help'),/Recommended/);
+    await safariPage.screenshot({path:out+'/first-launch.png'});
+    for(const [action,tab] of [['register','register'],['login','login']]){
+      await safariPage.click('[data-action='+action+']');
+      await safariPage.waitForSelector('#auth-'+tab+'-tab.active');
+      await safariPage.click('#modal [data-close]');
+    }
+    await safariPage.click('#mobile-settings');
+    assert.equal(await safariPage.locator('#trusted-device').count(),0);
+    await safariPage.click('#modal [data-close]');
     await safariPage.click('#install-help');
     assert.match(await safariPage.innerText('.install-guide'),/Open as Web App/);
     await safariPage.addInitScript(()=>Object.defineProperty(navigator,'standalone',{value:true,configurable:true}));

@@ -75,6 +75,8 @@ body .preferences>button,#friends,#back-you{display:flex;width:100%;align-items:
 #install-card{display:flex;align-items:center;gap:10px;background:#193932;color:white}
 #install-card button{text-align:left;padding:0;font-size:14px;font-weight:650;color:inherit;min-height:44px}
 #install-help{flex:1}
+#install-help strong{display:block;color:#d8ed9c;font-size:12px;font-weight:700;margin-bottom:3px}
+#install-card #install-help span{color:#e3eee8}
 #install-help span{display:block;color:#d8ed9c;font-size:12px;font-weight:500;margin-top:3px}
 #dismiss-install{width:34px;text-align:center!important}
 body .more-rows{margin:12px}
@@ -339,8 +341,15 @@ body .catalog-footer .button:enabled{color:var(--green)}
 .welcome h2{font-size:clamp(29px,8.5vw,42px);line-height:1.06;letter-spacing:-1px;margin:0}
 .welcome p{font-size:16px;line-height:1.5;margin:12px 0 0;color:#e3eee8}
 .welcome>svg{display:block;width:100%;background:#193932;color:#d8ed9c}
-.welcome-actions{padding:20px;display:grid;gap:10px;grid-template-columns:auto 1fr}
-.welcome-actions .button{grid-column:span 2}
+.welcome-actions{padding:20px;display:grid;gap:10px}
+.welcome-account{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.welcome-account h3,.welcome-account p{grid-column:1/-1;margin:0}
+.welcome-account h3{font:700 20px/1.2 var(--round);letter-spacing:-.5px}
+.welcome-actions p{color:var(--muted);font-size:14px;line-height:1.4;margin:0 0 5px}
+.welcome-actions .guest-note{text-align:center;font-size:13px;margin:3px 0 0}
+.welcome-account .button{padding-inline:6px}
+@media(max-height:740px){.welcome>svg{height:56px}.welcome-copy{padding:16px}}
+@media(max-height:740px){.welcome:has(.welcome-account)>:is(svg,.welcome-copy){display:none}}
 .welcome-actions button{color:var(--green);min-height:46px;font-size:15px;font-weight:600}
 @media(max-width:400px){.welcome-actions{padding:14px}.welcome-actions button:not(.button){font-size:13px}}
 /* Retain the full accessible name while leaving room for the large title. */

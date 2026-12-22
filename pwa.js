@@ -20,7 +20,7 @@
   document.querySelector('.page-heading').insertAdjacentHTML('beforebegin',`
     <section id="install-card" hidden aria-label="Install Tracklist">
       <img width="44" height="44" src="./icon-192.png" alt="">
-      <button id="install-help">Add Tracklist to Home Screen<span>Open faster and log rides offline</span></button>
+      <button id="install-help"><strong>Recommended</strong>Add Tracklist to Home Screen<span>Open faster and log rides offline</span></button>
       <button id="dismiss-install" aria-label="Continue in browser">${A.icon('close')}</button>
     </section>
     <div role="status" id="update-ready" hidden>Update ready. Close all Tracklist windows after saving to use it next time.</div>
@@ -143,8 +143,6 @@
   }
   document.addEventListener('tracklist:catalog-status',showStatus);
   function settings(){
-    let trusted=false;
-    try{trusted=localStorage.getItem('tracklist.trusted')==='yes';}catch{}
     A.openModal(`${A.modalHeader('Settings')}<div class="modal-body preferences">
       <button id="account-settings">${person}Account &amp; saving</button>
       <button id="social-settings">${A.icon('people')}Friends &amp; profiles</button>
@@ -154,8 +152,6 @@
       <button id="install-settings">${share}${installed()?'Installed on this device':'Add to Home Screen'}</button>
       <button id="refresh-catalog">${A.icon('cloud')}Check for catalog updates</button>
       <p id="catalog-freshness" role="status"></p>
-      <label><input type="checkbox" id="trusted-device" ${trusted?'checked':''}> Keep a Firestore cache on this trusted device</label>
-      <p>Optional. Viewed documents may remain after logout. Changes apply next launch. Your own ride log is saved locally either way.</p>
       <p><a href="./CATALOG_LICENSE.md" target="_blank" rel="noopener">Catalog license</a> · <a href="./MAP_LICENSE.md" target="_blank" rel="noopener">Map license</a></p>
       </div>`);
     showStatus();
@@ -166,10 +162,6 @@
     $('social-settings').onclick=()=>{A.closeModal();go('social');};
     $('install-settings').disabled=installed();
     $('install-settings').onclick=instructions;
-    $('trusted-device').onchange=e=>{
-      try{localStorage.setItem('tracklist.trusted',e.target.checked?'yes':'no');}
-      catch{e.target.checked=false;A.toast('Storage unavailable.',false);}
-    };
     $('refresh-catalog').onclick=async e=>{
       const b=e.target.closest('button');b.disabled=true;
       $('catalog-freshness').textContent='Checking…';
