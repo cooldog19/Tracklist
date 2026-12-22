@@ -1,0 +1,44 @@
+.queue-banner{background:#193932;color:#d8ed9c;border-radius:18px;overflow:hidden;padding:20px 20px 0}
+#q-label{font-size:12px;font-weight:750;letter-spacing:1.6px;text-transform:uppercase}
+.queue-banner h3{font:750 26px/1.15 var(--round);letter-spacing:-.7px;color:white;margin:6px 0 0}
+.queue-banner svg{display:block;width:calc(100% + 40px);margin:0 -20px -4px}
+.queue p,.q-row small{color:var(--muted);line-height:1.45}
+.queue label,.q-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}
+.queue label select{min-width:0;max-width:65%;min-height:44px;background:var(--soft);border:none;color:var(--ink);font:inherit;padding:8px;border-radius:10px}
+.queue input{width:24px;height:24px;accent-color:var(--green)}
+.queue-tabs{display:flex;background:var(--soft);border-radius:14px;padding:4px;margin-bottom:6px}
+.queue-tabs button{flex:1;min-height:44px;color:var(--muted);font-size:15px;font-weight:650;border-radius:11px}
+.queue-tabs button[aria-pressed=true]{color:var(--green);background:var(--surface)}
+.queue-score{font:750 24px/1.25 var(--round);color:var(--green)}
+.q-row{width:100%;text-align:left;min-height:56px}
+.q-row span{overflow-wrap:anywhere}
+.q-row small{display:block;margin-top:4px;font-weight:400}
+.q-row b{color:var(--muted);white-space:nowrap;font-size:14px}
+.q-row[aria-pressed=true] b{color:var(--green)}
+#modal:has(#q-board){width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0;padding:0;background:#142f2b;color:#f6faee}
+#q-board{position:relative;isolation:isolate;display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100dvh;min-height:250px;gap:8px;
+ padding:max(10px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+#q-board header,#q-board footer{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:16px;font-weight:700;padding:0;background:none;border:none}
+#q-clock{font:750 24px var(--round);font-variant-numeric:tabular-nums}
+#q-board .button,#q-board .q-controls span{background:#30514a;border:1px solid #55766b;color:white;min-height:44px;border-radius:14px;font-size:16px}
+#q-board footer .button{flex:1;min-height:54px;font-size:20px}
+#q-board #q-correct span,#q-board #q-resume{background:#c5e79c;color:#132c27;border:none}
+.q-center{display:flex;flex-direction:column;align-items:center;justify-content:safe center;text-align:center;min-height:0;overflow:auto;gap:10px}
+.q-center>*{flex:none}
+#q-label{color:#c5e79c}
+#q-board h2{font:800 clamp(40px,10vw,110px)/1.06 var(--round);letter-spacing:-.035em;overflow-wrap:anywhere;width:100%;margin:0;color:inherit}
+#q-hint{font-size:clamp(15px,3vw,25px);line-height:1.2;margin:0;color:#d5e5dc;overflow-wrap:anywhere;max-width:100%}
+#q-board[data-result=correct]{background:#c5e79c;color:#132c27}
+#q-board[data-result=pass]{background:#ffd0b6;color:#422f2b}
+@media(max-width:370px){.queue label{font-size:14px}.queue label select{max-width:67%;font-size:14px}}
+
+/* Full-size buttons keep hit testing stable over the prompt on touch screens. */
+#q-board .q-controls{height:54px}
+#q-board .q-controls button{position:absolute;inset-block:0;width:50%;z-index:1;display:flex;align-items:flex-end;padding:0 7px max(12px,env(safe-area-inset-bottom));touch-action:manipulation}
+#q-board .q-controls span{display:grid;place-items:center;width:100%;min-height:54px;font-size:20px;pointer-events:none}
+#q-board #q-correct{left:0;padding-left:max(20px,env(safe-area-inset-left))}
+#q-board #q-pass{right:0;padding-right:max(20px,env(safe-area-inset-right))}
+#q-pause{position:relative;z-index:2}
+#q-hint:empty{display:none}
+#q-board.q-paused h2{font-size:clamp(38px,9vw,80px)}
+#q-board.q-paused footer .button{font-size:clamp(16px,4vw,20px);padding-inline:6px}
