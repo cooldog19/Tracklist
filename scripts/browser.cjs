@@ -74,10 +74,10 @@ async function run(){
     assert(!await page.isVisible('#q-label'));
     assert.equal(await page.textContent('#q-hint'),'');
     await page.screenshot({path:out+'/coaster-heads.png'});
-    await page.touchscreen.tap(640,155);
+    await page.touchscreen.tap(204,155);
     await page.waitForSelector('#q-board[data-result=correct]');
     await page.waitForSelector('#q-pass:enabled');
-    await page.touchscreen.tap(80,110);
+    await page.touchscreen.tap(764,110);
     await page.waitForSelector('#q-board[data-result=pass]');
     await click('#q-pause');
     assert.equal((await page.locator('#q-board').boundingBox()).height,390);

@@ -75,7 +75,7 @@
       const count=pool(sets[options.mode],options.level,options.country).length;
       $('q-play').disabled=!count;
       $('q-info').textContent=!sets.rides.length?'Open Explore online to download the catalog first.':!count?'No matches. Try Worldwide or a higher difficulty.':
-        count+' available · '+(options.motion?'Tilt up for correct, down to pass. Return upright between guesses. Tap controls always work.':'Tap anywhere on the right for Correct or on the left to Pass.');
+        count+' available · '+(options.motion?'Tilt up for correct, down to pass. Return upright between guesses. Tap controls always work.':'Tap anywhere on the left for Correct or on the right to Pass.');
     }
     for(const k of ['level','seconds','country']){
       const field=$('q-'+k);
@@ -115,7 +115,7 @@
     const ready=performance.now()+3000;
     A.openModal(`<section id="q-board"><header><span>Coaster Heads</span><b id="q-clock"></b>${button('q-pause','Pause')}</header>
       <div class="q-center"><small id="q-label">Get ready</small><h2 id="modal-title" aria-live="polite">3</h2><p id="q-hint">${options.motion?'Tilt up for correct · Down to pass':usingFallback?'Tilt unavailable · Tap Correct or Pass':'Hold your phone sideways facing your friends'}</p></div>
-      <footer class="q-controls"><button id="q-pass"><span>Pass</span></button><button id="q-correct"><span>Correct</span></button></footer></section>`);
+      <footer class="q-controls"><button id="q-correct"><span>Correct</span></button><button id="q-pass"><span>Pass</span></button></footer></section>`);
     $('q-pause').onclick=pause;
     $('q-pass').onclick=()=>answer('pass');
     $('q-correct').onclick=()=>answer('correct');

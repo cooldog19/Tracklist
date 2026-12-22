@@ -10,7 +10,7 @@ The phone tabs are Ranking, Credits, Explore, Wish List and You. Use the top-rig
 
 ## Coaster Heads
 
-Open **Settings → Games** and choose Coasters or Parks. In Coasters, switch Show park name off to hide the park during play. Hold the phone sideways facing your friends while they give clues. Tap the right half for Correct or the left half for Pass, or optionally grant orientation access and tilt the screen toward the sky for correct or the floor for pass. Return upright between guesses. Pause lets you end an untimed round. Tap answers in the recap to fix the score.
+Open **Settings → Games** and choose Coasters or Parks. In Coasters, switch Show park name off to hide the park during play. Hold the phone sideways facing your friends while they give clues. Tap the left half for Correct or the right half for Pass, or optionally grant orientation access and tilt the screen toward the sky for correct or the floor for pass. Return upright between guesses. Pause lets you end an untimed round. Tap answers in the recap to fix the score.
 
 The game uses the offline Explore catalog. Only named operating rides with a park ID qualify. Easy uses curated name matches and parks with at least ten qualifying rides. Medium adds coasters at parks with six or more qualifying rides and parks with at least five. Expert includes all eligible names. These are familiarity estimates. The catalog has no community ranking field. Each round shuffles distinct names after country filtering. Scores stay in memory and never change your credits.
 

@@ -36,8 +36,8 @@
 #q-board .q-controls{height:54px}
 #q-board .q-controls button{position:absolute;inset-block:0;width:50%;z-index:1;display:flex;align-items:flex-end;padding:0 7px max(12px,env(safe-area-inset-bottom));touch-action:manipulation}
 #q-board .q-controls span{display:grid;place-items:center;width:100%;min-height:54px;font-size:20px;pointer-events:none}
-#q-board #q-pass{left:0;padding-left:max(20px,env(safe-area-inset-left))}
-#q-board #q-correct{right:0;padding-right:max(20px,env(safe-area-inset-right))}
+#q-board #q-correct{left:0;padding-left:max(20px,env(safe-area-inset-left))}
+#q-board #q-pass{right:0;padding-right:max(20px,env(safe-area-inset-right))}
 #q-pause{position:relative;z-index:2}
 #q-hint:empty{display:none}
 #q-board.q-paused h2{font-size:clamp(38px,9vw,80px)}
