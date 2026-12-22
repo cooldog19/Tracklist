@@ -16,8 +16,8 @@ test('country filtering precedes deduplication and closed rides stay out',()=>{
   assert.equal(pool(d.rides,0,'CA')[0].hint,'Park B');
   assert.equal(pool(d.parks,2,'US').length,1);
 });
-test('tilting must return upright before another guess',()=>{
+test('tilt down scores correct and up passes with an upright reset between guesses',()=>{
   const input=tilt();
   assert.deepEqual([1,0,-.4,-.9,-1,1,0,.8].map(input),
-    [undefined,undefined,undefined,'pass',undefined,undefined,undefined,'correct']);
+    [undefined,undefined,undefined,'correct',undefined,undefined,undefined,'pass']);
 });

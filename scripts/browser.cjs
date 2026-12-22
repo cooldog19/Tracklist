@@ -28,6 +28,16 @@ async function run(){
     await ios.route('https://**/*',r=>r.abort());
     const safariPage=await ios.newPage();
     await safariPage.goto(url);
+    assert.match(await safariPage.innerText('#install-help'),/Recommended/);
+    await safariPage.screenshot({path:out+'/first-launch.png'});
+    for(const [action,tab] of [['register','register'],['login','login']]){
+      await safariPage.click('[data-action='+action+']');
+      await safariPage.waitForSelector('#auth-'+tab+'-tab.active');
+      await safariPage.click('#modal [data-close]');
+    }
+    await safariPage.click('#mobile-settings');
+    assert.equal(await safariPage.locator('#trusted-device').count(),0);
+    await safariPage.click('#modal [data-close]');
     await safariPage.click('#install-help');
     assert.match(await safariPage.innerText('.install-guide'),/Open as Web App/);
     await safariPage.addInitScript(()=>Object.defineProperty(navigator,'standalone',{value:true,configurable:true}));
@@ -98,6 +108,23 @@ async function run(){
     assert.equal(await page.locator('#explore-panel [data-catalog-action=log]').count(),0);
     await click('#explore-panel [data-catalog-action=rank]');await page.fill('#rank-input','1');await page.locator('#rank-input').press('Enter');
     await view('ranked');assert.equal(await page.locator('.ride-title').first().textContent(),'Steel Vengeance');
+    await click('.ride-edit');
+    await page.fill('#field-riddenOn','2023-08-13');
+    await click('#multi-track');
+    await page.locator('.track-editor-row summary').first().click();
+    await page.fill('[name=track-date-0]','2023-08-13');
+    for(const width of [320,390]){
+      await page.setViewportSize({width,height:844});
+      assert(await page.locator('#ride-form').evaluate(form=>{
+        const body=form.closest('.modal-body');
+        return body.scrollWidth<=body.clientWidth+1 && [...form.querySelectorAll('input[type=date]')].filter(d=>d.offsetWidth).every(d=>Math.abs(d.offsetWidth-d.parentElement.clientWidth)<=1);
+      }), 'Date fields fit the ride editor at '+width);
+    }
+    await click('#multi-track');
+    await page.locator('#multi-track').scrollIntoViewIfNeeded();
+    await page.screenshot({path:out+'/ride-editor.png'});
+    await click('[form=ride-form]');
+    assert(await page.evaluate(()=>TracklistApp.getState().rides[0].ranked));
     await view('statistics');assert(await page.isVisible('.stats-totals'));
     await context.setOffline(false);
     await page.evaluate(()=>window.dispatchEvent(new Event('pageshow')));

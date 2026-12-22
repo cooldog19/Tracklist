@@ -56,10 +56,7 @@
       functionsSDK=sdk;
       const app=sdk.initializeApp(config());
       auth=a.getAuth(app);
-      // Opt in on trusted devices only. Server revisions always arbitrate conflicts.
-      let cache=false;
-      try{cache=localStorage.getItem('tracklist.trusted')==='yes'&&!!root.indexedDB;}catch{}
-      db=cache?f.initializeFirestore(app,{localCache:f.persistentLocalCache({tabManager:f.persistentMultipleTabManager()})}):f.getFirestore(app);
+      db=f.getFirestore(app);
       functions=sdk.getFunctions(app,config().functionsRegion||'us-central1');
       if(root.document){
         let pause;
