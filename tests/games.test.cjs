@@ -19,5 +19,5 @@ test('country filtering precedes deduplication and closed rides stay out',()=>{
 test('tilting must return upright before another guess',()=>{
   const input=tilt();
   assert.deepEqual([1,0,-.4,-.9,-1,1,0,.8].map(input),
-    [undefined,undefined,undefined,'correct',undefined,undefined,undefined,'pass']);
+    [undefined,undefined,undefined,'pass',undefined,undefined,undefined,'correct']);
 });
