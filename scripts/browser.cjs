@@ -64,6 +64,17 @@ async function run(){
     await view('explore');
     await click('[data-catalog-mode=rides]');
     await context.setOffline(true);
+    await click('#mobile-settings');await click('#games-settings');
+    await click('[data-mode=parks]');await page.selectOption('#q-seconds','0');
+    await click('#q-play');await page.setViewportSize({width:844,height:390});
+    await page.waitForSelector('#q-correct:enabled');
+    assert.equal(await page.innerText('#q-label').then(t=>t.toLowerCase()),'guess the park');
+    await page.screenshot({path:out+'/queue-clues.png'});
+    await click('#q-correct');await page.waitForSelector('#q-pass:enabled');
+    await click('#q-pass');await click('#q-pause');await click('#q-end');
+    assert.equal(await page.innerText('.queue-score'),'1 correct · 1 passed');
+    await click('.q-row');assert.equal(await page.innerText('.queue-score'),'0 correct · 2 passed');
+    await click('#modal [data-close]');await page.setViewportSize({width:390,height:844});
     await page.fill('#catalog-search','Steel Vengence');
     await click('[data-catalog-action=plan]');
     await view('wishlist');

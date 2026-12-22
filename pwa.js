@@ -148,6 +148,7 @@
     A.openModal(`${A.modalHeader('Settings')}<div class="modal-body preferences">
       <button id="account-settings">${person}Account &amp; saving</button>
       <button id="social-settings">${A.icon('people')}Friends &amp; profiles</button>
+      <button id="games-settings">${icon('<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7 7h1m8 10h1m-5-5h.5M7 17h1m8-10h1"/>')}Games <span style="margin-left:auto;font-size:13px;color:var(--muted)">Queue Clues ›</span></button>
       <button id="backup-settings">${A.icon('download')}Data &amp; backup</button>
       <button id="privacy-settings">${A.icon('info')}Privacy &amp; saving</button>
       <button id="install-settings">${share}${installed()?'Installed on this device':'Add to Home Screen'}</button>
@@ -159,6 +160,7 @@
       </div>`);
     showStatus();
     $('account-settings').onclick=()=>$('cloud-button').click();
+    $('games-settings').onclick=()=>TracklistGames.open(settings);
     $('backup-settings').onclick=A.backupModal;
     $('privacy-settings').onclick=()=>$('footer-privacy').click();
     $('social-settings').onclick=()=>{A.closeModal();go('social');};
