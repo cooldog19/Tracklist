@@ -28,11 +28,6 @@
   function unionTracks(a,b){const tracks=(a.tracks||[]).map(t=>({...t}));for(const incoming of b.tracks||[]){const old=tracks.find(t=>fold(t.name)===fold(incoming.name));if(old){old.ridden=old.ridden||incoming.ridden;old.notes=joinNotes(old.notes,incoming.notes);for(const key of ['riddenOn','rcdb','pov','catalogId'])if(!old[key])old[key]=incoming[key];}else tracks.push({...incoming});}
     const favorite=b.tracks?.find(t=>t.id===b.preferredTrack);return ride({...a,tracks,notes:joinNotes(a.notes,b.notes),riddenOn:[a.riddenOn,b.riddenOn].filter(Boolean).sort()[0]||'',preferredTrack:a.preferredTrack||(favorite?tracks.find(t=>fold(t.name)===fold(favorite.name))?.id:'')||''});}
   function coalesceKnown(rides){const result=[];for(const r of canonical(rides)){const family=trackFamily(r),index=family&&r.tracks?.some(t=>t.ridden)?result.findIndex(x=>trackFamily(x)?.id===family.id&&x.tracks?.some(t=>t.ridden)):-1;if(index<0)result.push(r);else{try{result[index]=unionTracks(result[index],r);}catch{result.push(r);}}}return result;}
-  function combineRides(primary,other,labels){if(fold(primary.park)!==fold(other.park)&&!(trackFamily(primary)&&trackFamily(primary)?.id===trackFamily(other)?.id))throw new Error('Combine track entries from the same park.');
-    if(!primary.tracks?.some(t=>t.ridden)&&!other.tracks?.some(t=>t.ridden)&&fold(labels?.[0]||primary.name)===fold(labels?.[1]||other.name))throw new Error('Give the two track entries distinct track names.');
-    const toTracks=(r,label,secondary)=>{const tracks=(r.tracks||[]).map(t=>({...t}));if(!tracks.some(t=>t.ridden)){const name=label||r.name,old=tracks.find(t=>fold(t.name)===fold(name));const chosen={id:old?.id||uid(),name,ridden:true,notes:joinNotes(old?.notes||'',r.notes),riddenOn:old?.riddenOn||r.riddenOn,rcdb:old?.rcdb||r.rcdb,pov:old?.pov||r.pov,catalogId:old?.catalogId||r.catalogId,originalName:old?.originalName||r.name};if(old)Object.assign(old,chosen);else tracks.push(chosen);}else if(secondary&&r.notes&&!tracks.some(t=>t.notes===r.notes)){const first=tracks.find(t=>t.ridden);first.notes=joinNotes(first.notes,r.notes);}return tracks;};
-    const a={...primary,tracks:toTracks(primary,labels?.[0],false)},b={...other,notes:'',tracks:toTracks(other,labels?.[1],true)};
-    return unionTracks({...a,ranked:primary.ranked||other.ranked},b);}
   const canonical = rides => [...rides.filter(r => r.ranked), ...rides.filter(r => !r.ranked)];
   function povURL(value) {
     const text = clean(value, 2000);
@@ -202,7 +197,7 @@
     ];
     return normalize({version: VERSION, demo: true, rides: samples.map((s, i) => ({name:s[0],park:s[1],country:s[2],type:s[3],manufacturer:s[4],notes:s[5],ranked:i < 10,demoRide:true}))});
   }
-  const api = {VERSION, LIMIT, TYPES, uid, clean, canonical, ride, normalize, move, unrank, parseCSV, importText, exportCSV, merge, sample, povURL,rcdbURL,parkList,creditValue,creditCount,trackList,trackFamily,sameRide,combineRides};
+  const api = {VERSION, LIMIT, TYPES, uid, clean, canonical, ride, normalize, move, unrank, parseCSV, importText, exportCSV, merge, sample, povURL,rcdbURL,parkList,creditValue,creditCount,trackList,trackFamily,sameRide};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Tracklist = api;
 })(globalThis);

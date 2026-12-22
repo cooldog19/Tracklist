@@ -12,7 +12,7 @@ test('identified legacy track entries upgrade to one ranked ride with separate c
 });
 
 test('custom track names, preferences, dates and private notes survive JSON and CSV backups',()=>{
-  const combined=C.combineRides(C.ride({id:'red',name:'Racer Red',park:'Park',notes:'Red note',riddenOn:'2024-01-01'}),C.ride({id:'blue',name:'Racer Blue',park:'Park',notes:'Blue note',riddenOn:'2025-01-01'}),['Red','Blue']);
+  const combined=C.ride({id:'red',name:'Racer',park:'Park',tracks:[{id:'red',name:'Red',originalName:'Racer Red',ridden:true,notes:'Red note',riddenOn:'2024-01-01'},{id:'blue',name:'Blue',originalName:'Racer Blue',ridden:true,notes:'Blue note',riddenOn:'2025-01-01'}]});
   combined.name='Racer';combined.preferredTrack=combined.tracks[1].id;const state=C.normalize({version:2,rides:[combined]});
   assert.equal(C.creditCount(state.rides),2);assert.equal(state.rides.length,1);assert.deepEqual(C.importText(JSON.stringify(state)).rides,state.rides);
   const csv=C.importText(C.exportCSV(state.rides),'tracks.csv').rides[0];assert.equal(csv.tracks.length,2);assert.equal(csv.tracks[1].notes,'Blue note');assert.equal(csv.preferredTrack,combined.preferredTrack);assert.equal(C.creditValue(csv),2);
@@ -27,9 +27,9 @@ test('merge adds a second ridden track without moving the ranking or replacing n
   assert.equal(C.merge(merged.rides,incoming).updated,0);
 });
 
-test('combining tracks retains uncredited track metadata and supports importing a new named side',()=>{
-  const a=C.ride({id:'a',name:'Racer',park:'Park',tracks:[{id:'red',name:'Red',ridden:true,notes:'Red note'},{id:'blue',name:'Blue',ridden:false,notes:'Private blue note',riddenOn:'2024-01-01'}]}),b=C.ride({id:'b',name:'Racer Green',park:'Park',notes:'Green note'});
-  const combined=C.combineRides(a,b,['Existing','Green']);assert.equal(combined.tracks.length,3);assert.equal(combined.tracks.find(t=>t.name==='Blue').notes,'Private blue note');assert.equal(C.creditValue(combined),2);
+test('importing a named side retains uncredited track metadata',()=>{
+  const combined=C.ride({id:'a',name:'Racer',park:'Park',tracks:[{id:'red',name:'Red',ridden:true,notes:'Red note'},{id:'blue',name:'Blue',ridden:false,notes:'Private blue note',riddenOn:'2024-01-01'},{id:'green',name:'Green',ridden:true,notes:'Green note'}]});
+  assert.equal(C.creditValue(combined),2);
   const merged=C.merge([combined],[C.ride({name:'Racer Blue',park:'Park',ranked:false})]);assert.equal(merged.added,0);assert.equal(merged.updated,1);assert.equal(C.creditValue(merged.rides[0]),3);assert.equal(merged.rides[0].tracks.find(t=>t.name==='Blue').notes,'Private blue note');
 });
 
@@ -88,10 +88,15 @@ test('new credits show only supplied tracks and ordinary manual credits have no 
   a.submit('ride-form');assert.equal(a.A.getState().rides.find(r=>r.name==='Ordinary ride').tracks,undefined);
 });
 
-test('custom edit controls and combining existing entries preserve rank, metadata and undo',t=>{
+test('editing details preserves ranking and separate records without manual merge controls',t=>{
   const a=app(t,{version:1,rides:[{id:'red',name:'Racer Red',park:'Park',ranked:true,notes:'Red notes'},{id:'other',name:'Another ride',park:'Park',ranked:true},{id:'blue',name:'Racer Blue',park:'Park',ranked:false,notes:'Blue notes'}]});
-  a.A.editModal('red');a.click('#combine-track-entries');a.d.getElementById('combine-other').value='blue';a.d.getElementById('combine-other').dispatchEvent(new a.w.Event('change'));a.input('field-combined-name','Racer');a.input('field-primary-track','Red');a.input('field-other-track','Blue');a.submit('combine-form');
-  assert.equal(a.A.getState().rides.length,2);assert.equal(a.A.getState().rides[0].id,'red');assert.equal(C.creditCount(a.A.getState().rides),3);assert.equal(a.A.getState().rides[0].tracks[1].notes,'Blue notes');
-  a.A.closeModal();a.click('#undo-button');assert.equal(a.A.getState().rides.length,3);
+  for(const id of ['red','blue']){
+    a.A.editModal(id);
+    assert.equal(a.d.querySelector('#combine-track-entries, #ride-form [name="ranked"]'),null);
+    a.input('field-notes','Edited '+id);
+    a.submit('ride-form');
+    assert.equal(a.A.getState().rides.find(r=>r.id===id).notes,'Edited '+id);
+    assert.deepEqual(Array.from(a.A.getState().rides,r=>[r.id,r.ranked]),[['red',true],['other',true],['blue',false]]);
+  }
   a.A.editModal('red');a.click('#multi-track');assert.equal(a.d.querySelectorAll('.track-editor-row').length,2);a.d.querySelector('[name="track-name-0"]').value='One';a.d.querySelector('[name="track-name-1"]').value='Two';a.d.querySelector('[name="track-ridden-1"]').checked=true;a.submit('ride-form');assert.equal(C.creditValue(a.A.getState().rides[0]),2);
 });
