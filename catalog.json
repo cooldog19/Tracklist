@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-23T06:19:22.595Z",
+  "updatedAt": "2026-12-23T23:18:28.972Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -40010,9 +40010,9 @@
     {
       "sourceId": 1931,
       "name": "Georgia Cyclone",
-      "sourceRevision": 561953,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Georgia%20Cyclone&oldid=561953",
+      "sourceRevision": 571162,
+      "sourceUpdatedAt": "2026-12-23T19:25:17.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Georgia%20Cyclone&oldid=571162",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1931",
       "aliases": [],
@@ -54918,9 +54918,9 @@
     {
       "sourceId": 2699,
       "name": "Predator",
-      "sourceRevision": 561937,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Predator%20(Six%20Flags%20Darien%20Lake)&oldid=561937",
+      "sourceRevision": 571159,
+      "sourceUpdatedAt": "2026-12-23T19:23:32.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Predator%20(Six%20Flags%20Darien%20Lake)&oldid=571159",
       "license": "CC-BY-SA-4.0",
       "id": "cp-2699",
       "aliases": [],
@@ -54953,7 +54953,7 @@
         }
       },
       "rcdb": "https://rcdb.com/223.htm",
-      "pov": "https://www.youtube.com/watch?v=wEoexn1Eviw",
+      "pov": "https://www.youtube.com/watch?v=n4YYXDat0Ug",
       "categories": [],
       "trackCount": 1
     },
@@ -113433,9 +113433,9 @@
     {
       "sourceId": 53844,
       "name": "Stardust Racers",
-      "sourceRevision": 561186,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Stardust%20Racers&oldid=561186",
+      "sourceRevision": 571166,
+      "sourceUpdatedAt": "2026-12-23T20:30:03.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Stardust%20Racers&oldid=571166",
       "license": "CC-BY-SA-4.0",
       "id": "cp-53844",
       "aliases": [],
@@ -246808,16 +246808,19 @@
     {
       "sourceId": 77187,
       "name": "Lunapark Fréjus",
-      "sourceRevision": 463078,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Lunapark%20Fr%C3%A9jus&oldid=463078",
+      "sourceRevision": 571003,
+      "sourceUpdatedAt": "2026-12-23T14:52:29.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Lunapark%20Fr%C3%A9jus&oldid=571003",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-77187",
       "country": "France",
       "countryCode": "FR",
       "place": "Fréjus, Provence-Alpes-Côte d'Azur",
       "state": "",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 43.420093546918,
+        "lon": 6.7276671891919
+      },
       "status": "Operating",
       "dates": {},
       "aliases": []
@@ -255972,9 +255975,9 @@
     {
       "sourceId": 93079,
       "name": "Sould Park Málaga",
-      "sourceRevision": 530921,
-      "sourceUpdatedAt": "2026-11-02T23:40:32.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Sould%20Park%20M%C3%A1laga&oldid=530921",
+      "sourceRevision": 571064,
+      "sourceUpdatedAt": "2026-12-23T18:10:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Sould%20Park%20M%C3%A1laga&oldid=571064",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-93079",
       "country": "Spain",
@@ -255988,9 +255991,9 @@
       "status": "Under construction",
       "dates": {
         "opening": {
-          "edtf": "2026-12-19",
-          "earliest": "2026-12-19",
-          "latest": "2026-12-19"
+          "edtf": "2027",
+          "earliest": "2027-01-01",
+          "latest": "2027-12-31"
         }
       },
       "aliases": []
