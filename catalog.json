@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-21T15:51:17.977Z",
+  "updatedAt": "2026-12-23T06:19:22.595Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -4583,9 +4583,9 @@
     {
       "sourceId": 10415,
       "name": "Velociraptor",
-      "sourceRevision": 490388,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Velociraptor%20(Paultons%20Park)&oldid=490388",
+      "sourceRevision": 570644,
+      "sourceUpdatedAt": "2026-12-22T16:06:42.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Velociraptor%20(Paultons%20Park)&oldid=570644",
       "license": "CC-BY-SA-4.0",
       "id": "cp-10415",
       "aliases": [],
@@ -44266,13 +44266,14 @@
     {
       "sourceId": 2252,
       "name": "Avalanche",
-      "sourceRevision": 486681,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Avalanche%20(Amusements%20of%20America)&oldid=486681",
+      "sourceRevision": 570311,
+      "sourceUpdatedAt": "2026-12-21T21:14:48.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Avalanche%20(Amusements%20of%20America)&oldid=570311",
       "license": "CC-BY-SA-4.0",
       "id": "cp-2252",
       "aliases": [
         "Zyclone",
+        "Blitzen",
         "Firecracker"
       ],
       "legacyIds": [],
@@ -46926,9 +46927,9 @@
     {
       "sourceId": 23301,
       "name": "Wacky Worm",
-      "sourceRevision": 490446,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Wacky%20Worm%20(Reece%20Phillips)&oldid=490446",
+      "sourceRevision": 570629,
+      "sourceUpdatedAt": "2026-12-22T12:04:40.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Wacky%20Worm%20(Reece%20Phillips)&oldid=570629",
       "license": "CC-BY-SA-4.0",
       "id": "cp-23301",
       "aliases": [],
@@ -46941,11 +46942,11 @@
       "countryCode": "GB",
       "locationKind": "travelling",
       "coordinates": null,
-      "manufacturer": "DAL Amusement Rides",
+      "manufacturer": "SBF Visa Group",
       "manufacturerRefs": [
         {
-          "id": 83204,
-          "name": "DAL Amusement Rides"
+          "id": 10715,
+          "name": "SBF Visa Group"
         }
       ],
       "type": "Steel",
@@ -51273,24 +51274,21 @@
     {
       "sourceId": 24878,
       "name": "Tidal Wave",
-      "sourceRevision": 493661,
-      "sourceUpdatedAt": "2026-10-21T15:27:38.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Tidal%20Wave%20(Jenkinson's%20Boardwalk)&oldid=493661",
+      "sourceRevision": 570269,
+      "sourceUpdatedAt": "2026-12-21T20:25:02.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Tidal%20Wave%20(Adventure%20Island%20USA)&oldid=570269",
       "license": "CC-BY-SA-4.0",
       "id": "cp-24878",
       "aliases": [],
       "legacyIds": [],
-      "park": "Jenkinson's Boardwalk",
-      "parkId": "cp-park-28098",
-      "sourceParkId": 28098,
+      "park": "Adventure Island",
+      "parkId": "",
+      "sourceParkId": null,
       "parkAliases": [],
       "country": "United States",
       "countryCode": "US",
       "locationKind": "park",
-      "coordinates": {
-        "lat": 40.0908035,
-        "lon": -74.0378918
-      },
+      "coordinates": null,
       "manufacturer": "SBF Visa Group",
       "manufacturerRefs": [
         {
@@ -51299,18 +51297,13 @@
         }
       ],
       "type": "Steel",
-      "status": "Unknown",
-      "sourceStatus": "unknown",
+      "status": "Operating",
+      "sourceStatus": "operating",
       "dates": {
         "opened": {
-          "edtf": "2019-04",
-          "earliest": "2019-04-01",
-          "latest": "2019-04-30"
-        },
-        "closed": {
-          "edtf": "2025-09-01",
-          "earliest": "2025-09-01",
-          "latest": "2025-09-01"
+          "edtf": "2026",
+          "earliest": "2026-01-01",
+          "latest": "2026-12-31"
         }
       },
       "rcdb": "https://rcdb.com/16771.htm",
@@ -53416,9 +53409,9 @@
     {
       "sourceId": 26054,
       "name": "Draken",
-      "sourceRevision": 569128,
-      "sourceUpdatedAt": "2026-12-16T19:26:56.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Draken%20(Furuvik)&oldid=569128",
+      "sourceRevision": 570278,
+      "sourceUpdatedAt": "2026-12-21T20:33:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Draken%20(Furuvik)&oldid=570278",
       "license": "CC-BY-SA-4.0",
       "id": "cp-26054",
       "aliases": [],
@@ -69247,9 +69240,9 @@
     {
       "sourceId": 34348,
       "name": "Kiddie Coaster",
-      "sourceRevision": 488374,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Kiddie%20Coaster%20(Family%20Kingdom%20Amusement%20Park)&oldid=488374",
+      "sourceRevision": 570715,
+      "sourceUpdatedAt": "2026-12-22T18:07:59.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Kiddie%20Coaster%20(Family%20Kingdom%20Amusement%20Park)&oldid=570715",
       "license": "CC-BY-SA-4.0",
       "id": "cp-34348",
       "aliases": [],
@@ -69273,13 +69266,18 @@
         }
       ],
       "type": "Steel",
-      "status": "Operating",
-      "sourceStatus": "operating",
+      "status": "Defunct",
+      "sourceStatus": "defunct",
       "dates": {
         "opened": {
           "edtf": "1994",
           "earliest": "1994-01-01",
           "latest": "1994-12-31"
+        },
+        "closed": {
+          "edtf": "2024",
+          "earliest": "2024-01-01",
+          "latest": "2024-12-31"
         }
       },
       "rcdb": "https://rcdb.com/336.htm",
@@ -116080,15 +116078,15 @@
       "sourceId": 55860,
       "name": "Wild Mouse",
       "sourceRevision": 483545,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
+      "sourceUpdatedAt": "2026-12-22T03:17:05.000Z",
       "source": "https://coasterpedia.net/w/index.php?title=Wild%20Mouse%20(Kaydeross%20Park)&oldid=483545",
       "license": "CC-BY-SA-4.0",
       "id": "cp-55860",
       "aliases": [],
       "legacyIds": [],
       "park": "Kaydeross Park",
-      "parkId": "",
-      "sourceParkId": null,
+      "parkId": "cp-park-98214",
+      "sourceParkId": 98214,
       "parkAliases": [],
       "country": "United States",
       "countryCode": "US",
@@ -146361,9 +146359,9 @@
     {
       "sourceId": 75300,
       "name": "Cyclone",
-      "sourceRevision": 493851,
-      "sourceUpdatedAt": "2026-11-29T17:28:46.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Indiana%20Beach)&oldid=493851",
+      "sourceRevision": 570200,
+      "sourceUpdatedAt": "2026-12-21T17:11:44.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cyclone%20(Indiana%20Beach)&oldid=570200",
       "license": "CC-BY-SA-4.0",
       "id": "cp-75300",
       "aliases": [],
@@ -146379,8 +146377,13 @@
         "lat": 40.7897215384,
         "lon": -86.7693094547
       },
-      "manufacturer": "",
-      "manufacturerRefs": [],
+      "manufacturer": "Robles Bouso Atracciones",
+      "manufacturerRefs": [
+        {
+          "id": 85477,
+          "name": "Robles Bouso Atracciones"
+        }
+      ],
       "type": "Steel",
       "status": "Operating",
       "sourceStatus": "operating",
@@ -199132,9 +199135,9 @@
     {
       "sourceId": 97886,
       "name": "Montaña Dragón",
-      "sourceRevision": 568982,
-      "sourceUpdatedAt": "2026-12-16T08:11:44.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Monta%C3%B1a%20Drag%C3%B3n%20(Fantasilandia)&oldid=568982",
+      "sourceRevision": 570280,
+      "sourceUpdatedAt": "2026-12-21T20:35:02.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Monta%C3%B1a%20Drag%C3%B3n%20(Fantasilandia)&oldid=570280",
       "license": "CC-BY-SA-4.0",
       "id": "cp-97886",
       "aliases": [],
@@ -199969,6 +199972,44 @@
         "Indoor",
         "Spinning"
       ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 98419,
+      "name": "Roller Coaster Express",
+      "sourceRevision": 570610,
+      "sourceUpdatedAt": "2026-12-22T11:11:40.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Roller%20Coaster%20Express&oldid=570610",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-98419",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Vallée Kids Park",
+      "parkId": "cp-park-98418",
+      "sourceParkId": 98418,
+      "parkAliases": [],
+      "country": "Mauritius",
+      "countryCode": "MU",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": -20.457801,
+        "lon": 57.485893
+      },
+      "manufacturer": "",
+      "manufacturerRefs": [],
+      "type": "Other",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "[2024-12..]",
+          "earliest": "2024-12-01",
+          "latest": null
+        }
+      },
+      "rcdb": "",
+      "pov": "",
+      "categories": [],
       "trackCount": 1
     },
     {
@@ -242372,16 +242413,19 @@
     {
       "sourceId": 7298,
       "name": "Paultons Park",
-      "sourceRevision": 466608,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Paultons%20Park&oldid=466608",
+      "sourceRevision": 570371,
+      "sourceUpdatedAt": "2026-12-21T22:12:33.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Paultons%20Park&oldid=570371",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-7298",
       "country": "United Kingdom",
       "countryCode": "GB",
       "place": "Romsey, Hampshire, England",
       "state": "",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 50.948976,
+        "lon": -1.552609
+      },
       "status": "Operating",
       "dates": {
         "opened": {
@@ -263712,6 +263756,75 @@
         "Alabama Splash Adventure",
         "Alabama Adventure and Splash Adventure"
       ]
+    },
+    {
+      "sourceId": 98418,
+      "name": "Vallée Kids Park",
+      "sourceRevision": 570609,
+      "sourceUpdatedAt": "2026-12-22T11:06:40.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Vall%C3%A9e%20Kids%20Park&oldid=570609",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98418",
+      "country": "Mauritius",
+      "countryCode": "MU",
+      "place": "Chemin Grenier",
+      "state": "",
+      "coordinates": {
+        "lat": -20.45755,
+        "lon": 57.486019
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2024-12-20",
+          "earliest": "2024-12-20",
+          "latest": "2024-12-20"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98422,
+      "name": "Golden Palm Resort",
+      "sourceRevision": 570627,
+      "sourceUpdatedAt": "2026-12-22T11:58:10.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Golden%20Palm%20Resort&oldid=570627",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98422",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Chapel St. Leonards, Lincolnshire, England",
+      "state": "",
+      "coordinates": null,
+      "status": "Operating",
+      "dates": {},
+      "aliases": []
+    },
+    {
+      "sourceId": 98546,
+      "name": "Rügen Park",
+      "sourceRevision": 570878,
+      "sourceUpdatedAt": "2026-12-22T22:03:47.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=R%C3%BCgen%20Park&oldid=570878",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98546",
+      "country": "Germany",
+      "countryCode": "DE",
+      "place": "Gingst, Mecklenburg-Western Pomerania",
+      "state": "",
+      "coordinates": {
+        "lat": 54.45702,
+        "lon": 13.246627
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2000",
+          "earliest": "2000-01-01",
+          "latest": "2000-12-31"
+        }
+      },
+      "aliases": []
     },
     {
       "sourceId": 9940,
