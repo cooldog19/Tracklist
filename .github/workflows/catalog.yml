@@ -57,6 +57,9 @@ jobs:
       - name: Apply candidate in the temporary runner checkout
         if: steps.delta.outputs.changed == 'true'
         run: node scripts/catalog-files.cjs --apply
+      - name: Install catalog test dependencies
+        if: steps.delta.outputs.changed == 'true'
+        run: npm ci --include=dev
       - name: Check catalog and identity contracts
         if: steps.delta.outputs.changed == 'true'
         run: node --test tests/catalog.test.cjs
