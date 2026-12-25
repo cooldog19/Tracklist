@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-25T06:34:08.075Z",
+  "updatedAt": "2026-12-25T18:52:30.945Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -192250,9 +192250,9 @@
     {
       "sourceId": 9446,
       "name": "Egg-Spress",
-      "sourceRevision": 566903,
-      "sourceUpdatedAt": "2026-12-07T18:33:12.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Egg-Spress&oldid=566903",
+      "sourceRevision": 571495,
+      "sourceUpdatedAt": "2026-12-25T12:45:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Egg-Spress&oldid=571495",
       "license": "CC-BY-SA-4.0",
       "id": "cp-9446",
       "aliases": [
