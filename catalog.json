@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-24T06:27:05.509Z",
+  "updatedAt": "2026-12-25T06:34:08.075Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -40392,9 +40392,9 @@
     {
       "sourceId": 1969,
       "name": "Riddler Mind Bender",
-      "sourceRevision": 559264,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Riddler%20Mind%20Bender&oldid=559264",
+      "sourceRevision": 571430,
+      "sourceUpdatedAt": "2026-12-24T19:55:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Riddler%20Mind%20Bender&oldid=571430",
       "license": "CC-BY-SA-4.0",
       "id": "cp-1969",
       "aliases": [
@@ -54871,9 +54871,9 @@
     {
       "sourceId": 2697,
       "name": "Viper",
-      "sourceRevision": 490373,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Viper%20(Six%20Flags%20Darien%20Lake)&oldid=490373",
+      "sourceRevision": 571429,
+      "sourceUpdatedAt": "2026-12-24T19:36:39.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Viper%20(Six%20Flags%20Darien%20Lake)&oldid=571429",
       "license": "CC-BY-SA-4.0",
       "id": "cp-2697",
       "aliases": [],
@@ -80192,9 +80192,9 @@
     {
       "sourceId": 404,
       "name": "Racer 75",
-      "sourceRevision": 561053,
-      "sourceUpdatedAt": "2026-11-29T20:17:50.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Racer%2075&oldid=561053",
+      "sourceRevision": 571481,
+      "sourceUpdatedAt": "2026-12-25T05:24:44.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Racer%2075&oldid=571481",
       "license": "CC-BY-SA-4.0",
       "id": "cp-404",
       "aliases": [],
@@ -200268,6 +200268,97 @@
       "trackCount": 1
     },
     {
+      "sourceId": 98735,
+      "name": "Butterfly",
+      "sourceRevision": 571424,
+      "sourceUpdatedAt": "2026-12-24T19:16:08.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Butterfly%20(R%C3%BCgen%20Park)&oldid=571424",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-98735",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Rügen Park",
+      "parkId": "cp-park-98546",
+      "sourceParkId": 98546,
+      "parkAliases": [],
+      "country": "Germany",
+      "countryCode": "DE",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 54.458872,
+        "lon": 13.245981
+      },
+      "manufacturer": "Sunkid Heege",
+      "manufacturerRefs": [
+        {
+          "id": 56230,
+          "name": "Sunkid Heege"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2000",
+          "earliest": "2000-01-01",
+          "latest": "2000-12-31"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=Fu68sB0PeY8",
+      "categories": [
+        "Kiddie",
+        "Shuttle"
+      ],
+      "trackCount": 1
+    },
+    {
+      "sourceId": 98737,
+      "name": "Familienachterbahn",
+      "sourceRevision": 571442,
+      "sourceUpdatedAt": "2026-12-24T22:36:26.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Familienachterbahn%20(R%C3%BCgen%20Park)&oldid=571442",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-98737",
+      "aliases": [],
+      "legacyIds": [],
+      "park": "Rügen Park",
+      "parkId": "cp-park-98546",
+      "sourceParkId": 98546,
+      "parkAliases": [],
+      "country": "Germany",
+      "countryCode": "DE",
+      "locationKind": "park",
+      "coordinates": {
+        "lat": 54.45888,
+        "lon": 13.247275
+      },
+      "manufacturer": "Zamperla",
+      "manufacturerRefs": [
+        {
+          "id": 2399,
+          "name": "Zamperla"
+        }
+      ],
+      "type": "Steel",
+      "status": "Operating",
+      "sourceStatus": "operating",
+      "dates": {
+        "opened": {
+          "edtf": "2010-08-13",
+          "earliest": "2010-08-13",
+          "latest": "2010-08-13"
+        }
+      },
+      "rcdb": "",
+      "pov": "https://www.youtube.com/watch?v=QMEEI1b4_R0",
+      "categories": [
+        "Kiddie"
+      ],
+      "trackCount": 1
+    },
+    {
       "sourceId": 9880,
       "name": "Hello Kitty Angel Coaster",
       "sourceRevision": 488116,
@@ -206579,16 +206670,19 @@
     {
       "sourceId": 16965,
       "name": "Duinrell",
-      "sourceRevision": 478694,
-      "sourceUpdatedAt": "2026-10-13T16:37:25.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Duinrell&oldid=478694",
+      "sourceRevision": 571437,
+      "sourceUpdatedAt": "2026-12-24T21:46:56.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Duinrell&oldid=571437",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-16965",
       "country": "Netherlands",
       "countryCode": "NL",
       "place": "Wassenaar, Zuid-Holland",
       "state": "",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 52.146258,
+        "lon": 4.38745
+      },
       "status": "Operating",
       "dates": {
         "opened": {
@@ -263625,9 +263719,9 @@
     {
       "sourceId": 9816,
       "name": "Movie Park Germany",
-      "sourceRevision": 475649,
-      "sourceUpdatedAt": "2026-10-16T16:35:54.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Movie%20Park%20Germany&oldid=475649",
+      "sourceRevision": 571436,
+      "sourceUpdatedAt": "2026-12-24T21:45:26.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Movie%20Park%20Germany&oldid=571436",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-9816",
       "country": "Germany",
@@ -263635,8 +263729,8 @@
       "place": "Bottrop, North Rhine-Westphalia",
       "state": "",
       "coordinates": {
-        "lat": 51.62,
-        "lon": 6.9725
+        "lat": 51.62098,
+        "lon": 6.972605
       },
       "status": "Operating",
       "dates": {
