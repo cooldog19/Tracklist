@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-25T18:52:30.945Z",
+  "updatedAt": "2026-12-26T06:18:57.153Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -215309,16 +215309,19 @@
     {
       "sourceId": 38877,
       "name": "Yerevan Park",
-      "sourceRevision": 463976,
-      "sourceUpdatedAt": "2026-10-12T15:34:31.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Yerevan%20Park&oldid=463976",
+      "sourceRevision": 571534,
+      "sourceUpdatedAt": "2026-12-25T23:45:16.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Yerevan%20Park&oldid=571534",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-38877",
       "country": "Armenia",
       "countryCode": "AM",
       "place": "Nor Kilikia, Yerevan",
       "state": "",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 40.1834943,
+        "lon": 44.4756613
+      },
       "status": "Operating",
       "dates": {
         "opened": {
