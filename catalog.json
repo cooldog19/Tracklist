@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 1,
-  "updatedAt": "2026-12-26T06:18:57.153Z",
+  "updatedAt": "2026-12-26T13:30:09.614Z",
   "source": "Coasterpedia and Wikidata",
   "sourceURL": "https://coasterpedia.net/",
   "license": "CC-BY-SA-4.0",
@@ -234540,14 +234540,14 @@
     {
       "sourceId": 65821,
       "name": "Aldershot Lido",
-      "sourceRevision": 464097,
-      "sourceUpdatedAt": "2026-10-13T12:28:06.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Aldershot%20Lido&oldid=464097",
+      "sourceRevision": 571712,
+      "sourceUpdatedAt": "2026-12-26T11:51:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Aldershot%20Lido&oldid=571712",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-65821",
       "country": "United Kingdom",
       "countryCode": "GB",
-      "place": "Aldershot, Rushmoor, Hampshire, England",
+      "place": "Aldershot, Hampshire, England",
       "state": "",
       "coordinates": {
         "lat": 51.2350768,
@@ -260082,9 +260082,9 @@
     {
       "sourceId": 95688,
       "name": "Cascades Leisure Centre",
-      "sourceRevision": 560076,
-      "sourceUpdatedAt": "2026-11-26T21:07:16.000Z",
-      "source": "https://coasterpedia.net/w/index.php?title=Cascades%20Leisure%20Centre&oldid=560076",
+      "sourceRevision": 571674,
+      "sourceUpdatedAt": "2026-12-26T11:24:09.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cascades%20Leisure%20Centre%20(Gravesend)&oldid=571674",
       "license": "CC-BY-SA-4.0",
       "id": "cp-park-95688",
       "country": "United Kingdom",
@@ -263927,6 +263927,115 @@
         }
       },
       "aliases": []
+    },
+    {
+      "sourceId": 98784,
+      "name": "Aqua Vale",
+      "sourceRevision": 571654,
+      "sourceUpdatedAt": "2026-12-26T11:02:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Aqua%20Vale&oldid=571654",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98784",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Aylesbury, Buckinghamshire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.817684737653,
+        "lon": -0.80385866326787
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "2001-09-15",
+          "earliest": "2001-09-15",
+          "latest": "2001-09-15"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98790,
+      "name": "Bournemouth International Centre",
+      "sourceRevision": 571666,
+      "sourceUpdatedAt": "2026-12-26T11:18:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Bournemouth%20International%20Centre&oldid=571666",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98790",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Bournemouth, Dorset, England",
+      "state": "",
+      "coordinates": {
+        "lat": 50.716858159524,
+        "lon": -1.8782437245867
+      },
+      "status": "Operating",
+      "dates": {
+        "opened": {
+          "edtf": "1984-09-06",
+          "earliest": "1984-09-06",
+          "latest": "1984-09-06"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98794,
+      "name": "Cascades Leisure Centre",
+      "sourceRevision": 571679,
+      "sourceUpdatedAt": "2026-12-26T11:27:54.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Cascades%20Leisure%20Centre%20(Tewkesbury)&oldid=571679",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98794",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Tewkesbury, Gloucestershire, England",
+      "state": "",
+      "coordinates": {
+        "lat": 51.994432,
+        "lon": -2.154096
+      },
+      "status": "Defunct",
+      "dates": {
+        "opened": {
+          "edtf": "196X",
+          "earliest": "1960-01-01",
+          "latest": "1969-12-31"
+        },
+        "closed": {
+          "edtf": "[2015..2016]",
+          "earliest": "2015-01-01",
+          "latest": "2016-12-31"
+        }
+      },
+      "aliases": []
+    },
+    {
+      "sourceId": 98800,
+      "name": "Centre 2000",
+      "sourceRevision": 571707,
+      "sourceUpdatedAt": "2026-12-26T11:46:24.000Z",
+      "source": "https://coasterpedia.net/w/index.php?title=Centre%202000&oldid=571707",
+      "license": "CC-BY-SA-4.0",
+      "id": "cp-park-98800",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "place": "Southampton, Hampshire, England",
+      "state": "",
+      "coordinates": null,
+      "status": "Defunct",
+      "dates": {
+        "closed": {
+          "edtf": "1992-12",
+          "earliest": "1992-12-01",
+          "latest": "1992-12-31"
+        }
+      },
+      "aliases": [
+        "Central Baths",
+        "Centre 2000"
+      ]
     },
     {
       "sourceId": 9940,
